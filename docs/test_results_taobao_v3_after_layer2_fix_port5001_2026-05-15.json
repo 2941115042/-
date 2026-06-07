@@ -1,0 +1,1257 @@
+{
+  "task_id": 124,
+  "status": "success",
+  "elapsed_sec": 56.51,
+  "result_summary": {
+    "counts": {
+      "taobao": 49
+    },
+    "discarded_count": 45,
+    "discarded_reasons": {
+      "同价备选": 44,
+      "重复商品": 1
+    },
+    "discarded_sample": [
+      {
+        "price": 83.0,
+        "reason": "重复商品",
+        "title": "惠普机械键盘有线青轴侧刻87键女电竞游戏办公笔记本台式电脑专用"
+      },
+      {
+        "price": 83.0,
+        "reason": "同价备选",
+        "title": "惠普机械键盘有线青轴侧刻87键女电竞游戏办公笔记本台式电脑专用"
+      },
+      {
+        "price": 83.0,
+        "reason": "同价备选",
+        "title": "惠普机械键盘有线青轴侧刻87键女电竞游戏办公笔记本台式电脑专用"
+      },
+      {
+        "price": 113.0,
+        "reason": "同价备选",
+        "title": "狼蛛F2088机械键盘有线鼠标套装108键电竞游戏专用电脑青红茶黑轴"
+      },
+      {
+        "price": 101.0,
+        "reason": "同价备选",
+        "title": "狼蛛F2088Air机械键盘鼠标套装无线有线蓝牙108键电竞游戏办公"
+      }
+    ],
+    "ingested_by_platform": {
+      "taobao": [
+        {
+          "id": 13598,
+          "main_image": "https://img.alicdn.com/imgextra/i3/2212927775455/O1CN01An89Vj1qARcKIaSUK_!!2212927775455.jpg_200x200.jpg",
+          "platform": "taobao",
+          "price": 83.0,
+          "product_url": "https://item.taobao.com/item.htm?id=993852009648",
+          "title": "惠普机械键盘有线青轴侧刻87键女电竞游戏办公笔记本台式电脑专用"
+        },
+        {
+          "id": 13628,
+          "main_image": "https://g-search3.alicdn.com/img/bao/uploaded/i4/i4/2216333074743/O1CN01R8CskC1kuLetvMg1T_!!4611686018427380023-0-item_pic.jpg_580x580q90.jpg",
+          "platform": "taobao",
+          "price": 113.0,
+          "product_url": "https://click.simba.taobao.com/cc_im?p=%BB%FA%D0%B5%BC%FC%C5%CC&s=2048561480&k=2369&e=SlMJgmowHEgD96eYCZyahsEnubZR6pYTPtlgkyMo5OwlGDsKsakAqfmiMqqmX%2B7MrGQwi81%2F5w2Rls%2B%2FCTaarqXGbdid9kBHMNGWIi%2BaarN2aPPh2zC%2BmJ9N1wvU6YflYhYts9bATJFXRKcr9VdzLj41%2FvRDdsAe9%2FVmyJ0oBJanud8Lgn0Ble6lBBuNAdS3RveRa4lmZoRpWYvuTfGbwMHmKrfe41pwA%2F6lOeoSdwhi4poaIDGfVQxjMPeYtkmOrdtoewUWq4ywetaUhRbsOfnagvR8RwsodxapHi0yJ4cr%2Bp1aWxMhDIexsPIORVLVayFMYnCXF%2BDoyo%2FI6hXiYUu7zjxg2xXGSlwThgFRUAZjyyAm2kQiXeDeM2KX36FZfUPTpp32WzsTRgjq2kaxe%2Fyx%2FExbqkEG6TzQ%2BItaUV66cZMP%2B466UppFSrrbUfH9iKStfKNQMix3cwJy1sBi3FivX9BGiL%2FWR9Nsh%2BbShyn4K0Cxs9RMgqu%2F4Qvcn%2FdlPT5W9Myl%2BB1qADmPF1KfOVms%2BMocsK9PylqopXkLkgbxS2MJPc9C2O9pEsyuBXvMJAR6e6O2CKy%2BgENJAwkOe0LCkbJUPi35trl%2BPLoxqAr4ktR29jr9oQ8qnMm3eqThh%2Bkq0kh3Px6qWBKtCNCg5yRTCO3y6O%2FyolX7FOopPjFeOf2m6FXsubTAvKMzIe54Bg5CYjbcRXlTF9iopLe5awo4BfsRxV9BI6MdtcMFsuEVF1ih85vc%2FgbKrYUHh9nwkzK0yyJztPJQN20SNk8UZ9K%2BmjZ3kDhBL3i%2FBS9l6S1VjWdz93fZAWjA4VNGb4uUFV3Xa4PQFFMaodV1Rku%2BTQ",
+          "title": "狼蛛F2088机械键盘有线鼠标套装108键电竞游戏专用电脑青红茶黑轴"
+        },
+        {
+          "id": 13601,
+          "main_image": "https://g-search3.alicdn.com/img/bao/uploaded/i4/i1/2216333074743/O1CN01ND1k2x1kuLeva5qna_!!4611686018427380023-0-item_pic.jpg_580x580q90.jpg",
+          "platform": "taobao",
+          "price": 101.0,
+          "product_url": "https://click.simba.taobao.com/cc_im?p=%BB%FA%D0%B5%BC%FC%C5%CC&s=1914328275&k=2381&e=m3UtrXugoKXZYhzZJhAh9cvq8XUnU15ciZXequTXEq2IPuPCGBaqW9kBlckmYps9VC5x3AJBXpnkhivm2nBJHh1uMQZ7z3JaNKP1aDUykFN%2B0ZCc9zkP4VYVl6eR%2BP9k5aY%2FH4Gczfx55w6NvZ64HXYcZkGC2X2gSAqmEdqoaZEZ%2Bn%2B%2FUFRQpYRxqKbGNinyKEqiDja5pX1snfD0aShHw%2BYDS8Rka%2Bx8ZmIF2ASblD3M4nWFIKwKOnUMzRypwt145hWMlJOSnHFIPGT4x4ZCkIvHhgAAWfKUmbI37KFmFoGwrk3AZ89Ci23%2Bm4CxbfEazeEETyqJLEYX0ADCYoaxFH0jm%2BXDal2qDzmMmVpqQAes5VJhxCNJ66ieVdqJQifS%2FIPhqJfq1K57UjVoP3SULUbKHHQm9hpH0xjA1uRmX3TBn3l58il8yOrOIgltYLuV03MbTFwsJeMdMJdQduEXxpdcQx7tuPQKmQCZX3ZYM%2BHVgmqTFG24RBlKX0Thx%2FszJEXgiGQ2oWBhf3WjjvwW1aUkLAK5SHatOsAuH3es%2FM1nQoJZ%2B%2B3A9dwJlj9OnZurXH5IK2qxtBhVSjOmMA77LWJ48W5FBwpkse9qLMj0ZtKNBznGTE6ynpRCqSfZFiwUR7iEfI7DC8039X9FUUgVb21uLgo42rsD%2Bkh7T%2FbwAhe%2BfOHXzhrkovfRYMJB37YxEH0sD8CVAzquWGWJ3%2BEWCXBu%2FTGXQePywh01BnYJc%2FukOUToDHvbjxtzmrwSq%2BGvgtFDB74kLu7UkI1PXJWmwNgk46DCfNEQ8SZJp7xLAnF4Ti1w0sK0NzrHebj9bxeALQYsZs7zEATpOHs7SDcB8jjvLJ%2FeSi5F7U",
+          "title": "狼蛛F2088Air机械键盘鼠标套装无线有线蓝牙108键电竞游戏办公"
+        },
+        {
+          "id": 13602,
+          "main_image": "https://g-search1.alicdn.com/img/bao/uploaded/i4/i1/2219488765280/O1CN019FBzB11osIKkDAaQl_!!4611686018427381088-0-item_pic.jpg_580x580q90.jpg",
+          "platform": "taobao",
+          "price": 91.0,
+          "product_url": "https://click.simba.taobao.com/cc_im?p=%BB%FA%D0%B5%BC%FC%C5%CC&s=1914328275&k=2349&e=%2FnX40lqDyavZYhzZJhAh9cvq8XUnU15ciZXequTXEq2IPuPCGBaqW9kBlckmYps9VC5x3AJBXplqmEoYMWwrKa6iTfIQH%2FRf2Y414M6mUeN%2B0ZCc9zkP4VYVl6eR%2BP9k5aY%2FH4Gczfx55w6NvZ64HXYcZkGC2X2gSAqmEdqoaZEZ%2Bn%2B%2FUFRQpYRxqKbGNinyKEqiDja5pX1snfD0aShHw%2BYDS8Rka%2Bx8ZmIF2ASblD3M4nWFIKwKOnUMzRypwt145hWMlJOSnHFIPGT4x4ZCkIvHhgAAWfKUmbI37KFmFoGwrk3AZ89Ci23%2Bm4CxbfEazeEETyqJLEYX0ADCYoaxFH0jm%2BXDal2qDzmMmVpqQAes5VJhxCNJ66ieVdqJQifS%2FIPhqJfq1K57UjVoP3SULUbKHHQm9hpH0xjA1uRmX3TBn3l58il8yAIFPCTN5%2FQyGw%2BDWTGRKdEdMJdQduEXxsbbIroJ7c%2B9H7UL2RhV3PouEtgBRF6X1eXvoFlk%2BmkC5W%2FtawqwpR2xHd0TClI87OjKiswRk%2F54J6HQLsu%2FItgzP0XGTXWY9OSUje2I2xHflo48lhrL8bQzYfpuyFI8jPxffJCHU%2F4%2BPmwjF1s82d3CRn45Ol945F3Lwes3tujXwzafkAsu51wVPr8ZNXohkIG9aSlx2YVGCDyf4ssR34PDT881wp2tiPsYz5oFLw9E7B%2Fvn3aT5SBH6aYClyCOmhCPKHOheTYhw176Pxa3yQHSaPeJS91F6ygc%2FJWPZAvggZNIxFQ1EXcvy3vjgqe%2Bk5qEcqi1nZYXmE6gXlPyN%2FK0Li8g34vG3wcaJ0sY6EVG4pNiU4zurryqJcR7Lim8aucRaZn9vO",
+          "title": "狼蛛F87键机械键盘侧刻有线F3587插拔轴游戏电竞台式电脑专用外设"
+        },
+        {
+          "id": 13603,
+          "main_image": "https://g-search3.alicdn.com/img/bao/uploaded/i4/i2/754398417/O1CN01gkB02d2C32nFuNbD7_!!4611686018427385041-0-item_pic.jpg_580x580q90.jpg",
+          "platform": "taobao",
+          "price": 143.0,
+          "product_url": "https://click.simba.taobao.com/cc_im?p=%BB%FA%D0%B5%BC%FC%C5%CC&s=1914328275&k=2457&e=JWWGXuPMm8zZYhzZJhAh9cvq8XUnU15ciZXequTXEq2IPuPCGBaqW9kBlckmYps9VC5x3AJBXpn23a8zXBsdzuVRslcx2w3DJVQSQFHdDGbGXBPltNSPcFYVl6eR%2BP9k5aY%2FH4Gczfx55w6NvZ64HXYcZkGC2X2gSAqmEdqoaZEZ%2Bn%2B%2FUFRQpYRxqKbGNinyKEqiDja5pX1snfD0aShHw%2BYDS8Rka%2Bx8ZmIF2ASblD3M4nWFIKwKOnUMzRypwt145hWMlJOSnHFIPGT4x4ZCkIvHhgAAWfKUmbI37KFmFoGwrk3AZ89Ci23%2Bm4CxbfEazeEETyqJLEYX0ADCYoaxFH0jm%2BXDal2qDzmMmVpqQAes5VJhxCNJ66ieVdqJQifS%2FIPhqJfq1K57UjVoP3SULUbKHHQm9hpH0xjA1uRmX3TBn3l58il8yOrOIgltYLuV03MbTFwsJeMdMJdQduEXxsbbIroJ7c%2B9f43otrWaC%2Bwpl0BezeoGoL5O0xklQ9QsRJ4RgshcT8xJoCbP7YI7fW305GPNQQXMZ4v%2FxY8%2F%2FCr%2FbTEHoGIoAwfTe%2FQJRZMJF9PtyBPKfSuhwcgGJlNQWiDzFYhVLN%2B7yG%2BOVyEv%2BjR65ux9g0AB8R36D%2FfBXGq6wzafkAsu51yeS4uOBzA8saDHd315do8GCv89JYfjyn6VGsJF7e83Rq7fJWpCckSH2PmfsP9Q7z5TZ13mFCOqmk%2FK65PY6c%2BHSgrzhu%2FcHunYJOOgwnzREPEmSae8SwJxeE4tcNLCtDc6x3m4%2FW8XgC0GLGbO8xAE6Th7O0g3AfI47yyf3kouRe1CAKNx73tYLmnqNf2Rg3VBemwoZ3yGyolJTqR279NR",
+          "title": "狼蛛F87Pro无线机械键盘客制化三模蓝牙侧刻电竞游戏专用麻将音"
+        },
+        {
+          "id": 13604,
+          "main_image": "https://g-search3.alicdn.com/img/bao/uploaded/i4/i4/2219896111895/O1CN01dM45pw1PrxgUJZI60_!!4611686018427380503-0-item_pic.jpg_580x580q90.jpg",
+          "platform": "taobao",
+          "price": 93.0,
+          "product_url": "https://click.simba.taobao.com/cc_im?p=%BB%FA%D0%B5%BC%FC%C5%CC&s=1914328275&k=2349&e=oDNSyrrhWgfZYhzZJhAh9cvq8XUnU15ciZXequTXEq2IPuPCGBaqW9kBlckmYps9VC5x3AJBXpnRjJTnd6Qk0SJaL6iLm4K9O5o65uA%2FzUDGXBPltNSPcFYVl6eR%2BP9k5aY%2FH4Gczfx55w6NvZ64HXYcZkGC2X2gSAqmEdqoaZEZ%2Bn%2B%2FUFRQpYRxqKbGNinyKEqiDja5pX1snfD0aShHw%2BYDS8Rka%2Bx8ZmIF2ASblD3M4nWFIKwKOnUMzRypwt145hWMlJOSnHFIPGT4x4ZCkIvHhgAAWfKUmbI37KFmFoGwrk3AZ89Ci23%2Bm4CxbfEazeEETyqJLEYX0ADCYoaxFH0jm%2BXDal2qDzmMmVpqQAes5VJhxCNJ66ieVdqJQifS%2FIPhqJfq1K57UjVoP3SULUbKHHQm9hpH0xjA1uRmX3TBn3l58il8yOrOIgltYLuV03MbTFwsJeMdMJdQduEXxsbbIroJ7c%2B9Ynlxmhw2JfyB3nUzGN%2FPzG6FCApTKS%2BQRt86AAld1LxCP4ahzvHwTZFeQ1ZisIW5TspmABcSSrq5KaEGntRdWb0VgfMRcReGGIXg%2Bk9NnpQmoxfajiGVZcApNqd7axuXQ0y8vokO2Lq4JHN4uSDyn20aN6fyyctv061F%2FxiAh%2FaC1gGV3Nv9zZGWaflckFmSCDyf4ssR34PGBgZYBpnMNiYNpSK4g%2Be3ygFamMIaOaKz5%2Fx6vOMgwHEnUwXU3SRZ2ss5MMrpMlhV12cwgqB5AQAxnsuKQFZVqluXMqYXCX%2BHAqUylg2nYq7vD24jF4OZmyF4u9AYsv5%2BTiS5nrFbVuds2H3jcFxRLmnqNf2Rg3VBemwoZ3yGypAjFzZDS4aTD%2Fk77L",
+          "title": "联想GK10机械键盘98键电竞游戏办公键鼠套装打字瓦三角洲电脑专用"
+        },
+        {
+          "id": 13633,
+          "main_image": "https://g-search2.alicdn.com/img/bao/uploaded/i4/i4/2219389313997/O1CN01CZDYhE1fOgBxhPDle_!!4611686018427380685-0-item_pic.jpg_580x580q90.jpg",
+          "platform": "taobao",
+          "price": 89.0,
+          "product_url": "https://click.simba.taobao.com/cc_im?p=%BB%FA%D0%B5%BC%FC%C5%CC&s=2048561480&k=2329&e=Jl3c9pNXvZgD96eYCZyahsEnubZR6pYTPtlgkyMo5OwlGDsKsakAqfmiMqqmX%2B7MrGQwi81%2F5w2P72YtnxcjQIu%2BIZIB6np5MdQMO9alcM12aPPh2zC%2BmJ9N1wvU6YflYhYts9bATJFXRKcr9VdzLj41%2FvRDdsAe9%2FVmyJ0oBJanud8Lgn0Ble6lBBuNAdS3RveRa4lmZoRpWYvuTfGbwMHmKrfe41pwA%2F6lOeoSdwhi4poaIDGfVQxjMPeYtkmOrdtoewUWq4ywetaUhRbsOfnagvR8RwsodxapHi0yJ4cr%2Bp1aWxMhDIexsPIORVLVayFMYnCXF%2BDoyo%2FI6hXiYUu7zjxg2xXGSlwThgFRUAZjyyAm2kQiXeDeM2KX36FZfUPTpp32WzsTRgjq2kaxe%2Fyx%2FExbqkEG6TzQ%2BItaUV66cZMP%2B466Uo63K%2FehS6eKpNj2Kqzg%2FEnUEELXWpgb5KGsR1Nz0gMcEAMXuJx1%2BxQ2OvJ2zJ1H%2BBLkrW%2FgDVehso4OoIm9emM8hx27T%2BKFO%2BCseQaJ4Glum%2FTnGmbSS656HRgzIrYJdJhLkbF4qlbBL7C1Px41NctdnRDGL3nPgwj9yHcp8E6TdJMuls3oTBKDIsrENQecTrSiWe5MrSJAFqLED7U%2BE3c8r5jSlVcmVFdvNklEETgd5BNBJpCR8qcmvP1ZvkvzVLE3gjX%2BY17i9IPUT7%2Br6cw%2BxNrVUzMV11D3WJakyQNGlDh79hPU%2FfPXpsWaVipokJWm83C2tdn3kFFhxtcttkmHvLsqOIGeICf39N%2FtC8hjbZcQsD5PMbuTaB1T7sVOcVLYA6qMCdkUFDRqlgzxAKZ4cyDJPPtxQs3o39",
+          "title": "AOC GK410pro机械键盘有线104键电竞游戏办公台式鼠标套装专用"
+        },
+        {
+          "id": 13606,
+          "main_image": "https://g-search3.alicdn.com/img/bao/uploaded/i4/i3/2219488765280/O1CN0131RP1w1osIMNRVgbf_!!4611686018427381088-0-item_pic.jpg_580x580q90.jpg",
+          "platform": "taobao",
+          "price": 93.0,
+          "product_url": "https://click.simba.taobao.com/cc_im?p=%BB%FA%D0%B5%BC%FC%C5%CC&s=1914328275&k=2433&e=AfbnDvsV8OPZYhzZJhAh9cvq8XUnU15ciZXequTXEq2IPuPCGBaqW9kBlckmYps9VC5x3AJBXplqmEoYMWwrKa6iTfIQH%2FRfgmnqo8aT%2F0t%2B0ZCc9zkP4VYVl6eR%2BP9k5aY%2FH4Gczfx55w6NvZ64HXYcZkGC2X2gSAqmEdqoaZEZ%2Bn%2B%2FUFRQpYRxqKbGNinyKEqiDja5pX1snfD0aShHw%2BYDS8Rka%2Bx8ZmIF2ASblD3M4nWFIKwKOnUMzRypwt145hWMlJOSnHFIPGT4x4ZCkIvHhgAAWfKUmbI37KFmFoGwrk3AZ89Ci23%2Bm4CxbfEazeEETyqJLEYX0ADCYoaxFH0jm%2BXDal2qDzmMmVpqQAes5VJhxCNJ66ieVdqJQifS%2FIPhqJfq1K57UjVoP3SULUbKHHQm9hpH0xjA1uRmX3TBn3l58il8yOrOIgltYLuV03MbTFwsJeMdMJdQduEXxr4CmVR3USpyglUVK52z0OjM9w3kbOMzWYdiLhfBUYlAmFR%2FH7Czgv4T6hR6Xyqw7LPJWTTywHEcLg1ooBJ5a4BJdbIAI3U%2F1tzgbmMWlHQbkU1jZrbPTIbp21OP8jhtkikfOw3t0qpa%2Fqgxj%2BAh2zg7RjYCFhmqWnbMs0peUNlyQLdkeHNkIeU39X9FUUgVb6N8w89EfNzUt8CqIAB5c%2Bhcas6LjgzjGg3FwfhxGAVgmvv0x%2BDMXooT5CN9IOA0d9ZUfVPqeH9Zmg4AD8ubjqD7mBCITGZqmioMZ1EfDyzdGFVKONWaTo7ymJsz3kiCvTpJ0%2BMWs%2BO%2Bu9bQua25Ch4aVjXwbr4Bh%2F4q%2B1qJjIOlL5bTzfRTBMg3ZFt5kQpaxecRaZn9vOya8a",
+          "title": "狼蛛WiN60/68磁轴机械键盘RT电竞游戏FPS打瓦三角洲有线电脑专用"
+        },
+        {
+          "id": 13607,
+          "main_image": "https://g-search3.alicdn.com/img/bao/uploaded/i4/i1/2216815049714/O1CN01pLaHIC2Ld4UdI4Jle_!!4611686018427386866-0-item_pic.jpg_580x580q90.jpg",
+          "platform": "taobao",
+          "price": 93.0,
+          "product_url": "https://click.simba.taobao.com/cc_im?p=%BB%FA%D0%B5%BC%FC%C5%CC&s=1914328275&k=2337&e=EYyfQ5BbnTbZYhzZJhAh9cvq8XUnU15ciZXequTXEq2IPuPCGBaqW9kBlckmYps9VC5x3AJBXpmsBgTIjO4%2FaW9KyUsulpvkS6Pmk1PB2bzGXBPltNSPcFYVl6eR%2BP9k5aY%2FH4Gczfx55w6NvZ64HXYcZkGC2X2gSAqmEdqoaZEZ%2Bn%2B%2FUFRQpYRxqKbGNinyKEqiDja5pX1snfD0aShHw%2BYDS8Rka%2Bx8ZmIF2ASblD3M4nWFIKwKOnUMzRypwt145hWMlJOSnHFIPGT4x4ZCkIvHhgAAWfKUmbI37KFmFoGwrk3AZ89Ci23%2Bm4CxbfEazeEETyqJLEYX0ADCYoaxFH0jm%2BXDal2qDzmMmVpqQAes5VJhxCNJ66ieVdqJQifS%2FIPhqJfq1K57UjVoP3SULUbKHHQm9hpH0xjA1uRmX3TBn3l58il8yOrOIgltYLuV03MbTFwsJeMdMJdQduEXxsbbIroJ7c%2B9xgelkc2kwfYSRKEkDoW32Gk3vO94d4VQVP%2Bbj97sb0pe2G3HXaDDv6zHgARRyn9GrTpWBTLJ696PdmD7rrBJ6FOirimJLIYN3edB72nJHHV0%2Bp4ykOcgDGHUpD0Wzs%2BYCjQMr14ItfJVtAF4B1bFHzUkxhR1tZTLwzafkAsu51zHf4iB0GBu2rJvf7u%2FmaGH0ECiHYJm56wOQU46ExlJS%2FPSmmhP9Et85ypXSQFAJDB3ER3n3QcplOPF1CWRmx5GVk0r7yhqgvalhED720hGuv9egmYHVrW5I8vuA%2B87jOL6YH07U74IEABxbONpGDpeof32d8EReLVENamvsHTagyJjgdFzimveZr6SVfGOZ3l1hFVOmxpYoNdUicLPJ%2BoFED9e5%2FZpkJ",
+          "title": "狼蛛WiN60/68HE磁轴机械键盘RT电竞游戏FPS有线RGB电脑外设专用"
+        },
+        {
+          "id": 13608,
+          "main_image": "https://g-search1.alicdn.com/img/bao/uploaded/i4/i3/2219982339341/O1CN01rhbDAP2IsEixQXr3p_!!4611686018427387149-0-item_pic.jpg_580x580q90.jpg",
+          "platform": "taobao",
+          "price": 73.9,
+          "product_url": "https://click.simba.taobao.com/cc_im?p=%BB%FA%D0%B5%BC%FC%C5%CC&s=1914328275&k=2369&e=lBksMDqdw8%2FZYhzZJhAh9cvq8XUnU15ciZXequTXEq2IPuPCGBaqW9kBlckmYps9VC5x3AJBXpmaMqogkZ2SPdOmQToWU90IHpSt%2FwE6pWd%2B0ZCc9zkP4VYVl6eR%2BP9k5aY%2FH4Gczfx55w6NvZ64HXYcZkGC2X2gSAqmEdqoaZEZ%2Bn%2B%2FUFRQpYRxqKbGNinyKEqiDja5pX1snfD0aShHw%2BYDS8Rka%2Bx8ZmIF2ASblD3M4nWFIKwKOnUMzRypwt145hWMlJOSnHFIPGT4x4ZCkIvHhgAAWfKUmbI37KFmFoGwrk3AZ89Ci23%2Bm4CxbfEazeEETyqJLEYX0ADCYoaxFH0jm%2BXDal2qDzmMmVpqQAes5VJhxCNJ66ieVdqJQifS%2FIPhqJfq1K57UjVoP3SULUbKHHQm9hpH0xjA1uRmX3TBn3l58il8yPttH3KMmLHOsTz%2Bhfv3ogU694KJPe6lGQIFPCTN5%2FQyy6gObgLIoyRVMUEesIIgxMbbIroJ7c%2B9GJtdktE7x8kEUacGxoMI28%2BuAHcp74xkgNd66BlTFcmf4JjVXePrDLsjvUIyUtoofe7qKqM5hmsWQ8sPoM357zxmf%2FxyR9azLP9IpFYYZaAaV5ddQ7W5bJ9klg5QLTdLwMoGuUSvF0WIayDV5OOMZFYgl0aDcakSwzafkAsu51xoGuoMAp8KNYqc9a%2FyQgb54Ky6r8gk91%2Bw7ZTP9Kq8dPHsv6FGF0tuk6X8jMX9AinMepdBHh9D0UlN1qkowZPV%2BuGChVgHaIVq8tdfD0yfqIGTSMRUNRF3L8t744KnvpOahHKotZ2WF5hOoF5T8jfytC4vIN%2BLxt8HGidLGOhFRuKTYlOM7q68qiXEey",
+          "title": "联想机械键盘有线104键极光青红茶轴台式电脑笔记本电竞游戏专用"
+        },
+        {
+          "id": 13609,
+          "main_image": "https://g-search1.alicdn.com/img/bao/uploaded/i4/i3/2208107730359/O1CN01qU8uto1EWTE7SV5OA_!!4611686018427385271-0-item_pic.jpg_580x580q90.jpg",
+          "platform": "taobao",
+          "price": 88.0,
+          "product_url": "https://click.simba.taobao.com/cc_im?p=%BB%FA%D0%B5%BC%FC%C5%CC&s=1914328275&k=2337&e=xfta94fnQf7ZYhzZJhAh9cvq8XUnU15ciZXequTXEq2IPuPCGBaqW9kBlckmYps9VC5x3AJBXpmrasq%2BDJSTpMamJ8erlB8FFATmfhK8LUHGXBPltNSPcFYVl6eR%2BP9k5aY%2FH4Gczfx55w6NvZ64HXYcZkGC2X2gSAqmEdqoaZEZ%2Bn%2B%2FUFRQpYRxqKbGNinyKEqiDja5pX1snfD0aShHw%2BYDS8Rka%2Bx8ZmIF2ASblD3M4nWFIKwKOnUMzRypwt145hWMlJOSnHFIPGT4x4ZCkIvHhgAAWfKUmbI37KFmFoGwrk3AZ89Ci23%2Bm4CxbfEazeEETyqJLEYX0ADCYoaxFH0jm%2BXDal2qDzmMmVpqQAes5VJhxCNJ66ieVdqJQifS%2FIPhqJfq1K57UjVoP3SULUbKHHQm9hpH0xjA1uRmX3TBn3l58il8yPttH3KMmLHOIqEz5XbuNiQlHMdHGX5ImMbbIroJ7c%2B9ktM5mVTPB1BHUxBsGnEBDimBhC9he36gsZp0B6zXRR2wEQs9vew6xpPvWariMTmsQM3WPHhxJiQu3tXtSspv3PEyU7MJdMftJkrNYsC0jYPoHqUtqhTM0F1mtPZfGy0aEWZ8Gk5lUU%2FohyrfQ1nnb7cJ0GfQyMH5wzafkAsu51y3SlxVaIb356J5ANgvM7ws7fpQHowo5Khv2TNMr7eKHgmGxjIlAgrzd92clypVXWMQjyhzoXk2IZfDzIgc32ycPAJaDeAkwckoHPyVj2QL4IGTSMRUNRF3L8t744KnvpOahHKotZ2WF5hOoF5T8jfytC4vIN%2BLxt8HGidLGOhFRuKTYlOM7q68qiXEey4pvGrnEWmZ%2Fbzsmk0Wk44PXa8b%2BsDz6LB4SgmI%2BJOG",
+          "title": "狼途LT84机械键盘等高线电竞游戏专用台式电脑笔记本办公客制化"
+        },
+        {
+          "id": 13610,
+          "main_image": "https://g-search3.alicdn.com/img/bao/uploaded/i4/i1/2330335711/O1CN01d8w8qm1s3h0ADONBp_!!4611686018427386335-0-item_pic.jpg_580x580q90.jpg",
+          "platform": "taobao",
+          "price": 78.0,
+          "product_url": "https://click.simba.taobao.com/cc_im?p=%BB%FA%D0%B5%BC%FC%C5%CC&s=1914328275&k=2317&e=cSD0tRA7ICrZYhzZJhAh9cvq8XUnU15ciZXequTXEq2IPuPCGBaqW9kBlckmYps9VC5x3AJBXpkXouF6EGE91kilxS4K2wf2jiqwJyh0d7bGXBPltNSPcFYVl6eR%2BP9k5aY%2FH4Gczfx55w6NvZ64HXYcZkGC2X2gSAqmEdqoaZEZ%2Bn%2B%2FUFRQpYRxqKbGNinyKEqiDja5pX1snfD0aShHw%2BYDS8Rka%2Bx8ZmIF2ASblD3M4nWFIKwKOnUMzRypwt145hWMlJOSnHFIPGT4x4ZCkIvHhgAAWfKUmbI37KFmFoGwrk3AZ89Ci23%2Bm4CxbfEazeEETyqJLEYX0ADCYoaxFH0jm%2BXDal2qDzmMmVpqQAes5VJhxCNJ66ieVdqJQifS%2FIPhqJfq1K57UjVoP3SULUbKHHQm9hpH0xjA1uRmX3TBn3l58il8yOrOIgltYLuV03MbTFwsJeMdMJdQduEXxsbbIroJ7c%2B9GMdPy%2FiKatYSVXhc7zUwAj1JGadMiODmizZdVscfvARXOnh6p4J0%2B3THL94ZE65rCkcaRcEEMmmyqvYZ0MXb%2Fbc5LLkde0rSOJnqbDekuBl0CdjPCDYRMx2LlySlZ9Kmp9NxN6g5dOhQ9tt0m38I3VrpkcrxFJgHwzafkAsu51wHmH1fpu3omBB9LA%2FAlQM6CPIiIjaZiyCBqi1w9rosROdP8yXgHTfP8v4R6UAv8p4As9BzmgYmd86cqVuR5mEXw152RaknbiX0b9T24JXjC7oozQk4J9Pc%2BmB9O1O%2BCBAAcWzjaRg6XqH99nfBEXi1RDWpr7B02oN0EUJZ8o%2FAe2a%2BklXxjmd5xL14vd2YoPECw6Sgl5OndIfGlVc%2F6sx%2BelQokcWK",
+          "title": "达尔优EK815机械键盘108键真机械合金版黑青红茶轴电竞游戏专用"
+        },
+        {
+          "id": 13639,
+          "main_image": "https://g-search1.alicdn.com/img/bao/uploaded/i4/i2/2215632935331/O1CN014rHbnk1pFeXYWYpaf_!!4611686018427386275-0-item_pic.jpg_580x580q90.jpg",
+          "platform": "taobao",
+          "price": 79.9,
+          "product_url": "https://click.simba.taobao.com/cc_im?p=%BB%FA%D0%B5%BC%FC%C5%CC&s=2048561480&k=2381&e=wyf5rVsgnaoD96eYCZyahsEnubZR6pYTPtlgkyMo5OwlGDsKsakAqfmiMqqmX%2B7MrGQwi81%2F5w2XnJI1jpHorYl8%2BhFP4Xl9RsUMvYvjTuZrOJ9pIa8xU59N1wvU6YflYhYts9bATJFXRKcr9VdzLj41%2FvRDdsAe9%2FVmyJ0oBJanud8Lgn0Ble6lBBuNAdS3RveRa4lmZoRpWYvuTfGbwMHmKrfe41pwA%2F6lOeoSdwhi4poaIDGfVQxjMPeYtkmOrdtoewUWq4ywetaUhRbsOfnagvR8RwsodxapHi0yJ4cr%2Bp1aWxMhDIexsPIORVLVayFMYnCXF%2BDoyo%2FI6hXiYUu7zjxg2xXGSlwThgFRUAZjyyAm2kQiXeDeM2KX36FZfUPTpp32WzsTRgjq2kaxe%2Fyx%2FExbqkEG6TzQ%2BItaUV66cZMP%2B466Uo63K%2FehS6eKpNj2Kqzg%2FEnUEELXWpgb5CWbayD%2FUtDu9H3VkVy0ejdw1%2BzhLxEPI1vq%2FtMacr5tocHkTgtXilcsGBy5cJdLEoY%2BMWnwjDes0dCUfz%2BL1ZpAyak3PuG7Cni7rSDDx8OlxGUSYDVJdHBopQ6nuKJoaST09MNqlz4JpTLvvU2IQrLZUF0roIdJWtc129o3mxAhU4aCH1inpc%2Bc48cYo4e%2Bd4v4059mhqQaSMwIGcxt2hpjFPfRzbs8nlAAT%2B5kpYrayEy5SUz6PERQ%2BzzeuZEPHTCgcz4v5G%2Bf3xmv613Q4orjvZr4DbrVHuu%2BVCkF6vy1WuQF1NP25h%2FQK1u3%2FYrAU%2BebEDz%2FqP1Q8RUdMNv4Ecf9ykYW5qH40KUEOXuYY0Pv%2Bvqecx00YSV%2FedagYh",
+          "title": "联想极光104键机械键盘GK10电竞游戏女生办公台式笔记本青红茶轴"
+        },
+        {
+          "id": 13535,
+          "main_image": "https://g-search1.alicdn.com/img/bao/uploaded/i4/i2/2213920268321/O1CN0173gZdJ2BL4ns9gvjr_!!4611686018427379745-0-item_pic.jpg_580x580q90.jpg",
+          "platform": "taobao",
+          "price": 179.35,
+          "product_url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWMHir2cKgB89rR49EGRzy8HroF1TmeAsa6orZQSKaHHG3&spm=a21n57.1.item.14",
+          "title": "MCHOSE迈从G87 V2客制化机械键盘gasket结构无线三模电竞游戏办公"
+        },
+        {
+          "id": 13641,
+          "main_image": "https://g-search3.alicdn.com/img/bao/uploaded/i4/i2/2181507237/O1CN01nUM8lD23KbEwQoLFc_!!0-item_pic.jpg_580x580q90.jpg",
+          "platform": "taobao",
+          "price": 83.0,
+          "product_url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWRHMUzgUMr5ym1V3wZvG1kFzTGuFbxAcMepfbfwhV4Rtm&spm=0.0.item.17",
+          "title": "狼蛛S99无线蓝牙键盘机械手感笔记本电脑办公电竞游戏有线F高颜值"
+        },
+        {
+          "id": 13643,
+          "main_image": "https://g-search3.alicdn.com/img/bao/uploaded/i4/i3/754398417/O1CN01FMwXzx2C32okStoEa_!!4611686018427385041-0-item_pic.jpg_580x580q90.jpg",
+          "platform": "taobao",
+          "price": 159.0,
+          "product_url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWZLKuiBDLBGARF8Ti4xgu8VXdX4HJVjDpc7XRRxUjT62V&spm=0.0.item.19",
+          "title": "狼蛛S98无线三模机械键盘蓝牙电竞游戏电脑办公热插拔键鼠套装"
+        },
+        {
+          "id": 13612,
+          "main_image": "https://gw.alicdn.com/imgextra/O1CN0110wVAC1tuC5XO3uiM_!!1085315961-0-picasso.jpg_580x580q90.jpg",
+          "platform": "taobao",
+          "price": 284.0,
+          "product_url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWSsSXyUGAyVA8BwTjhCpDgXhhtVAggRMAoBkFksBQFyMj&spm=a21n57.1.item.19",
+          "title": "Razer雷蛇黑寡妇蜘蛛标准版104键绿轴电竞电脑游戏有线机械键盘"
+        },
+        {
+          "id": 13644,
+          "main_image": "https://gw.alicdn.com/imgextra/O1CN01bOtJ132I6970IVgtl_!!2215152569236.png_580x580q90.jpg",
+          "platform": "taobao",
+          "price": 44.93,
+          "product_url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWW5PSAMtUvNYZkeKzeBizn83PdRb31kHgxFHXs6d7aEFw&spm=0.0.item.20",
+          "title": "锐蚁F61有线背光机械键盘便携小键盘电脑游戏办公外设61键茶红轴"
+        },
+        {
+          "id": 13645,
+          "main_image": "https://g-search2.alicdn.com/img/bao/uploaded/i4/i1/2215348672189/O1CN018pFALV1S2c80OnpLp_!!4611686018427385533-0-item_pic.jpg_580x580q90.jpg",
+          "platform": "taobao",
+          "price": 379.0,
+          "product_url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWVPpvY2vxg9hxDfNJSMLzV3bXkHon3EoFdZR8MQeCA7CP&spm=0.0.item.21",
+          "title": "VGN V98proV3极地狐无线三模客制化电竞机械键盘蓝牙办公静音键盘"
+        },
+        {
+          "id": 13647,
+          "main_image": "https://g-search3.alicdn.com/img/bao/uploaded/i4/i4/2330335711/O1CN01DaMMu51s3gwOotfJe_!!4611686018427386335-0-item_pic.jpg_580x580q90.jpg",
+          "platform": "taobao",
+          "price": 142.72,
+          "product_url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWZVGGFemLnKHcyzKm4Kk6eJAJoBZ1v43PaaJgsuYdUZzq&spm=0.0.item.23",
+          "title": "达尔优机械键盘EK812有线真机械键盘电竞游戏台式电脑笔记本办公"
+        },
+        {
+          "id": 13646,
+          "main_image": "https://g-search2.alicdn.com/img/bao/uploaded/i4/i1/2123345001/O1CN01GxaBAb1moVqVbrCcF_!!4611686018427382889-0-item_pic.jpg_580x580q90.jpg",
+          "platform": "taobao",
+          "price": 93.9,
+          "product_url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWTYZc2MwVmREfUwFAnriT4jj5XYEbF8D4R5sTqiJgivrm&spm=0.0.item.22",
+          "title": "狼途T98客制化机械键盘无线蓝牙三模热插拔电脑办公电竞游戏专用"
+        },
+        {
+          "id": 13648,
+          "main_image": "https://gw.alicdn.com/imgextra/O1CN01tYdv5Z2AResbXMWzh_!!2211491648200-0-picasso.jpg_580x580q90.jpg",
+          "platform": "taobao",
+          "price": 281.0,
+          "product_url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWYtXJDuSK28ZVkzMTTgFcKyZuB1kXTYMmARe8abVVLSPP&spm=0.0.item.24",
+          "title": "Razer雷蛇黑寡妇蜘蛛标准版X竞技版电脑游戏电竞机械键盘鼠标套装"
+        },
+        {
+          "id": 13649,
+          "main_image": "https://g-search3.alicdn.com/img/bao/uploaded/i4/i1/249789133/O1CN01BLmlQf2HKy07XJFNi_!!0-item_pic.jpg_580x580q90.jpg",
+          "platform": "taobao",
+          "price": 99.0,
+          "product_url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWYzE4jwub8cWAu8yQFRbshtebaarrgEWVhUbaGWA4qS4R&spm=0.0.item.25",
+          "title": "雷柏V500PRO机械键盘黑青茶红轴游戏电竞台式笔记本电脑办公专用"
+        },
+        {
+          "id": 13652,
+          "main_image": "https://gw.alicdn.com/imgextra/O1CN01eHbTGz1kuLgEec1M5_!!2216333074743-0-picasso.jpg_580x580q90.jpg",
+          "platform": "taobao",
+          "price": 100.0,
+          "product_url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWVpR4xUAzADuAyUNzNxihSXairbEs4ji694Nk2xtv3FKj&spm=0.0.item.28",
+          "title": "狼蛛F2088Air三模机械键盘无线蓝牙电竞游戏办公台式电脑108键鼠"
+        },
+        {
+          "id": 13584,
+          "main_image": "https://g-search3.alicdn.com/img/bao/uploaded/i4/i3/2213920268321/O1CN01n3VTSn2BL4nsVFqVR_!!4611686018427379745-0-item_pic.jpg_580x580q90.jpg",
+          "platform": "taobao",
+          "price": 274.0,
+          "product_url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWMHir2cKgB89rR49EGRzy8HroF1TmeAsa6orZQSKaHHG3&spm=a21n57.1.item.27",
+          "title": "MCHOSE迈从K99 V3客制化机械键盘无线蓝牙三模电竞游戏办公电脑V2"
+        },
+        {
+          "id": 13650,
+          "main_image": "https://gw.alicdn.com/imgextra/O1CN01w1uYjL1RCrNB4afGY_!!428722076-0-picasso.jpg_580x580q90.jpg",
+          "platform": "taobao",
+          "price": 284.0,
+          "product_url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWa7mMLThLhjbT7vutUK1h4G1gnKEU1VzioENCoMyNyZDK&spm=0.0.item.26",
+          "title": "罗技K845机械键盘848客制化办公电脑电竞游戏有线68无线蓝牙三模"
+        },
+        {
+          "id": 13586,
+          "main_image": "https://gw.alicdn.com/imgextra/O1CN017RMqTe1RCrNAxJ61D_!!428722076-0-picasso.jpg_580x580q90.jpg",
+          "platform": "taobao",
+          "price": 434.0,
+          "product_url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWa7mMLThLhjbT7vutUK1h4G1gnKEU1VzioENCoMyNyZDK&spm=a21n57.1.item.29",
+          "title": "罗技K98M无线机械键盘客制化蓝牙游戏电竞办公热插拔大理石轴体"
+        },
+        {
+          "id": 13616,
+          "main_image": "https://g-search1.alicdn.com/img/bao/uploaded/i4/i1/2213920268321/O1CN01mFJUiJ2BL4nsIU8KU_!!4611686018427379745-0-item_pic.jpg_580x580q90.jpg",
+          "platform": "taobao",
+          "price": 224.05,
+          "product_url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWMHir2cKgB89rR49EGRzy8HroF1TmeAsa6orZQSKaHHG3&spm=a21n57.1.item.30",
+          "title": "MCHOSE迈从G98 V2 机械键盘客制化无线三模蓝牙电竞游戏专用pro"
+        },
+        {
+          "id": 13550,
+          "main_image": "https://g-search3.alicdn.com/img/bao/uploaded/i4/i3/2211812908957/O1CN01cYVimX2G2MNw16SBn_!!0-item_pic.jpg_580x580q90.jpg",
+          "platform": "taobao",
+          "price": 103.0,
+          "product_url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWKhjupbrsfGVEGrt74qSNjJBVnFtTEZWToQkFgVANdPtr&spm=a21n57.1.item.32",
+          "title": "狼蛛F2088pro机械键盘有线无线电竞游戏办公台式电脑青茶轴108键"
+        },
+        {
+          "id": 13658,
+          "main_image": "https://g-search3.alicdn.com/img/bao/uploaded/i4/i2/2330335711/O1CN01zOkT5V1s3gwHWQ1KD_!!4611686018427386335-0-item_pic.jpg_580x580q90.jpg",
+          "platform": "taobao",
+          "price": 83.0,
+          "product_url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWZVGGFemLnKHcyzKm4Kk6eJAJoBZ1v43PaaJgsuYdUZzq&spm=0.0.item.35",
+          "title": "达尔优dk100机械键盘87键青轴黑红轴游戏电竞台式笔记本电脑外接"
+        },
+        {
+          "id": 13617,
+          "main_image": "https://g-search2.alicdn.com/img/bao/uploaded/i4/i1/133668489/O1CN01COKvzV2Ca1L3Qgy50_!!4611686018427387529-0-item_pic.jpg_580x580q90.jpg",
+          "platform": "taobao",
+          "price": 146.2,
+          "product_url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWS4niH47en28xuaSTeTchRkkajbCUoo5Ye4KHoLVrR7ww&spm=a21n57.1.item.34",
+          "title": "HP惠普GT87机械键盘侧刻客制化无线三模蓝牙游戏电竞专用电脑办公"
+        },
+        {
+          "id": 13590,
+          "main_image": "https://g-search3.alicdn.com/img/bao/uploaded/i4/i4/133668489/O1CN01OwaFoK2Ca1HqkEtvf_!!4611686018427387529-0-item_pic.jpg_580x580q90.jpg",
+          "platform": "taobao",
+          "price": 130.23,
+          "product_url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWS4niH47en28xuaSTeTchRkkajbCUoo5Ye4KHoLVrR7ww&spm=a21n57.1.item.35",
+          "title": "HP惠普官方机械键盘侧刻电竞游戏笔记本电脑有线键鼠套装办公男女"
+        },
+        {
+          "id": 13659,
+          "main_image": "https://gw.alicdn.com/imgextra/O1CN01yOdsyG1Nj8pGit2iE_!!2745641605-0-picasso.jpg_580x580q90.jpg",
+          "platform": "taobao",
+          "price": 485.1,
+          "product_url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWRqZ3E9vpzh7g225MUGQGsWepd2QAHYDo3NoC6QW78Afc&spm=0.0.item.36",
+          "title": "【520礼物】ROG游侠2 RX机械键盘光轴背光RGB电竞游戏有线IP57游侠RX键盘104键 三角洲 csgo 瓦 玩家国度"
+        },
+        {
+          "id": 13619,
+          "main_image": "https://g-search2.alicdn.com/img/bao/uploaded/i4/i4/2218964443227/O1CN015ohV9C1Zi19eL0YrD_!!2218964443227.png_580x580q90.jpg",
+          "platform": "taobao",
+          "price": 170.0,
+          "product_url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWS5HgZ72QdRFfjBGyq1QvG3pwSa1tKBPmPb8WkbxTHESq&spm=a21n57.1.item.37",
+          "title": "罗技G610机械键盘电竞有线游戏白背光USB接口红轴青轴电脑外设104"
+        },
+        {
+          "id": 13620,
+          "main_image": "https://g-search2.alicdn.com/img/bao/uploaded/i4/i3/2215152569236/O1CN01PP52rW2I698k7fTlq_!!4611686018427382676-0-item_pic.jpg_580x580q90.jpg",
+          "platform": "taobao",
+          "price": 60.7,
+          "product_url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWW5PSAMtUvNYZkeKzeBizn83PdRb31kHgxFHXs6d7aEFw&spm=a21n57.1.item.38",
+          "title": "锐蚁F104有线机械键盘电竞游戏办公104键热插拔键盘青轴茶轴红轴"
+        },
+        {
+          "id": 13663,
+          "main_image": "https://gw.alicdn.com/imgextra/O1CN0100Unsk1tuC5XWUcpe_!!1085315961-0-picasso.jpg_580x580q90.jpg",
+          "platform": "taobao",
+          "price": 284.0,
+          "product_url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWSsSXyUGAyVA8BwTjhCpDgXhhtVAggRMAoBkFksBQFyMj&spm=0.0.item.40",
+          "title": "Razer雷蛇黑寡妇蜘蛛幻彩RGB背光V3粉晶台式电脑电竞游戏机械键盘"
+        },
+        {
+          "id": 13621,
+          "main_image": "https://gw.alicdn.com/imgextra/O1CN01AXytqf1tuC5XXHUyt_!!1085315961-0-picasso.jpg_580x580q90.jpg",
+          "platform": "taobao",
+          "price": 384.0,
+          "product_url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWSsSXyUGAyVA8BwTjhCpDgXhhtVAggRMAoBkFksBQFyMj&spm=a21n57.1.item.40",
+          "title": "Razer雷蛇黑寡妇蜘蛛V3竞技版TKL电脑游戏魔兽RGB背光87机械键盘"
+        },
+        {
+          "id": 13622,
+          "main_image": "https://gw.alicdn.com/imgextra/O1CN01bhPgmw1eG9Dlg7HRD_!!1962433843-0-picasso.jpg_580x580q90.jpg",
+          "platform": "taobao",
+          "price": 129.0,
+          "product_url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWP7qNG9Xh6ie4NtU5E1EVUwz3viasEwvD7J18FXDfESA1&spm=a21n57.1.item.41",
+          "title": "Acer宏碁机械键盘鼠标套装无线蓝牙有线68键办公游戏电脑笔记本用"
+        },
+        {
+          "id": 13623,
+          "main_image": "https://g-search3.alicdn.com/img/bao/uploaded/i4/i3/690218342/O1CN01l3LPZv2BUh5XIV3xA_!!4611686018427381094-0-item_pic.jpg_580x580q90.jpg",
+          "platform": "taobao",
+          "price": 123.0,
+          "product_url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWXvditaPfo5VA7pipoMJpJnmszq1Sm3UTdUPEoCTrSEVw&spm=a21n57.1.item.42",
+          "title": "达尔优石墨金有线无线2.4g机械键盘男女生办公电竞游戏打字通用"
+        },
+        {
+          "id": 13665,
+          "main_image": "https://gw.alicdn.com/imgextra/O1CN01hwUYEk1KsLwcJkInI_!!1661941219-0-picasso.jpg_580x580q90.jpg",
+          "platform": "taobao",
+          "price": 386.1,
+          "product_url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWan6M6ox1crx7FPx9SHheqwCW4e4KMeXtRz5UUUVSBGyr&spm=0.0.item.42",
+          "title": "CHERRY樱桃MX3.0S机械键盘铝坨坨无线有线108键游戏办公蓝牙三模"
+        },
+        {
+          "id": 13664,
+          "main_image": "https://g-search2.alicdn.com/img/bao/uploaded/i4/i1/3317301795/O1CN01EZULGD1P89bWMffC5_!!0-item_pic.jpg_580x580q90.jpg",
+          "platform": "taobao",
+          "price": 78.0,
+          "product_url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWPHEaAJVqERmTe8TpvrKV7PR4qpihELmhnYxQyRZSap3L&spm=0.0.item.41",
+          "title": "达尔优EK815有线游戏真机械键盘青轴茶轴红轴黑轴笔记本台式电脑"
+        },
+        {
+          "id": 13563,
+          "main_image": "https://g-search3.alicdn.com/img/bao/uploaded/i4/i4/2217827827179/O1CN01Xz0NXM22u2TZ8v7Hw_!!4611686018427387371-0-item_pic.jpg_580x580q90.jpg",
+          "platform": "taobao",
+          "price": 399.0,
+          "product_url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWZ2UZFV2fQmPWGAAohFoJ3i1JCZwciJfgnhZ8LXjskLpj&spm=a21n57.1.item.45",
+          "title": "WOB rainy75机械键盘铝合金无线蓝牙客制化电脑电竞游戏办公雨75"
+        },
+        {
+          "id": 13564,
+          "main_image": "https://g-search1.alicdn.com/img/bao/uploaded/i4/i4/2123345001/O1CN018Z29ii1moVnG1lnl3_!!4611686018427382889-0-item_pic.jpg_580x580q90.jpg",
+          "platform": "taobao",
+          "price": 126.24,
+          "product_url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWTYZc2MwVmREfUwFAnriT4jj5XYEbF8D4R5sTqiJgivrm&spm=a21n57.1.item.46",
+          "title": "狼途T75雾透键帽机械键盘客制化三模无线蓝牙电脑游戏电竞专用RGB"
+        },
+        {
+          "id": 13624,
+          "main_image": "https://g-search3.alicdn.com/img/bao/uploaded/i4/i1/2216997911524/O1CN011oZh9W1N82hY5S0PK_!!4611686018427386852-0-item_pic.jpg_580x580q90.jpg",
+          "platform": "taobao",
+          "price": 210.0,
+          "product_url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWL4LuayoGg4zGyKKBcbLkveghqCfefJhMhE7ZiUDgR4g8&spm=a21n57.1.item.47",
+          "title": "漫步猫Z108无线蓝牙有线机械键盘女生办公可爱麻将音静音108键RGB"
+        },
+        {
+          "id": 13625,
+          "main_image": "https://g-search3.alicdn.com/img/bao/uploaded/i4/i3/2330335711/O1CN018uDejd1s3gu2N0cI2_!!0-item_pic.jpg_580x580q90.jpg",
+          "platform": "taobao",
+          "price": 89.0,
+          "product_url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWZVGGFemLnKHcyzKm4Kk6eJAJoBZ1v43PaaJgsuYdUZzq&spm=a21n57.1.item.48",
+          "title": "达尔优机械键盘EK810合金版黑青红茶轴电竞游戏有线三模电脑办公"
+        },
+        {
+          "id": 13626,
+          "main_image": "https://g-search2.alicdn.com/img/bao/uploaded/i4/i4/133668489/O1CN01pzkSko2Ca1HwzTLPq_!!4611686018427387529-0-item_pic.jpg_580x580q90.jpg",
+          "platform": "taobao",
+          "price": 93.0,
+          "product_url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWS4niH47en28xuaSTeTchRkkajbCUoo5Ye4KHoLVrR7ww&spm=a21n57.1.item.49",
+          "title": "惠普机械键盘键鼠套装鼠标电竞游戏笔记本电脑键盘台式男女生办公"
+        },
+        {
+          "id": 13638,
+          "main_image": "https://g-search3.alicdn.com/img/bao/uploaded/i4/i3/2217042207668/O1CN01JJxKud26W0AL3DNo6_!!4611686018427380660-0-item_pic.jpg_580x580q90.jpg",
+          "platform": "taobao",
+          "price": 79.0,
+          "product_url": "https://click.simba.taobao.com/cc_im?p=%BB%FA%D0%B5%BC%FC%C5%CC&s=2048561480&k=2317&e=L2SbmqsyvvgD96eYCZyahsEnubZR6pYTPtlgkyMo5OwlGDsKsakAqfmiMqqmX%2B7MrGQwi81%2F5w2wKXXmpFwoRG4TE9bazRFmhXvGDCoAfLkR0XOry6ecSJ9N1wvU6YflYhYts9bATJFXRKcr9VdzLj41%2FvRDdsAe9%2FVmyJ0oBJanud8Lgn0Ble6lBBuNAdS3RveRa4lmZoRpWYvuTfGbwMHmKrfe41pwA%2F6lOeoSdwhi4poaIDGfVQxjMPeYtkmOrdtoewUWq4ywetaUhRbsOfnagvR8RwsodxapHi0yJ4cr%2Bp1aWxMhDIexsPIORVLVayFMYnCXF%2BDoyo%2FI6hXiYUu7zjxg2xXGSlwThgFRUAZjyyAm2kQiXeDeM2KX36FZfUPTpp32WzsTRgjq2kaxe%2Fyx%2FExbqkEG6TzQ%2BItaUV66cZMP%2B466UppFSrrbUfH9nQfs70gnsGLzNP5yIFPM0SOGhT44CUvlDD3ZXJmKGVKotMGxMJluJRuaAM5AEWhcepFN0mv80gZtrP%2FvumVmnV6hiA9qp3U1yI%2BoQSnUeLNOujqyBhveKmWJYn5hmf%2BQexVO%2Bn8QmwKPhlnB%2BcrQAoZcSg0wPA90d02tfeJrdHcI49UulalE42MU99HNuzyeXAkn73o7MyqedSWIc4ZToFD7PN65kQ8dS8UvrxlzUKrRZwuKDTgmKD1ECT2BmKxj0fTCrehZ1nUYVRSD2Ho%2FBfh001n%2FQkldUDdtEjZPFGfSvpo2d5A4QS94vwUvZektVY1nc%2Fd32QFowOFTRm%2BLlBVd12uD0BRTGqHVdUZLvk0GzxmpQctNUbGgciihzV8ImxPUuq3aNhPbjbQmr1%2FZEC8CFUJwaQeszCHQfR",
+          "title": "狼蛛F3087机械键盘游戏电竞专用有线键鼠套装鼠标耳机三件套外设"
+        },
+        {
+          "id": 13651,
+          "main_image": "https://gw.alicdn.com/imgextra/O1CN01hHVmaW2I694HOtlHc_!!2215152569236.png_580x580q90.jpg",
+          "platform": "taobao",
+          "price": 70.3,
+          "product_url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWW5PSAMtUvNYZkeKzeBizn83PdRb31kHgxFHXs6d7aEFw&spm=0.0.item.27",
+          "title": "锐蚁F98机械键盘有线98配列热插拔办公电竞游戏键盘侧刻全键无冲"
+        },
+        {
+          "id": 13672,
+          "main_image": "https://g-search1.alicdn.com/img/bao/uploaded/i4/i3/2032166872/O1CN01shHXhv20dQckJEL4g_!!2032166872.jpg_580x580q90.jpg",
+          "platform": "taobao",
+          "price": 214.0,
+          "product_url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWKdyfskxuZHwuP1U7ZvFdV2thoQy6uE7cv6SxULm2TuU2&spm=0.0.item.49",
+          "title": "Razer雷蛇键盘黑寡妇蜘蛛标准电竞游戏台式电脑专用背光机械键盘"
+        }
+      ]
+    },
+    "product_comparisons": {
+      "13535": {
+        "beaten_by": [
+          {
+            "price": 179.35,
+            "reason": "同价备选",
+            "title": "MCHOSE迈从G87 V2客制化机械键盘gasket结构无线三模电竞游戏办公"
+          }
+        ],
+        "kept_reason": "评分更高"
+      },
+      "13550": {
+        "beaten_by": [
+          {
+            "price": 103.0,
+            "reason": "同价备选",
+            "title": "狼蛛F2088pro机械键盘有线无线电竞游戏办公台式电脑青茶轴108键"
+          }
+        ],
+        "kept_reason": "评分更高"
+      },
+      "13563": {
+        "beaten_by": [
+          {
+            "price": 399.0,
+            "reason": "同价备选",
+            "title": "WOB rainy75机械键盘铝合金无线蓝牙客制化电脑电竞游戏办公雨75"
+          }
+        ],
+        "kept_reason": "评分更高"
+      },
+      "13564": {
+        "beaten_by": [
+          {
+            "price": 126.24,
+            "reason": "同价备选",
+            "title": "狼途T75雾透键帽机械键盘客制化三模无线蓝牙电脑游戏电竞专用RGB"
+          }
+        ],
+        "kept_reason": "评分更高"
+      },
+      "13584": {
+        "beaten_by": [
+          {
+            "price": 274.0,
+            "reason": "同价备选",
+            "title": "MCHOSE迈从K99 V3客制化机械键盘无线蓝牙三模电竞游戏办公电脑V2"
+          }
+        ],
+        "kept_reason": "评分更高"
+      },
+      "13586": {
+        "beaten_by": [
+          {
+            "price": 434.0,
+            "reason": "同价备选",
+            "title": "罗技K98M无线机械键盘客制化蓝牙游戏电竞办公热插拔大理石轴体"
+          }
+        ],
+        "kept_reason": "评分更高"
+      },
+      "13590": {
+        "beaten_by": [
+          {
+            "price": 130.23,
+            "reason": "同价备选",
+            "title": "HP惠普官方机械键盘侧刻电竞游戏笔记本电脑有线键鼠套装办公男女"
+          }
+        ],
+        "kept_reason": "评分更高"
+      },
+      "13598": {
+        "beaten_by": [
+          {
+            "price": 83.0,
+            "reason": "重复商品",
+            "title": "惠普机械键盘有线青轴侧刻87键女电竞游戏办公笔记本台式电脑专用"
+          },
+          {
+            "price": 83.0,
+            "reason": "同价备选",
+            "title": "惠普机械键盘有线青轴侧刻87键女电竞游戏办公笔记本台式电脑专用"
+          },
+          {
+            "price": 83.0,
+            "reason": "同价备选",
+            "title": "惠普机械键盘有线青轴侧刻87键女电竞游戏办公笔记本台式电脑专用"
+          }
+        ],
+        "kept_reason": "评分更高"
+      },
+      "13601": {
+        "beaten_by": [
+          {
+            "price": 101.0,
+            "reason": "同价备选",
+            "title": "狼蛛F2088Air机械键盘鼠标套装无线有线蓝牙108键电竞游戏办公"
+          }
+        ],
+        "kept_reason": "评分更高"
+      },
+      "13602": {
+        "beaten_by": [
+          {
+            "price": 91.0,
+            "reason": "同价备选",
+            "title": "狼蛛F87键机械键盘侧刻有线F3587插拔轴游戏电竞台式电脑专用外设"
+          }
+        ],
+        "kept_reason": "评分更高"
+      },
+      "13603": {
+        "beaten_by": [
+          {
+            "price": 143.0,
+            "reason": "同价备选",
+            "title": "狼蛛F87Pro无线机械键盘客制化三模蓝牙侧刻电竞游戏专用麻将音"
+          }
+        ],
+        "kept_reason": "评分更高"
+      },
+      "13604": {
+        "beaten_by": [
+          {
+            "price": 93.0,
+            "reason": "同价备选",
+            "title": "联想GK10机械键盘98键电竞游戏办公键鼠套装打字瓦三角洲电脑专用"
+          }
+        ],
+        "kept_reason": "评分更高"
+      },
+      "13606": {
+        "beaten_by": [
+          {
+            "price": 93.0,
+            "reason": "同价备选",
+            "title": "狼蛛WiN60/68磁轴机械键盘RT电竞游戏FPS打瓦三角洲有线电脑专用"
+          }
+        ],
+        "kept_reason": "评分更高"
+      },
+      "13607": {
+        "beaten_by": [
+          {
+            "price": 93.0,
+            "reason": "同价备选",
+            "title": "狼蛛WiN60/68HE磁轴机械键盘RT电竞游戏FPS有线RGB电脑外设专用"
+          }
+        ],
+        "kept_reason": "评分更高"
+      },
+      "13608": {
+        "beaten_by": [
+          {
+            "price": 73.9,
+            "reason": "同价备选",
+            "title": "联想机械键盘有线104键极光青红茶轴台式电脑笔记本电竞游戏专用"
+          }
+        ],
+        "kept_reason": "评分更高"
+      },
+      "13609": {
+        "beaten_by": [
+          {
+            "price": 88.0,
+            "reason": "同价备选",
+            "title": "狼途LT84机械键盘等高线电竞游戏专用台式电脑笔记本办公客制化"
+          }
+        ],
+        "kept_reason": "评分更高"
+      },
+      "13610": {
+        "beaten_by": [
+          {
+            "price": 78.0,
+            "reason": "同价备选",
+            "title": "达尔优EK815机械键盘108键真机械合金版黑青红茶轴电竞游戏专用"
+          }
+        ],
+        "kept_reason": "评分更高"
+      },
+      "13612": {
+        "beaten_by": [
+          {
+            "price": 284.0,
+            "reason": "同价备选",
+            "title": "Razer雷蛇黑寡妇蜘蛛标准版104键绿轴电竞电脑游戏有线机械键盘"
+          }
+        ],
+        "kept_reason": "评分更高"
+      },
+      "13616": {
+        "beaten_by": [
+          {
+            "price": 224.05,
+            "reason": "同价备选",
+            "title": "MCHOSE迈从G98 V2 机械键盘客制化无线三模蓝牙电竞游戏专用pro"
+          }
+        ],
+        "kept_reason": "评分更高"
+      },
+      "13617": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13619": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13620": {
+        "beaten_by": [
+          {
+            "price": 60.7,
+            "reason": "同价备选",
+            "title": "锐蚁F104有线机械键盘电竞游戏办公104键热插拔键盘青轴茶轴红轴"
+          }
+        ],
+        "kept_reason": "评分更高"
+      },
+      "13621": {
+        "beaten_by": [
+          {
+            "price": 384.0,
+            "reason": "同价备选",
+            "title": "Razer雷蛇黑寡妇蜘蛛V3竞技版TKL电脑游戏魔兽RGB背光87机械键盘"
+          }
+        ],
+        "kept_reason": "评分更高"
+      },
+      "13622": {
+        "beaten_by": [
+          {
+            "price": 129.0,
+            "reason": "同价备选",
+            "title": "Acer宏碁机械键盘鼠标套装无线蓝牙有线68键办公游戏电脑笔记本用"
+          }
+        ],
+        "kept_reason": "评分更高"
+      },
+      "13623": {
+        "beaten_by": [
+          {
+            "price": 123.0,
+            "reason": "同价备选",
+            "title": "达尔优石墨金有线无线2.4g机械键盘男女生办公电竞游戏打字通用"
+          }
+        ],
+        "kept_reason": "评分更高"
+      },
+      "13624": {
+        "beaten_by": [
+          {
+            "price": 210.0,
+            "reason": "同价备选",
+            "title": "漫步猫Z108无线蓝牙有线机械键盘女生办公可爱麻将音静音108键RGB"
+          }
+        ],
+        "kept_reason": "评分更高"
+      },
+      "13625": {
+        "beaten_by": [
+          {
+            "price": 89.0,
+            "reason": "同价备选",
+            "title": "达尔优机械键盘EK810合金版黑青红茶轴电竞游戏有线三模电脑办公"
+          }
+        ],
+        "kept_reason": "评分更高"
+      },
+      "13626": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13628": {
+        "beaten_by": [
+          {
+            "price": 113.0,
+            "reason": "同价备选",
+            "title": "狼蛛F2088机械键盘有线鼠标套装108键电竞游戏专用电脑青红茶黑轴"
+          }
+        ],
+        "kept_reason": "评分更高"
+      },
+      "13633": {
+        "beaten_by": [
+          {
+            "price": 89.0,
+            "reason": "同价备选",
+            "title": "AOC GK410pro机械键盘有线104键电竞游戏办公台式鼠标套装专用"
+          }
+        ],
+        "kept_reason": "评分更高"
+      },
+      "13638": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13639": {
+        "beaten_by": [
+          {
+            "price": 79.9,
+            "reason": "同价备选",
+            "title": "联想极光104键机械键盘GK10电竞游戏女生办公台式笔记本青红茶轴"
+          }
+        ],
+        "kept_reason": "评分更高"
+      },
+      "13641": {
+        "beaten_by": [
+          {
+            "price": 83.0,
+            "reason": "同价备选",
+            "title": "狼蛛S99无线蓝牙键盘机械手感笔记本电脑办公电竞游戏有线F高颜值"
+          }
+        ],
+        "kept_reason": "评分更高"
+      },
+      "13643": {
+        "beaten_by": [
+          {
+            "price": 159.0,
+            "reason": "同价备选",
+            "title": "狼蛛S98无线三模机械键盘蓝牙电竞游戏电脑办公热插拔键鼠套装"
+          }
+        ],
+        "kept_reason": "评分更高"
+      },
+      "13644": {
+        "beaten_by": [
+          {
+            "price": 44.93,
+            "reason": "同价备选",
+            "title": "锐蚁F61有线背光机械键盘便携小键盘电脑游戏办公外设61键茶红轴"
+          }
+        ],
+        "kept_reason": "评分更高"
+      },
+      "13645": {
+        "beaten_by": [
+          {
+            "price": 379.0,
+            "reason": "同价备选",
+            "title": "VGN V98proV3极地狐无线三模客制化电竞机械键盘蓝牙办公静音键盘"
+          }
+        ],
+        "kept_reason": "评分更高"
+      },
+      "13646": {
+        "beaten_by": [
+          {
+            "price": 93.9,
+            "reason": "同价备选",
+            "title": "狼途T98客制化机械键盘无线蓝牙三模热插拔电脑办公电竞游戏专用"
+          }
+        ],
+        "kept_reason": "评分更高"
+      },
+      "13647": {
+        "beaten_by": [
+          {
+            "price": 142.72,
+            "reason": "同价备选",
+            "title": "达尔优机械键盘EK812有线真机械键盘电竞游戏台式电脑笔记本办公"
+          }
+        ],
+        "kept_reason": "评分更高"
+      },
+      "13648": {
+        "beaten_by": [
+          {
+            "price": 281.0,
+            "reason": "同价备选",
+            "title": "Razer雷蛇黑寡妇蜘蛛标准版X竞技版电脑游戏电竞机械键盘鼠标套装"
+          }
+        ],
+        "kept_reason": "评分更高"
+      },
+      "13649": {
+        "beaten_by": [
+          {
+            "price": 99.0,
+            "reason": "同价备选",
+            "title": "雷柏V500PRO机械键盘黑青茶红轴游戏电竞台式笔记本电脑办公专用"
+          }
+        ],
+        "kept_reason": "评分更高"
+      },
+      "13650": {
+        "beaten_by": [
+          {
+            "price": 284.0,
+            "reason": "同价备选",
+            "title": "罗技K845机械键盘848客制化办公电脑电竞游戏有线68无线蓝牙三模"
+          }
+        ],
+        "kept_reason": "评分更高"
+      },
+      "13651": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13652": {
+        "beaten_by": [
+          {
+            "price": 100.0,
+            "reason": "同价备选",
+            "title": "狼蛛F2088Air三模机械键盘无线蓝牙电竞游戏办公台式电脑108键鼠"
+          }
+        ],
+        "kept_reason": "评分更高"
+      },
+      "13658": {
+        "beaten_by": [
+          {
+            "price": 83.0,
+            "reason": "同价备选",
+            "title": "达尔优dk100机械键盘87键青轴黑红轴游戏电竞台式笔记本电脑外接"
+          }
+        ],
+        "kept_reason": "评分更高"
+      },
+      "13659": {
+        "beaten_by": [
+          {
+            "price": 485.1,
+            "reason": "同价备选",
+            "title": "【520礼物】ROG游侠2 RX机械键盘光轴背光RGB电竞游戏有线IP57游侠RX键盘104键 三角洲 csgo 瓦 玩家国度"
+          }
+        ],
+        "kept_reason": "评分更高"
+      },
+      "13663": {
+        "beaten_by": [
+          {
+            "price": 284.0,
+            "reason": "同价备选",
+            "title": "Razer雷蛇黑寡妇蜘蛛幻彩RGB背光V3粉晶台式电脑电竞游戏机械键盘"
+          }
+        ],
+        "kept_reason": "评分更高"
+      },
+      "13664": {
+        "beaten_by": [
+          {
+            "price": 78.0,
+            "reason": "同价备选",
+            "title": "达尔优EK815有线游戏真机械键盘青轴茶轴红轴黑轴笔记本台式电脑"
+          }
+        ],
+        "kept_reason": "评分更高"
+      },
+      "13665": {
+        "beaten_by": [
+          {
+            "price": 386.1,
+            "reason": "同价备选",
+            "title": "CHERRY樱桃MX3.0S机械键盘铝坨坨无线有线108键游戏办公蓝牙三模"
+          }
+        ],
+        "kept_reason": "评分更高"
+      },
+      "13672": {
+        "beaten_by": [],
+        "kept_reason": ""
+      }
+    },
+    "product_ids": [
+      13598,
+      13628,
+      13601,
+      13602,
+      13603,
+      13604,
+      13633,
+      13606,
+      13607,
+      13608,
+      13609,
+      13610,
+      13639,
+      13535,
+      13641,
+      13643,
+      13612,
+      13644,
+      13645,
+      13647,
+      13646,
+      13648,
+      13649,
+      13652,
+      13584,
+      13650,
+      13586,
+      13616,
+      13550,
+      13658,
+      13617,
+      13590,
+      13659,
+      13619,
+      13620,
+      13663,
+      13621,
+      13622,
+      13623,
+      13665,
+      13664,
+      13563,
+      13564,
+      13624,
+      13625,
+      13626,
+      13638,
+      13651,
+      13672
+    ],
+    "raw_counts": {
+      "taobao": 94
+    },
+    "samples": {
+      "taobao": [
+        {
+          "platform": "taobao",
+          "price": 83.0,
+          "title": "惠普机械键盘有线青轴侧刻87键女电竞游戏办公笔记本台式电脑专用",
+          "url": "https://item.taobao.com/item.htm?id=993852009648"
+        },
+        {
+          "platform": "taobao",
+          "price": 113.0,
+          "title": "狼蛛F2088机械键盘有线鼠标套装108键电竞游戏专用电脑青红茶黑轴",
+          "url": "https://click.simba.taobao.com/cc_im?p=%BB%FA%D0%B5%BC%FC%C5%CC&s=2048561480&k=2369&e=SlMJgmowHEgD96eYCZyahsEnubZR6pYTPtlgkyMo5OwlGDsKsakAqfmiMqqmX%2B7MrGQwi81%2F5w2Rls%2B%2FCTaarqXGbdid9kBHMNGWIi%2BaarN2aPPh2zC%2BmJ9N1wvU6YflYhYts9bATJFXRKcr9VdzLj41%2FvRDdsAe9%2FVmyJ0oBJanud8Lgn0Ble6lBBuNAdS3RveRa4lmZoRpWYvuTfGbwMHmKrfe41pwA%2F6lOeoSdwhi4poaIDGfVQxjMPeYtkmOrdtoewUWq4ywetaUhRbsOfnagvR8RwsodxapHi0yJ4cr%2Bp1aWxMhDIexsPIORVLVayFMYnCXF%2BDoyo%2FI6hXiYUu7zjxg2xXGSlwThgFRUAZjyyAm2kQiXeDeM2KX36FZfUPTpp32WzsTRgjq2kaxe%2Fyx%2FExbqkEG6TzQ%2BItaUV66cZMP%2B466UppFSrrbUfH9iKStfKNQMix3cwJy1sBi3FivX9BGiL%2FWR9Nsh%2BbShyn4K0Cxs9RMgqu%2F4Qvcn%2FdlPT5W9Myl%2BB1qADmPF1KfOVms%2BMocsK9PylqopXkLkgbxS2MJPc9C2O9pEsyuBXvMJAR6e6O2CKy%2BgENJAwkOe0LCkbJUPi35trl%2BPLoxqAr4ktR29jr9oQ8qnMm3eqThh%2Bkq0kh3Px6qWBKtCNCg5yRTCO3y6O%2FyolX7FOopPjFeOf2m6FXsubTAvKMzIe54Bg5CYjbcRXlTF9iopLe5awo4BfsRxV9BI6MdtcMFsuEVF1ih85vc%2FgbKrYUHh9nwkzK0yyJztPJQN20SNk8UZ9K%2BmjZ3kDhBL3i%2FBS9l6S1VjWdz93fZAWjA4VNGb4uUFV3Xa4PQFFMaodV1Rku%2BTQ"
+        },
+        {
+          "platform": "taobao",
+          "price": 101.0,
+          "title": "狼蛛F2088Air机械键盘鼠标套装无线有线蓝牙108键电竞游戏办公",
+          "url": "https://click.simba.taobao.com/cc_im?p=%BB%FA%D0%B5%BC%FC%C5%CC&s=1914328275&k=2381&e=m3UtrXugoKXZYhzZJhAh9cvq8XUnU15ciZXequTXEq2IPuPCGBaqW9kBlckmYps9VC5x3AJBXpnkhivm2nBJHh1uMQZ7z3JaNKP1aDUykFN%2B0ZCc9zkP4VYVl6eR%2BP9k5aY%2FH4Gczfx55w6NvZ64HXYcZkGC2X2gSAqmEdqoaZEZ%2Bn%2B%2FUFRQpYRxqKbGNinyKEqiDja5pX1snfD0aShHw%2BYDS8Rka%2Bx8ZmIF2ASblD3M4nWFIKwKOnUMzRypwt145hWMlJOSnHFIPGT4x4ZCkIvHhgAAWfKUmbI37KFmFoGwrk3AZ89Ci23%2Bm4CxbfEazeEETyqJLEYX0ADCYoaxFH0jm%2BXDal2qDzmMmVpqQAes5VJhxCNJ66ieVdqJQifS%2FIPhqJfq1K57UjVoP3SULUbKHHQm9hpH0xjA1uRmX3TBn3l58il8yOrOIgltYLuV03MbTFwsJeMdMJdQduEXxpdcQx7tuPQKmQCZX3ZYM%2BHVgmqTFG24RBlKX0Thx%2FszJEXgiGQ2oWBhf3WjjvwW1aUkLAK5SHatOsAuH3es%2FM1nQoJZ%2B%2B3A9dwJlj9OnZurXH5IK2qxtBhVSjOmMA77LWJ48W5FBwpkse9qLMj0ZtKNBznGTE6ynpRCqSfZFiwUR7iEfI7DC8039X9FUUgVb21uLgo42rsD%2Bkh7T%2FbwAhe%2BfOHXzhrkovfRYMJB37YxEH0sD8CVAzquWGWJ3%2BEWCXBu%2FTGXQePywh01BnYJc%2FukOUToDHvbjxtzmrwSq%2BGvgtFDB74kLu7UkI1PXJWmwNgk46DCfNEQ8SZJp7xLAnF4Ti1w0sK0NzrHebj9bxeALQYsZs7zEATpOHs7SDcB8jjvLJ%2FeSi5F7U"
+        },
+        {
+          "platform": "taobao",
+          "price": 91.0,
+          "title": "狼蛛F87键机械键盘侧刻有线F3587插拔轴游戏电竞台式电脑专用外设",
+          "url": "https://click.simba.taobao.com/cc_im?p=%BB%FA%D0%B5%BC%FC%C5%CC&s=1914328275&k=2349&e=%2FnX40lqDyavZYhzZJhAh9cvq8XUnU15ciZXequTXEq2IPuPCGBaqW9kBlckmYps9VC5x3AJBXplqmEoYMWwrKa6iTfIQH%2FRf2Y414M6mUeN%2B0ZCc9zkP4VYVl6eR%2BP9k5aY%2FH4Gczfx55w6NvZ64HXYcZkGC2X2gSAqmEdqoaZEZ%2Bn%2B%2FUFRQpYRxqKbGNinyKEqiDja5pX1snfD0aShHw%2BYDS8Rka%2Bx8ZmIF2ASblD3M4nWFIKwKOnUMzRypwt145hWMlJOSnHFIPGT4x4ZCkIvHhgAAWfKUmbI37KFmFoGwrk3AZ89Ci23%2Bm4CxbfEazeEETyqJLEYX0ADCYoaxFH0jm%2BXDal2qDzmMmVpqQAes5VJhxCNJ66ieVdqJQifS%2FIPhqJfq1K57UjVoP3SULUbKHHQm9hpH0xjA1uRmX3TBn3l58il8yAIFPCTN5%2FQyGw%2BDWTGRKdEdMJdQduEXxsbbIroJ7c%2B9H7UL2RhV3PouEtgBRF6X1eXvoFlk%2BmkC5W%2FtawqwpR2xHd0TClI87OjKiswRk%2F54J6HQLsu%2FItgzP0XGTXWY9OSUje2I2xHflo48lhrL8bQzYfpuyFI8jPxffJCHU%2F4%2BPmwjF1s82d3CRn45Ol945F3Lwes3tujXwzafkAsu51wVPr8ZNXohkIG9aSlx2YVGCDyf4ssR34PDT881wp2tiPsYz5oFLw9E7B%2Fvn3aT5SBH6aYClyCOmhCPKHOheTYhw176Pxa3yQHSaPeJS91F6ygc%2FJWPZAvggZNIxFQ1EXcvy3vjgqe%2Bk5qEcqi1nZYXmE6gXlPyN%2FK0Li8g34vG3wcaJ0sY6EVG4pNiU4zurryqJcR7Lim8aucRaZn9vO"
+        },
+        {
+          "platform": "taobao",
+          "price": 143.0,
+          "title": "狼蛛F87Pro无线机械键盘客制化三模蓝牙侧刻电竞游戏专用麻将音",
+          "url": "https://click.simba.taobao.com/cc_im?p=%BB%FA%D0%B5%BC%FC%C5%CC&s=1914328275&k=2457&e=JWWGXuPMm8zZYhzZJhAh9cvq8XUnU15ciZXequTXEq2IPuPCGBaqW9kBlckmYps9VC5x3AJBXpn23a8zXBsdzuVRslcx2w3DJVQSQFHdDGbGXBPltNSPcFYVl6eR%2BP9k5aY%2FH4Gczfx55w6NvZ64HXYcZkGC2X2gSAqmEdqoaZEZ%2Bn%2B%2FUFRQpYRxqKbGNinyKEqiDja5pX1snfD0aShHw%2BYDS8Rka%2Bx8ZmIF2ASblD3M4nWFIKwKOnUMzRypwt145hWMlJOSnHFIPGT4x4ZCkIvHhgAAWfKUmbI37KFmFoGwrk3AZ89Ci23%2Bm4CxbfEazeEETyqJLEYX0ADCYoaxFH0jm%2BXDal2qDzmMmVpqQAes5VJhxCNJ66ieVdqJQifS%2FIPhqJfq1K57UjVoP3SULUbKHHQm9hpH0xjA1uRmX3TBn3l58il8yOrOIgltYLuV03MbTFwsJeMdMJdQduEXxsbbIroJ7c%2B9f43otrWaC%2Bwpl0BezeoGoL5O0xklQ9QsRJ4RgshcT8xJoCbP7YI7fW305GPNQQXMZ4v%2FxY8%2F%2FCr%2FbTEHoGIoAwfTe%2FQJRZMJF9PtyBPKfSuhwcgGJlNQWiDzFYhVLN%2B7yG%2BOVyEv%2BjR65ux9g0AB8R36D%2FfBXGq6wzafkAsu51yeS4uOBzA8saDHd315do8GCv89JYfjyn6VGsJF7e83Rq7fJWpCckSH2PmfsP9Q7z5TZ13mFCOqmk%2FK65PY6c%2BHSgrzhu%2FcHunYJOOgwnzREPEmSae8SwJxeE4tcNLCtDc6x3m4%2FW8XgC0GLGbO8xAE6Th7O0g3AfI47yyf3kouRe1CAKNx73tYLmnqNf2Rg3VBemwoZ3yGyolJTqR279NR"
+        },
+        {
+          "platform": "taobao",
+          "price": 93.0,
+          "title": "联想GK10机械键盘98键电竞游戏办公键鼠套装打字瓦三角洲电脑专用",
+          "url": "https://click.simba.taobao.com/cc_im?p=%BB%FA%D0%B5%BC%FC%C5%CC&s=1914328275&k=2349&e=oDNSyrrhWgfZYhzZJhAh9cvq8XUnU15ciZXequTXEq2IPuPCGBaqW9kBlckmYps9VC5x3AJBXpnRjJTnd6Qk0SJaL6iLm4K9O5o65uA%2FzUDGXBPltNSPcFYVl6eR%2BP9k5aY%2FH4Gczfx55w6NvZ64HXYcZkGC2X2gSAqmEdqoaZEZ%2Bn%2B%2FUFRQpYRxqKbGNinyKEqiDja5pX1snfD0aShHw%2BYDS8Rka%2Bx8ZmIF2ASblD3M4nWFIKwKOnUMzRypwt145hWMlJOSnHFIPGT4x4ZCkIvHhgAAWfKUmbI37KFmFoGwrk3AZ89Ci23%2Bm4CxbfEazeEETyqJLEYX0ADCYoaxFH0jm%2BXDal2qDzmMmVpqQAes5VJhxCNJ66ieVdqJQifS%2FIPhqJfq1K57UjVoP3SULUbKHHQm9hpH0xjA1uRmX3TBn3l58il8yOrOIgltYLuV03MbTFwsJeMdMJdQduEXxsbbIroJ7c%2B9Ynlxmhw2JfyB3nUzGN%2FPzG6FCApTKS%2BQRt86AAld1LxCP4ahzvHwTZFeQ1ZisIW5TspmABcSSrq5KaEGntRdWb0VgfMRcReGGIXg%2Bk9NnpQmoxfajiGVZcApNqd7axuXQ0y8vokO2Lq4JHN4uSDyn20aN6fyyctv061F%2FxiAh%2FaC1gGV3Nv9zZGWaflckFmSCDyf4ssR34PGBgZYBpnMNiYNpSK4g%2Be3ygFamMIaOaKz5%2Fx6vOMgwHEnUwXU3SRZ2ss5MMrpMlhV12cwgqB5AQAxnsuKQFZVqluXMqYXCX%2BHAqUylg2nYq7vD24jF4OZmyF4u9AYsv5%2BTiS5nrFbVuds2H3jcFxRLmnqNf2Rg3VBemwoZ3yGypAjFzZDS4aTD%2Fk77L"
+        },
+        {
+          "platform": "taobao",
+          "price": 89.0,
+          "title": "AOC GK410pro机械键盘有线104键电竞游戏办公台式鼠标套装专用",
+          "url": "https://click.simba.taobao.com/cc_im?p=%BB%FA%D0%B5%BC%FC%C5%CC&s=2048561480&k=2329&e=Jl3c9pNXvZgD96eYCZyahsEnubZR6pYTPtlgkyMo5OwlGDsKsakAqfmiMqqmX%2B7MrGQwi81%2F5w2P72YtnxcjQIu%2BIZIB6np5MdQMO9alcM12aPPh2zC%2BmJ9N1wvU6YflYhYts9bATJFXRKcr9VdzLj41%2FvRDdsAe9%2FVmyJ0oBJanud8Lgn0Ble6lBBuNAdS3RveRa4lmZoRpWYvuTfGbwMHmKrfe41pwA%2F6lOeoSdwhi4poaIDGfVQxjMPeYtkmOrdtoewUWq4ywetaUhRbsOfnagvR8RwsodxapHi0yJ4cr%2Bp1aWxMhDIexsPIORVLVayFMYnCXF%2BDoyo%2FI6hXiYUu7zjxg2xXGSlwThgFRUAZjyyAm2kQiXeDeM2KX36FZfUPTpp32WzsTRgjq2kaxe%2Fyx%2FExbqkEG6TzQ%2BItaUV66cZMP%2B466Uo63K%2FehS6eKpNj2Kqzg%2FEnUEELXWpgb5KGsR1Nz0gMcEAMXuJx1%2BxQ2OvJ2zJ1H%2BBLkrW%2FgDVehso4OoIm9emM8hx27T%2BKFO%2BCseQaJ4Glum%2FTnGmbSS656HRgzIrYJdJhLkbF4qlbBL7C1Px41NctdnRDGL3nPgwj9yHcp8E6TdJMuls3oTBKDIsrENQecTrSiWe5MrSJAFqLED7U%2BE3c8r5jSlVcmVFdvNklEETgd5BNBJpCR8qcmvP1ZvkvzVLE3gjX%2BY17i9IPUT7%2Br6cw%2BxNrVUzMV11D3WJakyQNGlDh79hPU%2FfPXpsWaVipokJWm83C2tdn3kFFhxtcttkmHvLsqOIGeICf39N%2FtC8hjbZcQsD5PMbuTaB1T7sVOcVLYA6qMCdkUFDRqlgzxAKZ4cyDJPPtxQs3o39"
+        },
+        {
+          "platform": "taobao",
+          "price": 93.0,
+          "title": "狼蛛WiN60/68磁轴机械键盘RT电竞游戏FPS打瓦三角洲有线电脑专用",
+          "url": "https://click.simba.taobao.com/cc_im?p=%BB%FA%D0%B5%BC%FC%C5%CC&s=1914328275&k=2433&e=AfbnDvsV8OPZYhzZJhAh9cvq8XUnU15ciZXequTXEq2IPuPCGBaqW9kBlckmYps9VC5x3AJBXplqmEoYMWwrKa6iTfIQH%2FRfgmnqo8aT%2F0t%2B0ZCc9zkP4VYVl6eR%2BP9k5aY%2FH4Gczfx55w6NvZ64HXYcZkGC2X2gSAqmEdqoaZEZ%2Bn%2B%2FUFRQpYRxqKbGNinyKEqiDja5pX1snfD0aShHw%2BYDS8Rka%2Bx8ZmIF2ASblD3M4nWFIKwKOnUMzRypwt145hWMlJOSnHFIPGT4x4ZCkIvHhgAAWfKUmbI37KFmFoGwrk3AZ89Ci23%2Bm4CxbfEazeEETyqJLEYX0ADCYoaxFH0jm%2BXDal2qDzmMmVpqQAes5VJhxCNJ66ieVdqJQifS%2FIPhqJfq1K57UjVoP3SULUbKHHQm9hpH0xjA1uRmX3TBn3l58il8yOrOIgltYLuV03MbTFwsJeMdMJdQduEXxr4CmVR3USpyglUVK52z0OjM9w3kbOMzWYdiLhfBUYlAmFR%2FH7Czgv4T6hR6Xyqw7LPJWTTywHEcLg1ooBJ5a4BJdbIAI3U%2F1tzgbmMWlHQbkU1jZrbPTIbp21OP8jhtkikfOw3t0qpa%2Fqgxj%2BAh2zg7RjYCFhmqWnbMs0peUNlyQLdkeHNkIeU39X9FUUgVb6N8w89EfNzUt8CqIAB5c%2Bhcas6LjgzjGg3FwfhxGAVgmvv0x%2BDMXooT5CN9IOA0d9ZUfVPqeH9Zmg4AD8ubjqD7mBCITGZqmioMZ1EfDyzdGFVKONWaTo7ymJsz3kiCvTpJ0%2BMWs%2BO%2Bu9bQua25Ch4aVjXwbr4Bh%2F4q%2B1qJjIOlL5bTzfRTBMg3ZFt5kQpaxecRaZn9vOya8a"
+        },
+        {
+          "platform": "taobao",
+          "price": 93.0,
+          "title": "狼蛛WiN60/68HE磁轴机械键盘RT电竞游戏FPS有线RGB电脑外设专用",
+          "url": "https://click.simba.taobao.com/cc_im?p=%BB%FA%D0%B5%BC%FC%C5%CC&s=1914328275&k=2337&e=EYyfQ5BbnTbZYhzZJhAh9cvq8XUnU15ciZXequTXEq2IPuPCGBaqW9kBlckmYps9VC5x3AJBXpmsBgTIjO4%2FaW9KyUsulpvkS6Pmk1PB2bzGXBPltNSPcFYVl6eR%2BP9k5aY%2FH4Gczfx55w6NvZ64HXYcZkGC2X2gSAqmEdqoaZEZ%2Bn%2B%2FUFRQpYRxqKbGNinyKEqiDja5pX1snfD0aShHw%2BYDS8Rka%2Bx8ZmIF2ASblD3M4nWFIKwKOnUMzRypwt145hWMlJOSnHFIPGT4x4ZCkIvHhgAAWfKUmbI37KFmFoGwrk3AZ89Ci23%2Bm4CxbfEazeEETyqJLEYX0ADCYoaxFH0jm%2BXDal2qDzmMmVpqQAes5VJhxCNJ66ieVdqJQifS%2FIPhqJfq1K57UjVoP3SULUbKHHQm9hpH0xjA1uRmX3TBn3l58il8yOrOIgltYLuV03MbTFwsJeMdMJdQduEXxsbbIroJ7c%2B9xgelkc2kwfYSRKEkDoW32Gk3vO94d4VQVP%2Bbj97sb0pe2G3HXaDDv6zHgARRyn9GrTpWBTLJ696PdmD7rrBJ6FOirimJLIYN3edB72nJHHV0%2Bp4ykOcgDGHUpD0Wzs%2BYCjQMr14ItfJVtAF4B1bFHzUkxhR1tZTLwzafkAsu51zHf4iB0GBu2rJvf7u%2FmaGH0ECiHYJm56wOQU46ExlJS%2FPSmmhP9Et85ypXSQFAJDB3ER3n3QcplOPF1CWRmx5GVk0r7yhqgvalhED720hGuv9egmYHVrW5I8vuA%2B87jOL6YH07U74IEABxbONpGDpeof32d8EReLVENamvsHTagyJjgdFzimveZr6SVfGOZ3l1hFVOmxpYoNdUicLPJ%2BoFED9e5%2FZpkJ"
+        },
+        {
+          "platform": "taobao",
+          "price": 73.9,
+          "title": "联想机械键盘有线104键极光青红茶轴台式电脑笔记本电竞游戏专用",
+          "url": "https://click.simba.taobao.com/cc_im?p=%BB%FA%D0%B5%BC%FC%C5%CC&s=1914328275&k=2369&e=lBksMDqdw8%2FZYhzZJhAh9cvq8XUnU15ciZXequTXEq2IPuPCGBaqW9kBlckmYps9VC5x3AJBXpmaMqogkZ2SPdOmQToWU90IHpSt%2FwE6pWd%2B0ZCc9zkP4VYVl6eR%2BP9k5aY%2FH4Gczfx55w6NvZ64HXYcZkGC2X2gSAqmEdqoaZEZ%2Bn%2B%2FUFRQpYRxqKbGNinyKEqiDja5pX1snfD0aShHw%2BYDS8Rka%2Bx8ZmIF2ASblD3M4nWFIKwKOnUMzRypwt145hWMlJOSnHFIPGT4x4ZCkIvHhgAAWfKUmbI37KFmFoGwrk3AZ89Ci23%2Bm4CxbfEazeEETyqJLEYX0ADCYoaxFH0jm%2BXDal2qDzmMmVpqQAes5VJhxCNJ66ieVdqJQifS%2FIPhqJfq1K57UjVoP3SULUbKHHQm9hpH0xjA1uRmX3TBn3l58il8yPttH3KMmLHOsTz%2Bhfv3ogU694KJPe6lGQIFPCTN5%2FQyy6gObgLIoyRVMUEesIIgxMbbIroJ7c%2B9GJtdktE7x8kEUacGxoMI28%2BuAHcp74xkgNd66BlTFcmf4JjVXePrDLsjvUIyUtoofe7qKqM5hmsWQ8sPoM357zxmf%2FxyR9azLP9IpFYYZaAaV5ddQ7W5bJ9klg5QLTdLwMoGuUSvF0WIayDV5OOMZFYgl0aDcakSwzafkAsu51xoGuoMAp8KNYqc9a%2FyQgb54Ky6r8gk91%2Bw7ZTP9Kq8dPHsv6FGF0tuk6X8jMX9AinMepdBHh9D0UlN1qkowZPV%2BuGChVgHaIVq8tdfD0yfqIGTSMRUNRF3L8t744KnvpOahHKotZ2WF5hOoF5T8jfytC4vIN%2BLxt8HGidLGOhFRuKTYlOM7q68qiXEey"
+        },
+        {
+          "platform": "taobao",
+          "price": 88.0,
+          "title": "狼途LT84机械键盘等高线电竞游戏专用台式电脑笔记本办公客制化",
+          "url": "https://click.simba.taobao.com/cc_im?p=%BB%FA%D0%B5%BC%FC%C5%CC&s=1914328275&k=2337&e=xfta94fnQf7ZYhzZJhAh9cvq8XUnU15ciZXequTXEq2IPuPCGBaqW9kBlckmYps9VC5x3AJBXpmrasq%2BDJSTpMamJ8erlB8FFATmfhK8LUHGXBPltNSPcFYVl6eR%2BP9k5aY%2FH4Gczfx55w6NvZ64HXYcZkGC2X2gSAqmEdqoaZEZ%2Bn%2B%2FUFRQpYRxqKbGNinyKEqiDja5pX1snfD0aShHw%2BYDS8Rka%2Bx8ZmIF2ASblD3M4nWFIKwKOnUMzRypwt145hWMlJOSnHFIPGT4x4ZCkIvHhgAAWfKUmbI37KFmFoGwrk3AZ89Ci23%2Bm4CxbfEazeEETyqJLEYX0ADCYoaxFH0jm%2BXDal2qDzmMmVpqQAes5VJhxCNJ66ieVdqJQifS%2FIPhqJfq1K57UjVoP3SULUbKHHQm9hpH0xjA1uRmX3TBn3l58il8yPttH3KMmLHOIqEz5XbuNiQlHMdHGX5ImMbbIroJ7c%2B9ktM5mVTPB1BHUxBsGnEBDimBhC9he36gsZp0B6zXRR2wEQs9vew6xpPvWariMTmsQM3WPHhxJiQu3tXtSspv3PEyU7MJdMftJkrNYsC0jYPoHqUtqhTM0F1mtPZfGy0aEWZ8Gk5lUU%2FohyrfQ1nnb7cJ0GfQyMH5wzafkAsu51y3SlxVaIb356J5ANgvM7ws7fpQHowo5Khv2TNMr7eKHgmGxjIlAgrzd92clypVXWMQjyhzoXk2IZfDzIgc32ycPAJaDeAkwckoHPyVj2QL4IGTSMRUNRF3L8t744KnvpOahHKotZ2WF5hOoF5T8jfytC4vIN%2BLxt8HGidLGOhFRuKTYlOM7q68qiXEey4pvGrnEWmZ%2Fbzsmk0Wk44PXa8b%2BsDz6LB4SgmI%2BJOG"
+        },
+        {
+          "platform": "taobao",
+          "price": 78.0,
+          "title": "达尔优EK815机械键盘108键真机械合金版黑青红茶轴电竞游戏专用",
+          "url": "https://click.simba.taobao.com/cc_im?p=%BB%FA%D0%B5%BC%FC%C5%CC&s=1914328275&k=2317&e=cSD0tRA7ICrZYhzZJhAh9cvq8XUnU15ciZXequTXEq2IPuPCGBaqW9kBlckmYps9VC5x3AJBXpkXouF6EGE91kilxS4K2wf2jiqwJyh0d7bGXBPltNSPcFYVl6eR%2BP9k5aY%2FH4Gczfx55w6NvZ64HXYcZkGC2X2gSAqmEdqoaZEZ%2Bn%2B%2FUFRQpYRxqKbGNinyKEqiDja5pX1snfD0aShHw%2BYDS8Rka%2Bx8ZmIF2ASblD3M4nWFIKwKOnUMzRypwt145hWMlJOSnHFIPGT4x4ZCkIvHhgAAWfKUmbI37KFmFoGwrk3AZ89Ci23%2Bm4CxbfEazeEETyqJLEYX0ADCYoaxFH0jm%2BXDal2qDzmMmVpqQAes5VJhxCNJ66ieVdqJQifS%2FIPhqJfq1K57UjVoP3SULUbKHHQm9hpH0xjA1uRmX3TBn3l58il8yOrOIgltYLuV03MbTFwsJeMdMJdQduEXxsbbIroJ7c%2B9GMdPy%2FiKatYSVXhc7zUwAj1JGadMiODmizZdVscfvARXOnh6p4J0%2B3THL94ZE65rCkcaRcEEMmmyqvYZ0MXb%2Fbc5LLkde0rSOJnqbDekuBl0CdjPCDYRMx2LlySlZ9Kmp9NxN6g5dOhQ9tt0m38I3VrpkcrxFJgHwzafkAsu51wHmH1fpu3omBB9LA%2FAlQM6CPIiIjaZiyCBqi1w9rosROdP8yXgHTfP8v4R6UAv8p4As9BzmgYmd86cqVuR5mEXw152RaknbiX0b9T24JXjC7oozQk4J9Pc%2BmB9O1O%2BCBAAcWzjaRg6XqH99nfBEXi1RDWpr7B02oN0EUJZ8o%2FAe2a%2BklXxjmd5xL14vd2YoPECw6Sgl5OndIfGlVc%2F6sx%2BelQokcWK"
+        },
+        {
+          "platform": "taobao",
+          "price": 79.9,
+          "title": "联想极光104键机械键盘GK10电竞游戏女生办公台式笔记本青红茶轴",
+          "url": "https://click.simba.taobao.com/cc_im?p=%BB%FA%D0%B5%BC%FC%C5%CC&s=2048561480&k=2381&e=wyf5rVsgnaoD96eYCZyahsEnubZR6pYTPtlgkyMo5OwlGDsKsakAqfmiMqqmX%2B7MrGQwi81%2F5w2XnJI1jpHorYl8%2BhFP4Xl9RsUMvYvjTuZrOJ9pIa8xU59N1wvU6YflYhYts9bATJFXRKcr9VdzLj41%2FvRDdsAe9%2FVmyJ0oBJanud8Lgn0Ble6lBBuNAdS3RveRa4lmZoRpWYvuTfGbwMHmKrfe41pwA%2F6lOeoSdwhi4poaIDGfVQxjMPeYtkmOrdtoewUWq4ywetaUhRbsOfnagvR8RwsodxapHi0yJ4cr%2Bp1aWxMhDIexsPIORVLVayFMYnCXF%2BDoyo%2FI6hXiYUu7zjxg2xXGSlwThgFRUAZjyyAm2kQiXeDeM2KX36FZfUPTpp32WzsTRgjq2kaxe%2Fyx%2FExbqkEG6TzQ%2BItaUV66cZMP%2B466Uo63K%2FehS6eKpNj2Kqzg%2FEnUEELXWpgb5CWbayD%2FUtDu9H3VkVy0ejdw1%2BzhLxEPI1vq%2FtMacr5tocHkTgtXilcsGBy5cJdLEoY%2BMWnwjDes0dCUfz%2BL1ZpAyak3PuG7Cni7rSDDx8OlxGUSYDVJdHBopQ6nuKJoaST09MNqlz4JpTLvvU2IQrLZUF0roIdJWtc129o3mxAhU4aCH1inpc%2Bc48cYo4e%2Bd4v4059mhqQaSMwIGcxt2hpjFPfRzbs8nlAAT%2B5kpYrayEy5SUz6PERQ%2BzzeuZEPHTCgcz4v5G%2Bf3xmv613Q4orjvZr4DbrVHuu%2BVCkF6vy1WuQF1NP25h%2FQK1u3%2FYrAU%2BebEDz%2FqP1Q8RUdMNv4Ecf9ykYW5qH40KUEOXuYY0Pv%2Bvqecx00YSV%2FedagYh"
+        },
+        {
+          "platform": "taobao",
+          "price": 179.35,
+          "title": "MCHOSE迈从G87 V2客制化机械键盘gasket结构无线三模电竞游戏办公",
+          "url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWMHir2cKgB89rR49EGRzy8HroF1TmeAsa6orZQSKaHHG3&spm=a21n57.1.item.14"
+        },
+        {
+          "platform": "taobao",
+          "price": 83.0,
+          "title": "狼蛛S99无线蓝牙键盘机械手感笔记本电脑办公电竞游戏有线F高颜值",
+          "url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWRHMUzgUMr5ym1V3wZvG1kFzTGuFbxAcMepfbfwhV4Rtm&spm=0.0.item.17"
+        },
+        {
+          "platform": "taobao",
+          "price": 159.0,
+          "title": "狼蛛S98无线三模机械键盘蓝牙电竞游戏电脑办公热插拔键鼠套装",
+          "url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWZLKuiBDLBGARF8Ti4xgu8VXdX4HJVjDpc7XRRxUjT62V&spm=0.0.item.19"
+        },
+        {
+          "platform": "taobao",
+          "price": 284.0,
+          "title": "Razer雷蛇黑寡妇蜘蛛标准版104键绿轴电竞电脑游戏有线机械键盘",
+          "url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWSsSXyUGAyVA8BwTjhCpDgXhhtVAggRMAoBkFksBQFyMj&spm=a21n57.1.item.19"
+        },
+        {
+          "platform": "taobao",
+          "price": 44.93,
+          "title": "锐蚁F61有线背光机械键盘便携小键盘电脑游戏办公外设61键茶红轴",
+          "url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWW5PSAMtUvNYZkeKzeBizn83PdRb31kHgxFHXs6d7aEFw&spm=0.0.item.20"
+        },
+        {
+          "platform": "taobao",
+          "price": 379.0,
+          "title": "VGN V98proV3极地狐无线三模客制化电竞机械键盘蓝牙办公静音键盘",
+          "url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWVPpvY2vxg9hxDfNJSMLzV3bXkHon3EoFdZR8MQeCA7CP&spm=0.0.item.21"
+        },
+        {
+          "platform": "taobao",
+          "price": 142.72,
+          "title": "达尔优机械键盘EK812有线真机械键盘电竞游戏台式电脑笔记本办公",
+          "url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWZVGGFemLnKHcyzKm4Kk6eJAJoBZ1v43PaaJgsuYdUZzq&spm=0.0.item.23"
+        },
+        {
+          "platform": "taobao",
+          "price": 93.9,
+          "title": "狼途T98客制化机械键盘无线蓝牙三模热插拔电脑办公电竞游戏专用",
+          "url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWTYZc2MwVmREfUwFAnriT4jj5XYEbF8D4R5sTqiJgivrm&spm=0.0.item.22"
+        },
+        {
+          "platform": "taobao",
+          "price": 281.0,
+          "title": "Razer雷蛇黑寡妇蜘蛛标准版X竞技版电脑游戏电竞机械键盘鼠标套装",
+          "url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWYtXJDuSK28ZVkzMTTgFcKyZuB1kXTYMmARe8abVVLSPP&spm=0.0.item.24"
+        },
+        {
+          "platform": "taobao",
+          "price": 99.0,
+          "title": "雷柏V500PRO机械键盘黑青茶红轴游戏电竞台式笔记本电脑办公专用",
+          "url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWYzE4jwub8cWAu8yQFRbshtebaarrgEWVhUbaGWA4qS4R&spm=0.0.item.25"
+        },
+        {
+          "platform": "taobao",
+          "price": 100.0,
+          "title": "狼蛛F2088Air三模机械键盘无线蓝牙电竞游戏办公台式电脑108键鼠",
+          "url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWVpR4xUAzADuAyUNzNxihSXairbEs4ji694Nk2xtv3FKj&spm=0.0.item.28"
+        },
+        {
+          "platform": "taobao",
+          "price": 274.0,
+          "title": "MCHOSE迈从K99 V3客制化机械键盘无线蓝牙三模电竞游戏办公电脑V2",
+          "url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWMHir2cKgB89rR49EGRzy8HroF1TmeAsa6orZQSKaHHG3&spm=a21n57.1.item.27"
+        },
+        {
+          "platform": "taobao",
+          "price": 284.0,
+          "title": "罗技K845机械键盘848客制化办公电脑电竞游戏有线68无线蓝牙三模",
+          "url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWa7mMLThLhjbT7vutUK1h4G1gnKEU1VzioENCoMyNyZDK&spm=0.0.item.26"
+        },
+        {
+          "platform": "taobao",
+          "price": 434.0,
+          "title": "罗技K98M无线机械键盘客制化蓝牙游戏电竞办公热插拔大理石轴体",
+          "url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWa7mMLThLhjbT7vutUK1h4G1gnKEU1VzioENCoMyNyZDK&spm=a21n57.1.item.29"
+        },
+        {
+          "platform": "taobao",
+          "price": 224.05,
+          "title": "MCHOSE迈从G98 V2 机械键盘客制化无线三模蓝牙电竞游戏专用pro",
+          "url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWMHir2cKgB89rR49EGRzy8HroF1TmeAsa6orZQSKaHHG3&spm=a21n57.1.item.30"
+        },
+        {
+          "platform": "taobao",
+          "price": 103.0,
+          "title": "狼蛛F2088pro机械键盘有线无线电竞游戏办公台式电脑青茶轴108键",
+          "url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWKhjupbrsfGVEGrt74qSNjJBVnFtTEZWToQkFgVANdPtr&spm=a21n57.1.item.32"
+        },
+        {
+          "platform": "taobao",
+          "price": 83.0,
+          "title": "达尔优dk100机械键盘87键青轴黑红轴游戏电竞台式笔记本电脑外接",
+          "url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWZVGGFemLnKHcyzKm4Kk6eJAJoBZ1v43PaaJgsuYdUZzq&spm=0.0.item.35"
+        },
+        {
+          "platform": "taobao",
+          "price": 146.2,
+          "title": "HP惠普GT87机械键盘侧刻客制化无线三模蓝牙游戏电竞专用电脑办公",
+          "url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWS4niH47en28xuaSTeTchRkkajbCUoo5Ye4KHoLVrR7ww&spm=a21n57.1.item.34"
+        },
+        {
+          "platform": "taobao",
+          "price": 130.23,
+          "title": "HP惠普官方机械键盘侧刻电竞游戏笔记本电脑有线键鼠套装办公男女",
+          "url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWS4niH47en28xuaSTeTchRkkajbCUoo5Ye4KHoLVrR7ww&spm=a21n57.1.item.35"
+        },
+        {
+          "platform": "taobao",
+          "price": 485.1,
+          "title": "【520礼物】ROG游侠2 RX机械键盘光轴背光RGB电竞游戏有线IP57游侠RX键盘104键 三角洲 csgo 瓦 玩家国度",
+          "url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWRqZ3E9vpzh7g225MUGQGsWepd2QAHYDo3NoC6QW78Afc&spm=0.0.item.36"
+        },
+        {
+          "platform": "taobao",
+          "price": 170.0,
+          "title": "罗技G610机械键盘电竞有线游戏白背光USB接口红轴青轴电脑外设104",
+          "url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWS5HgZ72QdRFfjBGyq1QvG3pwSa1tKBPmPb8WkbxTHESq&spm=a21n57.1.item.37"
+        },
+        {
+          "platform": "taobao",
+          "price": 60.7,
+          "title": "锐蚁F104有线机械键盘电竞游戏办公104键热插拔键盘青轴茶轴红轴",
+          "url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWW5PSAMtUvNYZkeKzeBizn83PdRb31kHgxFHXs6d7aEFw&spm=a21n57.1.item.38"
+        },
+        {
+          "platform": "taobao",
+          "price": 284.0,
+          "title": "Razer雷蛇黑寡妇蜘蛛幻彩RGB背光V3粉晶台式电脑电竞游戏机械键盘",
+          "url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWSsSXyUGAyVA8BwTjhCpDgXhhtVAggRMAoBkFksBQFyMj&spm=0.0.item.40"
+        },
+        {
+          "platform": "taobao",
+          "price": 384.0,
+          "title": "Razer雷蛇黑寡妇蜘蛛V3竞技版TKL电脑游戏魔兽RGB背光87机械键盘",
+          "url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWSsSXyUGAyVA8BwTjhCpDgXhhtVAggRMAoBkFksBQFyMj&spm=a21n57.1.item.40"
+        },
+        {
+          "platform": "taobao",
+          "price": 129.0,
+          "title": "Acer宏碁机械键盘鼠标套装无线蓝牙有线68键办公游戏电脑笔记本用",
+          "url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWP7qNG9Xh6ie4NtU5E1EVUwz3viasEwvD7J18FXDfESA1&spm=a21n57.1.item.41"
+        },
+        {
+          "platform": "taobao",
+          "price": 123.0,
+          "title": "达尔优石墨金有线无线2.4g机械键盘男女生办公电竞游戏打字通用",
+          "url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWXvditaPfo5VA7pipoMJpJnmszq1Sm3UTdUPEoCTrSEVw&spm=a21n57.1.item.42"
+        },
+        {
+          "platform": "taobao",
+          "price": 386.1,
+          "title": "CHERRY樱桃MX3.0S机械键盘铝坨坨无线有线108键游戏办公蓝牙三模",
+          "url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWan6M6ox1crx7FPx9SHheqwCW4e4KMeXtRz5UUUVSBGyr&spm=0.0.item.42"
+        },
+        {
+          "platform": "taobao",
+          "price": 78.0,
+          "title": "达尔优EK815有线游戏真机械键盘青轴茶轴红轴黑轴笔记本台式电脑",
+          "url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWPHEaAJVqERmTe8TpvrKV7PR4qpihELmhnYxQyRZSap3L&spm=0.0.item.41"
+        },
+        {
+          "platform": "taobao",
+          "price": 399.0,
+          "title": "WOB rainy75机械键盘铝合金无线蓝牙客制化电脑电竞游戏办公雨75",
+          "url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWZ2UZFV2fQmPWGAAohFoJ3i1JCZwciJfgnhZ8LXjskLpj&spm=a21n57.1.item.45"
+        },
+        {
+          "platform": "taobao",
+          "price": 126.24,
+          "title": "狼途T75雾透键帽机械键盘客制化三模无线蓝牙电脑游戏电竞专用RGB",
+          "url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWTYZc2MwVmREfUwFAnriT4jj5XYEbF8D4R5sTqiJgivrm&spm=a21n57.1.item.46"
+        },
+        {
+          "platform": "taobao",
+          "price": 210.0,
+          "title": "漫步猫Z108无线蓝牙有线机械键盘女生办公可爱麻将音静音108键RGB",
+          "url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWL4LuayoGg4zGyKKBcbLkveghqCfefJhMhE7ZiUDgR4g8&spm=a21n57.1.item.47"
+        },
+        {
+          "platform": "taobao",
+          "price": 89.0,
+          "title": "达尔优机械键盘EK810合金版黑青红茶轴电竞游戏有线三模电脑办公",
+          "url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWZVGGFemLnKHcyzKm4Kk6eJAJoBZ1v43PaaJgsuYdUZzq&spm=a21n57.1.item.48"
+        },
+        {
+          "platform": "taobao",
+          "price": 93.0,
+          "title": "惠普机械键盘键鼠套装鼠标电竞游戏笔记本电脑键盘台式男女生办公",
+          "url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWS4niH47en28xuaSTeTchRkkajbCUoo5Ye4KHoLVrR7ww&spm=a21n57.1.item.49"
+        },
+        {
+          "platform": "taobao",
+          "price": 79.0,
+          "title": "狼蛛F3087机械键盘游戏电竞专用有线键鼠套装鼠标耳机三件套外设",
+          "url": "https://click.simba.taobao.com/cc_im?p=%BB%FA%D0%B5%BC%FC%C5%CC&s=2048561480&k=2317&e=L2SbmqsyvvgD96eYCZyahsEnubZR6pYTPtlgkyMo5OwlGDsKsakAqfmiMqqmX%2B7MrGQwi81%2F5w2wKXXmpFwoRG4TE9bazRFmhXvGDCoAfLkR0XOry6ecSJ9N1wvU6YflYhYts9bATJFXRKcr9VdzLj41%2FvRDdsAe9%2FVmyJ0oBJanud8Lgn0Ble6lBBuNAdS3RveRa4lmZoRpWYvuTfGbwMHmKrfe41pwA%2F6lOeoSdwhi4poaIDGfVQxjMPeYtkmOrdtoewUWq4ywetaUhRbsOfnagvR8RwsodxapHi0yJ4cr%2Bp1aWxMhDIexsPIORVLVayFMYnCXF%2BDoyo%2FI6hXiYUu7zjxg2xXGSlwThgFRUAZjyyAm2kQiXeDeM2KX36FZfUPTpp32WzsTRgjq2kaxe%2Fyx%2FExbqkEG6TzQ%2BItaUV66cZMP%2B466UppFSrrbUfH9nQfs70gnsGLzNP5yIFPM0SOGhT44CUvlDD3ZXJmKGVKotMGxMJluJRuaAM5AEWhcepFN0mv80gZtrP%2FvumVmnV6hiA9qp3U1yI%2BoQSnUeLNOujqyBhveKmWJYn5hmf%2BQexVO%2Bn8QmwKPhlnB%2BcrQAoZcSg0wPA90d02tfeJrdHcI49UulalE42MU99HNuzyeXAkn73o7MyqedSWIc4ZToFD7PN65kQ8dS8UvrxlzUKrRZwuKDTgmKD1ECT2BmKxj0fTCrehZ1nUYVRSD2Ho%2FBfh001n%2FQkldUDdtEjZPFGfSvpo2d5A4QS94vwUvZektVY1nc%2Fd32QFowOFTRm%2BLlBVd12uD0BRTGqHVdUZLvk0GzxmpQctNUbGgciihzV8ImxPUuq3aNhPbjbQmr1%2FZEC8CFUJwaQeszCHQfR"
+        },
+        {
+          "platform": "taobao",
+          "price": 70.3,
+          "title": "锐蚁F98机械键盘有线98配列热插拔办公电竞游戏键盘侧刻全键无冲",
+          "url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWW5PSAMtUvNYZkeKzeBizn83PdRb31kHgxFHXs6d7aEFw&spm=0.0.item.27"
+        },
+        {
+          "platform": "taobao",
+          "price": 214.0,
+          "title": "Razer雷蛇键盘黑寡妇蜘蛛标准电竞游戏台式电脑专用背光机械键盘",
+          "url": "https://store.taobao.com/shop/view_shop.htm?appUid=RAzN8HWKdyfskxuZHwuP1U7ZvFdV2thoQy6uE7cv6SxULm2TuU2&spm=0.0.item.49"
+        }
+      ]
+    }
+  },
+  "products_total": 49
+}

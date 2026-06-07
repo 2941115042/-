@@ -1,0 +1,95 @@
+{
+  "task_id": 123,
+  "status": "success",
+  "elapsed_sec": 30.2,
+  "result_summary": {
+    "counts": {
+      "taobao": 2
+    },
+    "discarded_count": 92,
+    "discarded_reasons": {
+      "信息不完整": 92
+    },
+    "discarded_sample": [
+      {
+        "price": 93.0,
+        "reason": "信息不完整",
+        "title": "联想GK10机械键盘98键电竞游戏办公键鼠套装打字瓦三角洲电脑专用"
+      },
+      {
+        "price": 113.0,
+        "reason": "信息不完整",
+        "title": "狼蛛F2088机械键盘有线鼠标套装108键电竞游戏专用电脑青红茶黑轴"
+      },
+      {
+        "price": 93.0,
+        "reason": "信息不完整",
+        "title": "狼蛛WiN60/68HE磁轴机械键盘RT电竞游戏FPS有线RGB电脑外设专用"
+      },
+      {
+        "price": 93.0,
+        "reason": "信息不完整",
+        "title": "狼蛛WiN60/68磁轴机械键盘RT电竞游戏FPS打瓦三角洲有线电脑专用"
+      },
+      {
+        "price": 73.9,
+        "reason": "信息不完整",
+        "title": "联想机械键盘有线104键极光青红茶轴台式电脑笔记本电竞游戏专用"
+      }
+    ],
+    "ingested_by_platform": {
+      "taobao": [
+        {
+          "id": 13521,
+          "main_image": "https://img.alicdn.com/imgextra/i3/2212927775455/O1CN01An89Vj1qARcKIaSUK_!!2212927775455.jpg_200x200.jpg",
+          "platform": "taobao",
+          "price": 93.0,
+          "product_url": "https://item.taobao.com/item.htm?id=1035662881537",
+          "title": "联想GK10机械键盘98键电竞游戏办公键鼠套装打字瓦三角洲电脑专用"
+        },
+        {
+          "id": 13519,
+          "main_image": "https://img.alicdn.com/imgextra/i3/2212927775455/O1CN01An89Vj1qARcKIaSUK_!!2212927775455.jpg_200x200.jpg",
+          "platform": "taobao",
+          "price": 101.0,
+          "product_url": "https://item.taobao.com/item.htm?id=740167975248",
+          "title": "狼蛛F2088Air机械键盘鼠标套装无线有线蓝牙108键电竞游戏办公"
+        }
+      ]
+    },
+    "product_comparisons": {
+      "13519": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13521": {
+        "beaten_by": [],
+        "kept_reason": ""
+      }
+    },
+    "product_ids": [
+      13521,
+      13519
+    ],
+    "raw_counts": {
+      "taobao": 94
+    },
+    "samples": {
+      "taobao": [
+        {
+          "platform": "taobao",
+          "price": 93.0,
+          "title": "联想GK10机械键盘98键电竞游戏办公键鼠套装打字瓦三角洲电脑专用",
+          "url": "https://item.taobao.com/item.htm?id=1035662881537"
+        },
+        {
+          "platform": "taobao",
+          "price": 101.0,
+          "title": "狼蛛F2088Air机械键盘鼠标套装无线有线蓝牙108键电竞游戏办公",
+          "url": "https://item.taobao.com/item.htm?id=740167975248"
+        }
+      ]
+    }
+  },
+  "products_total": 2
+}

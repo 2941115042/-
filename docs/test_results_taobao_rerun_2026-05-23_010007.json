@@ -1,0 +1,34 @@
+{
+  "timestamp": "2026-05-23T01:00:19",
+  "task_id": 146,
+  "keyword": "机械键盘",
+  "status": "success",
+  "seconds": 12.14,
+  "raw_counts": {
+    "taobao": 0
+  },
+  "counts": {
+    "taobao": 0
+  },
+  "products_api_total": 0,
+  "error_message": null,
+  "result_summary": {
+    "counts": {
+      "taobao": 0
+    },
+    "discarded_count": 0,
+    "discarded_reasons": {},
+    "discarded_sample": [],
+    "ingested_by_platform": {
+      "taobao": []
+    },
+    "product_comparisons": {},
+    "product_ids": [],
+    "raw_counts": {
+      "taobao": 0
+    },
+    "samples": {
+      "taobao": []
+    }
+  }
+}

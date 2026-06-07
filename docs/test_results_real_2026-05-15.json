@@ -1,0 +1,1149 @@
+{
+  "timestamp": "2026-05-15",
+  "env": {
+    "backend": "http://127.0.0.1:5000/api/v1",
+    "frontend_checked": "http://127.0.0.1:5173",
+    "crawl_pages": 2,
+    "taobao_failure_acceptable": true
+  },
+  "accounts": {
+    "test_user": "thesis_b967762f"
+  },
+  "functional_cases": [
+    {
+      "code": "TC-01",
+      "title": "服务健康检查",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "code": "TC-02",
+      "title": "用户注册",
+      "passed": true,
+      "note": "{\n  \"ok\": true,\n  \"user\": {\n    \"id\": 15,\n    \"username\": \"thesis_b967762f\"\n  }\n}\n"
+    },
+    {
+      "code": "TC-03",
+      "title": "用户登出",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "code": "TC-04",
+      "title": "用户登录(Session)",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "code": "TC-05",
+      "title": "登录态校验",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "code": "TC-06",
+      "title": "商品搜索",
+      "passed": true,
+      "note": "items=307"
+    },
+    {
+      "code": "TC-07",
+      "title": "商品详情查看",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "code": "TC-08",
+      "title": "价格预测接口",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "code": "TC-09",
+      "title": "价格订阅创建",
+      "passed": true,
+      "note": "{\n  \"message\": \"\\u5df2\\u52a0\\u5165\\u8ba2\\u9605\\uff1b\\u767b\\u5f55\\u65f6\\u4f1a\\u6839\\u636e\\u6570\\u636e\\u5e93\\u6700\\u65b0\\u"
+    },
+    {
+      "code": "TC-10",
+      "title": "我的订阅查询",
+      "passed": true,
+      "note": "subscriptions=1"
+    },
+    {
+      "code": "TC-11",
+      "title": "数据分析接口",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "code": "TC-12",
+      "title": "爬虫任务创建与完成(京东+苏宁,2页)",
+      "passed": true,
+      "note": "status=success, task=113, sec=140.99, items=84, raw={'jingdong': 96, 'suning': 180}, ingested=None"
+    },
+    {
+      "code": "TC-13",
+      "title": "爬虫任务(淘宝,2页)",
+      "passed": true,
+      "note": "status=success, task=114, sec=64.64"
+    }
+  ],
+  "functional_passed": 13,
+  "functional_total": 13,
+  "crawl_runs": {
+    "jd_suning": {
+      "task_id": 113,
+      "status": "success",
+      "seconds": 140.99,
+      "raw_counts": {
+        "jingdong": 96,
+        "suning": 180
+      },
+      "ingested_counts": null
+    },
+    "taobao": {
+      "task_id": 114,
+      "status": "success",
+      "seconds": 64.64
+    }
+  },
+  "api_benchmark": [
+    {
+      "target": "home",
+      "n": 5,
+      "avg_ms": 576.19,
+      "min_ms": 497.22,
+      "max_ms": 601.29,
+      "p95_ms": 599.92
+    },
+    {
+      "target": "search",
+      "n": 5,
+      "avg_ms": 95.28,
+      "min_ms": 83.08,
+      "max_ms": 114.37,
+      "p95_ms": 96.24
+    },
+    {
+      "target": "analysis",
+      "n": 5,
+      "avg_ms": 2231.34,
+      "min_ms": 1984.79,
+      "max_ms": 2418.91,
+      "p95_ms": 2318.82
+    },
+    {
+      "target": "tasks_list",
+      "n": 5,
+      "avg_ms": 93.62,
+      "min_ms": 63.04,
+      "max_ms": 115.91,
+      "p95_ms": 109.83
+    },
+    {
+      "target": "detail",
+      "n": 5,
+      "avg_ms": 376.17,
+      "min_ms": 279.63,
+      "max_ms": 439.96,
+      "p95_ms": 406.48
+    }
+  ],
+  "raw_request_logs": [
+    {
+      "name": "health",
+      "ok": true,
+      "status": 200,
+      "ms": 9.82,
+      "note": ""
+    },
+    {
+      "name": "register",
+      "ok": true,
+      "status": 200,
+      "ms": 267.21,
+      "note": ""
+    },
+    {
+      "name": "logout",
+      "ok": true,
+      "status": 200,
+      "ms": 19.46,
+      "note": ""
+    },
+    {
+      "name": "login",
+      "ok": true,
+      "status": 200,
+      "ms": 267.58,
+      "note": ""
+    },
+    {
+      "name": "auth_me",
+      "ok": true,
+      "status": 200,
+      "ms": 35.92,
+      "note": ""
+    },
+    {
+      "name": "search",
+      "ok": true,
+      "status": 200,
+      "ms": 204.93,
+      "note": ""
+    },
+    {
+      "name": "detail",
+      "ok": true,
+      "status": 200,
+      "ms": 325.28,
+      "note": ""
+    },
+    {
+      "name": "forecast",
+      "ok": true,
+      "status": 200,
+      "ms": 90.93,
+      "note": ""
+    },
+    {
+      "name": "subscribe",
+      "ok": true,
+      "status": 200,
+      "ms": 40.28,
+      "note": ""
+    },
+    {
+      "name": "subs",
+      "ok": true,
+      "status": 200,
+      "ms": 47.51,
+      "note": ""
+    },
+    {
+      "name": "analysis",
+      "ok": true,
+      "status": 200,
+      "ms": 1929.13,
+      "note": ""
+    },
+    {
+      "name": "crawl_create_jd_suning",
+      "ok": true,
+      "status": 202,
+      "ms": 85.5,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 17.33,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 138.49,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 8.84,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 8.96,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 8.11,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 27.85,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 10.49,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 8.59,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 24.59,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 8.72,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 42.19,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 27.25,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 11.84,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 8.62,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 7.68,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 32.37,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 27.24,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 8.62,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 1537.92,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 14.52,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 7.93,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 29.7,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 17.72,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 34.11,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 11.11,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 22.28,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 14.57,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 9.06,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 21.25,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 21.94,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 22.19,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 24.14,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 7.55,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 7.4,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 20.76,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 29.58,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 21.53,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 9.31,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 32.75,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 20.99,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 16.46,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 28.07,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 10.8,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 14.52,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 53.33,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 20.3,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 11.37,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 8.57,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 8.53,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 15.02,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 6.58,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 12.31,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 31.33,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 30.35,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 9.36,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 34.5,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 8.91,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 9.91,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 7.92,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 9.72,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 7.61,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 19.34,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 24.86,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 33.37,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 25.43,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 32.87,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 8.66,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 16.23,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 18.84,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_1",
+      "ok": true,
+      "status": 200,
+      "ms": 37.88,
+      "note": ""
+    },
+    {
+      "name": "crawl_products_1",
+      "ok": true,
+      "status": 200,
+      "ms": 64.38,
+      "note": ""
+    },
+    {
+      "name": "crawl_create_taobao",
+      "ok": true,
+      "status": 202,
+      "ms": 46.98,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_2",
+      "ok": true,
+      "status": 200,
+      "ms": 6.24,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_2",
+      "ok": true,
+      "status": 200,
+      "ms": 18.35,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_2",
+      "ok": true,
+      "status": 200,
+      "ms": 13.7,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_2",
+      "ok": true,
+      "status": 200,
+      "ms": 31.15,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_2",
+      "ok": true,
+      "status": 200,
+      "ms": 31.79,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_2",
+      "ok": true,
+      "status": 200,
+      "ms": 10.13,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_2",
+      "ok": true,
+      "status": 200,
+      "ms": 8.95,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_2",
+      "ok": true,
+      "status": 200,
+      "ms": 6.24,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_2",
+      "ok": true,
+      "status": 200,
+      "ms": 7.19,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_2",
+      "ok": true,
+      "status": 200,
+      "ms": 7.39,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_2",
+      "ok": true,
+      "status": 200,
+      "ms": 25.25,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_2",
+      "ok": true,
+      "status": 200,
+      "ms": 32.28,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_2",
+      "ok": true,
+      "status": 200,
+      "ms": 27.7,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_2",
+      "ok": true,
+      "status": 200,
+      "ms": 18.31,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_2",
+      "ok": true,
+      "status": 200,
+      "ms": 26.46,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_2",
+      "ok": true,
+      "status": 200,
+      "ms": 27.98,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_2",
+      "ok": true,
+      "status": 200,
+      "ms": 6.92,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_2",
+      "ok": true,
+      "status": 200,
+      "ms": 31.57,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_2",
+      "ok": true,
+      "status": 200,
+      "ms": 28.3,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_2",
+      "ok": true,
+      "status": 200,
+      "ms": 23.07,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_2",
+      "ok": true,
+      "status": 200,
+      "ms": 17.25,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_2",
+      "ok": true,
+      "status": 200,
+      "ms": 40.3,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_2",
+      "ok": true,
+      "status": 200,
+      "ms": 9.02,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_2",
+      "ok": true,
+      "status": 200,
+      "ms": 17.69,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_2",
+      "ok": true,
+      "status": 200,
+      "ms": 9.19,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_2",
+      "ok": true,
+      "status": 200,
+      "ms": 7.57,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_2",
+      "ok": true,
+      "status": 200,
+      "ms": 22.23,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_2",
+      "ok": true,
+      "status": 200,
+      "ms": 8.94,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_2",
+      "ok": true,
+      "status": 200,
+      "ms": 30.34,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_2",
+      "ok": true,
+      "status": 200,
+      "ms": 22.72,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_2",
+      "ok": true,
+      "status": 200,
+      "ms": 11.92,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_2",
+      "ok": true,
+      "status": 200,
+      "ms": 21.16,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_2",
+      "ok": true,
+      "status": 200,
+      "ms": 15.9,
+      "note": ""
+    },
+    {
+      "name": "bench_home",
+      "ok": true,
+      "status": 200,
+      "ms": 599.92,
+      "note": ""
+    },
+    {
+      "name": "bench_home",
+      "ok": true,
+      "status": 200,
+      "ms": 583.0,
+      "note": ""
+    },
+    {
+      "name": "bench_home",
+      "ok": true,
+      "status": 200,
+      "ms": 497.22,
+      "note": ""
+    },
+    {
+      "name": "bench_home",
+      "ok": true,
+      "status": 200,
+      "ms": 601.29,
+      "note": ""
+    },
+    {
+      "name": "bench_home",
+      "ok": true,
+      "status": 200,
+      "ms": 599.51,
+      "note": ""
+    },
+    {
+      "name": "bench_search",
+      "ok": true,
+      "status": 200,
+      "ms": 92.76,
+      "note": ""
+    },
+    {
+      "name": "bench_search",
+      "ok": true,
+      "status": 200,
+      "ms": 96.24,
+      "note": ""
+    },
+    {
+      "name": "bench_search",
+      "ok": true,
+      "status": 200,
+      "ms": 114.37,
+      "note": ""
+    },
+    {
+      "name": "bench_search",
+      "ok": true,
+      "status": 200,
+      "ms": 89.93,
+      "note": ""
+    },
+    {
+      "name": "bench_search",
+      "ok": true,
+      "status": 200,
+      "ms": 83.08,
+      "note": ""
+    },
+    {
+      "name": "bench_analysis",
+      "ok": true,
+      "status": 200,
+      "ms": 1984.79,
+      "note": ""
+    },
+    {
+      "name": "bench_analysis",
+      "ok": true,
+      "status": 200,
+      "ms": 2318.82,
+      "note": ""
+    },
+    {
+      "name": "bench_analysis",
+      "ok": true,
+      "status": 200,
+      "ms": 2194.87,
+      "note": ""
+    },
+    {
+      "name": "bench_analysis",
+      "ok": true,
+      "status": 200,
+      "ms": 2418.91,
+      "note": ""
+    },
+    {
+      "name": "bench_analysis",
+      "ok": true,
+      "status": 200,
+      "ms": 2239.3,
+      "note": ""
+    },
+    {
+      "name": "bench_tasks_list",
+      "ok": true,
+      "status": 200,
+      "ms": 83.39,
+      "note": ""
+    },
+    {
+      "name": "bench_tasks_list",
+      "ok": true,
+      "status": 200,
+      "ms": 95.94,
+      "note": ""
+    },
+    {
+      "name": "bench_tasks_list",
+      "ok": true,
+      "status": 200,
+      "ms": 63.04,
+      "note": ""
+    },
+    {
+      "name": "bench_tasks_list",
+      "ok": true,
+      "status": 200,
+      "ms": 115.91,
+      "note": ""
+    },
+    {
+      "name": "bench_tasks_list",
+      "ok": true,
+      "status": 200,
+      "ms": 109.83,
+      "note": ""
+    },
+    {
+      "name": "bench_detail",
+      "ok": true,
+      "status": 200,
+      "ms": 279.63,
+      "note": ""
+    },
+    {
+      "name": "bench_detail",
+      "ok": true,
+      "status": 200,
+      "ms": 353.35,
+      "note": ""
+    },
+    {
+      "name": "bench_detail",
+      "ok": true,
+      "status": 200,
+      "ms": 439.96,
+      "note": ""
+    },
+    {
+      "name": "bench_detail",
+      "ok": true,
+      "status": 200,
+      "ms": 406.48,
+      "note": ""
+    },
+    {
+      "name": "bench_detail",
+      "ok": true,
+      "status": 200,
+      "ms": 401.42,
+      "note": ""
+    }
+  ]
+}

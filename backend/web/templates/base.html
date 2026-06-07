@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}智比购 · 电商比价{% endblock %}</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    {% block head_extra %}{% endblock %}
+</head>
+<body class="{% block body_class %}{% endblock %}">
+<script>
+(function(){try{var m=localStorage.getItem('zhibigou_mode')||localStorage.getItem('epc_ui_mode')||'user';document.body.classList.add(m==='admin'?'mode-admin':'mode-user');document.body.setAttribute('data-mode',m);}catch(e){document.body.classList.add('mode-user');document.body.setAttribute('data-mode','user');}})();
+</script>
+    <a class="skip-link" href="#epc-main">跳过导航，进入正文</a>
+    <nav class="top-nav">
+        <div class="top-nav-start">
+            <div class="mode-switcher" role="group" aria-label="界面模式">
+                <button type="button" class="mode-seg-btn" id="mode-user" data-mode="user" title="用户版">
+                    <span class="mode-icon" aria-hidden="true">👤</span>
+                    <span class="mode-label">用户版</span>
+                </button>
+                <button type="button" class="mode-seg-btn" id="mode-admin" data-mode="admin" title="管理版">
+                    <span class="mode-icon" aria-hidden="true">⚙️</span>
+                    <span class="mode-label">管理版</span>
+                </button>
+            </div>
+            <a class="brand" href="{{ url_for('web.index') }}">
+                <span class="brand-mark">◇</span> 智比购
+            </a>
+        </div>
+        <div class="nav-links">
+            <a href="{{ url_for('web.index') }}">首页</a>
+            <a href="{{ url_for('web.crawler_manage') }}" class="nav-admin-only">爬虫中心</a>
+            <a href="{{ url_for('web.analysis_dashboard') }}" class="nav-admin-only">数据分析</a>
+            {% if nav_user %}
+            <span class="nav-link-badge-wrap">
+                <a href="{{ url_for('web.subscriptions') }}">我的订阅</a>
+                {% if subscription_alerts_count > 0 %}
+                <span class="notification-badge" title="有订阅商品价格变动" aria-label="未读价格变动 {{ subscription_alerts_count }} 条">{{ subscription_alerts_display }}</span>
+                {% endif %}
+            </span>
+            <span class="nav-user">{{ nav_user.username }}</span>
+            <a href="{{ url_for('auth.logout') }}" class="nav-muted">退出</a>
+            {% else %}
+            <a href="{{ url_for('auth.login') }}">登录</a>
+            <a href="{{ url_for('auth.register') }}" class="nav-cta">注册</a>
+            {% endif %}
+            <div class="nav-settings-wrap" id="epc-nav-settings">
+                <button type="button" class="settings-nav-btn" id="epc-settings-toggle" aria-expanded="false" aria-haspopup="true" aria-controls="epc-settings-menu">设置</button>
+                <div class="settings-nav-menu" id="epc-settings-menu" role="menu" hidden>
+                    <div class="settings-nav-item">
+                        <label class="settings-nav-label" for="epc-theme-select">外观</label>
+                        <select id="epc-theme-select" class="settings-select" aria-label="主题">
+                            <option value="dark">深色</option>
+                            <option value="light">亮色</option>
+                        </select>
+                    </div>
+                    <div class="settings-nav-item">
+                        <span class="settings-nav-label" id="epc-fs-label">字号</span>
+                        <div class="font-size-btns" role="group" aria-labelledby="epc-fs-label">
+                            <button type="button" class="epc-fs-btn" data-fs="small">小</button>
+                            <button type="button" class="epc-fs-btn" data-fs="medium">中</button>
+                            <button type="button" class="epc-fs-btn" data-fs="large">大</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+    {% with messages = get_flashed_messages(with_categories=true) %}
+    {% if messages %}
+    <div class="flash-stack">
+        {% for cat, msg in messages %}
+        <div class="flash flash-{{ cat }}">{{ msg }}</div>
+        {% endfor %}
+    </div>
+    {% endif %}
+    {% endwith %}
+    <div class="epc-global-skeleton page-skeleton-hide" id="epc-global-skeleton" aria-hidden="true"></div>
+    <main id="epc-main" class="epc-main" tabindex="-1">
+    {% block breadcrumbs %}{% endblock %}
+    {% block content %}{% endblock %}
+    </main>
+    <footer class="site-footer">
+        <p>智比购 — 多平台价格聚合 · 数据仅供参考</p>
+    </footer>
+<script>
+(function(){
+  var KEY_USER = 'epc_ui_mode';
+  var KEY_ZHI = 'zhibigou_mode';
+  function readMode() {
+    try {
+      var v = localStorage.getItem(KEY_ZHI) || localStorage.getItem(KEY_USER);
+      return v === 'admin' ? 'admin' : 'user';
+    } catch (e) { return 'user'; }
+  }
+  function applyMode(mode) {
+    var admin = mode === 'admin';
+    var body = document.body;
+    body.classList.remove('mode-user','mode-admin');
+    body.classList.add(admin ? 'mode-admin' : 'mode-user');
+    body.setAttribute('data-mode', admin ? 'admin' : 'user');
+    try {
+      localStorage.setItem(KEY_ZHI, admin ? 'admin' : 'user');
+      localStorage.setItem(KEY_USER, admin ? 'admin' : 'user');
+    } catch (e) {}
+    document.querySelectorAll('.mode-seg-btn').forEach(function(b) {
+      var m = b.getAttribute('data-mode') || '';
+      b.classList.toggle('active', (admin && m === 'admin') || (!admin && m === 'user'));
+      b.setAttribute('aria-pressed', ((admin && m === 'admin') || (!admin && m === 'user')) ? 'true' : 'false');
+    });
+  }
+  try {
+    var theme = localStorage.getItem('epc_theme') === 'light' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', theme);
+    document.body.setAttribute('data-theme', theme);
+    document.body.classList.toggle('light-mode', theme === 'light');
+    var fs = localStorage.getItem('epc_font_size') || 'medium';
+    document.documentElement.setAttribute('data-font-size', fs);
+  } catch (e) {}
+  function syncFontButtons() {
+    var fs = document.documentElement.getAttribute('data-font-size') || 'medium';
+    document.querySelectorAll('.epc-fs-btn').forEach(function(b) {
+      b.classList.toggle('is-active', (b.getAttribute('data-fs') || '') === fs);
+    });
+  }
+  syncFontButtons();
+  var themeSelect = document.getElementById('epc-theme-select');
+  if (themeSelect) {
+    themeSelect.value = document.body.classList.contains('light-mode') ? 'light' : 'dark';
+    themeSelect.addEventListener('change', function() {
+      var theme = themeSelect.value === 'light' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', theme);
+      document.body.setAttribute('data-theme', theme);
+      document.body.classList.toggle('light-mode', theme === 'light');
+      try { localStorage.setItem('epc_theme', theme); } catch (e) {}
+    });
+  }
+  document.querySelectorAll('.epc-fs-btn').forEach(function(b) {
+    b.addEventListener('click', function() {
+      var fs = b.getAttribute('data-fs') || 'medium';
+      document.documentElement.setAttribute('data-font-size', fs);
+      try { localStorage.setItem('epc_font_size', fs); } catch (e) {}
+      syncFontButtons();
+    });
+  });
+  var settingsWrap = document.getElementById('epc-nav-settings');
+  var settingsBtn = document.getElementById('epc-settings-toggle');
+  var settingsMenu = document.getElementById('epc-settings-menu');
+  if (settingsWrap && settingsBtn && settingsMenu) {
+    settingsBtn.addEventListener('click', function(e) {
+      e.stopPropagation();
+      var wasHidden = settingsMenu.hasAttribute('hidden');
+      if (wasHidden) {
+        settingsMenu.removeAttribute('hidden');
+        settingsBtn.setAttribute('aria-expanded', 'true');
+      } else {
+        settingsMenu.setAttribute('hidden', '');
+        settingsBtn.setAttribute('aria-expanded', 'false');
+      }
+    });
+    document.addEventListener('click', function(e) {
+      if (!settingsWrap.contains(e.target)) {
+        settingsMenu.setAttribute('hidden', '');
+        settingsBtn.setAttribute('aria-expanded', 'false');
+      }
+    });
+  }
+  try {
+    applyMode(readMode());
+  } catch (e) {
+    applyMode('user');
+  }
+  document.querySelectorAll('.mode-seg-btn').forEach(function(btn) {
+    btn.addEventListener('click', function() {
+      var m = btn.getAttribute('data-mode') || 'user';
+      applyMode(m);
+      try {
+        var path = window.location.pathname || '';
+        if (m === 'user' && path.indexOf('/analysis') !== -1) {
+          window.location.href = '/';
+        }
+      } catch (e2) {}
+    });
+  });
+})();
+</script>
+<button type="button" class="back-to-top" id="epc-back-top" aria-label="回到顶部">↑ 回到顶部</button>
+<script src="{{ url_for('static', filename='js/main.js') }}" defer></script>
+</body>
+</html>

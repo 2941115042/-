@@ -1,0 +1,346 @@
+{% extends "base.html" %}
+{% from '_product_images.html' import product_image_src %}
+{% block content %}
+
+<!-- 动态螺旋线条背景 -->
+<div class="spiral-bg" aria-hidden="true">
+    <div class="spiral spiral-1"></div>
+    <div class="spiral spiral-2"></div>
+    <div class="spiral spiral-3"></div>
+    <div class="spiral-glow spiral-glow-1"></div>
+    <div class="spiral-glow spiral-glow-2"></div>
+</div>
+
+<!-- 顶部 Hero：左主栏 + 右平台入口 -->
+<div class="hero">
+    <div class="hero-inner hero-layout">
+        <div class="hero-main">
+            <h1 class="hero-title">少花冤枉钱，先看<strong>智比购</strong></h1>
+            <p class="hero-desc">多平台历史价格与同款比价，帮你判断是否值得入手。</p>
+
+            <div class="glass-card search-card home-search-card-v2">
+                {% if error %}
+                <div class="error-inline">{{ error }}</div>
+                {% endif %}
+                <form action="{{ url_for('web.search') }}" method="GET" class="home-search">
+                    <div class="search-box-large">
+                        <div class="search-suggest-wrap search-suggest-grow">
+                            <input type="text" name="keyword" class="input-xl js-search-suggest"
+                                   data-suggest-url="{{ url_for('api.search_suggest') }}"
+                                   placeholder="输入商品名称，如：iPhone 15" autocomplete="off" required>
+                            <ul class="search-suggest-list" hidden></ul>
+                        </div>
+                        <button type="submit" class="btn-search-xl btn-primary">搜索</button>
+                    </div>
+                    <div class="hot-searches" aria-label="热门搜索">
+                        <span class="hot-searches-label">热门搜索</span>
+                        <a href="{{ url_for('web.search', keyword='华为手机') }}">华为手机</a>
+                        <a href="{{ url_for('web.search', keyword='耐克鞋') }}">耐克鞋</a>
+                        <a href="{{ url_for('web.search', keyword='面膜') }}">面膜</a>
+                        <a href="{{ url_for('web.search', keyword='蓝牙耳机') }}">蓝牙耳机</a>
+                        <a href="{{ url_for('web.search', keyword='笔记本') }}">笔记本</a>
+                        <a href="{{ url_for('web.search', keyword='空调') }}">空调</a>
+                    </div>
+                    <div class="platform-filter-home">
+                        <label for="home-plat-select">平台</label>
+                        <select name="platform" id="home-plat-select" class="select-inline">
+                            <option value="">全部平台</option>
+                            <option value="taobao" {% if filter_platform == 'taobao' %}selected{% endif %}>淘宝</option>
+                            <option value="jingdong" {% if filter_platform == 'jingdong' %}selected{% endif %}>京东</option>
+                            <option value="pinduoduo" {% if filter_platform == 'pinduoduo' %}selected{% endif %}>拼多多</option>
+                            <option value="suning" {% if filter_platform == 'suning' %}selected{% endif %}>苏宁</option>
+                        </select>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <aside class="hero-sidebar" aria-label="平台快速入口">
+            <div class="platform-quick-links">
+                <h3 class="platform-quick-title">快速入口</h3>
+                {% set ps = platform_stats or {} %}
+                <a href="{{ url_for('web.search', platform='jingdong') }}" class="plat-card jd">
+                    <span class="plat-icon" aria-hidden="true">🛒</span>
+                    <span class="plat-name">京东</span>
+                    <span class="plat-count">{{ ps.get('jingdong', 0) }} 件</span>
+                </a>
+                <a href="{{ url_for('web.search', platform='taobao') }}" class="plat-card tb">
+                    <span class="plat-icon" aria-hidden="true">🍑</span>
+                    <span class="plat-name">淘宝</span>
+                    <span class="plat-count">{{ ps.get('taobao', 0) }} 件</span>
+                </a>
+                <a href="{{ url_for('web.search', platform='pinduoduo') }}" class="plat-card pdd">
+                    <span class="plat-icon" aria-hidden="true">📦</span>
+                    <span class="plat-name">拼多多</span>
+                    <span class="plat-count">{{ ps.get('pinduoduo', 0) }} 件</span>
+                </a>
+                <a href="{{ url_for('web.search', platform='suning') }}" class="plat-card sn">
+                    <span class="plat-icon" aria-hidden="true">⚡</span>
+                    <span class="plat-name">苏宁</span>
+                    <span class="plat-count">{{ ps.get('suning', 0) }} 件</span>
+                </a>
+            </div>
+        </aside>
+
+        <!-- 真实数据统计（整行） -->
+        <div class="stats-row admin-home-technical hero-stats-full">
+            <div class="stat-item">
+                <span class="stat-num" data-target="{{ stats.product_count or 0 }}">0</span>
+                <span class="stat-label">监控商品</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+                <span class="stat-num" data-target="{{ stats.price_records or 0 }}">0</span>
+                <span class="stat-label">价格记录</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+                <span class="stat-num" data-target="{{ stats.platform_count or 0 }}">0</span>
+                <span class="stat-label">覆盖平台</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+                <span class="stat-num" data-target="{{ stats.today_records or 0 }}">0</span>
+                <span class="stat-label">今日更新</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- 主体区域：三级分类导航 + 商品网格 -->
+<section class="home-main">
+    <div class="home-main-inner home-main-with-mega">
+        {% if category_tree %}
+        <div class="cat-mega glass-card">
+            <div class="cat-mega-head">
+                <span>分类导航</span>
+                <small>悬停左侧一级 · 点击二级标签 · 选择三级进入列表</small>
+            </div>
+            <div class="cat-mega-body">
+                <ul class="cat-l1-col">
+                    {% for l1 in category_tree %}
+                    <li class="cat-l1-row" data-l1-id="{{ l1.id }}">
+                        <span class="cat-l1-txt">{{ l1.name }}</span>
+                        <div class="cat-flyout">
+                            <div class="cat-l2-bar">
+                                {% for l2 in l1.children %}
+                                <button type="button" class="cat-l2-btn {% if loop.first %}on{% endif %}">{{ l2.name }}</button>
+                                {% endfor %}
+                            </div>
+                            <div class="cat-l3-panels">
+                                {% for l2 in l1.children %}
+                                <div class="cat-l3-cloud {% if loop.first %}on{% endif %}">
+                                    {% for l3 in l2.children %}
+                                    <a class="cat-l3-link" href="{{ url_for('web.category_list', category_id=l3.id) }}">{{ l3.name }}</a>
+                                    {% endfor %}
+                                </div>
+                                {% endfor %}
+                            </div>
+                        </div>
+                    </li>
+                    {% endfor %}
+                </ul>
+            </div>
+        </div>
+        {% endif %}
+
+        <div class="home-content home-content-full">
+            <div class="home-content-header">
+                <h2 class="section-title-left" id="home-feed-title">🔥 {% if filter_platform %}{{ platform_names.get(filter_platform, filter_platform) }} · {% endif %}热门商品</h2>
+                <a href="{{ url_for('web.crawler_manage') }}" class="btn-ghost sm">爬虫中心</a>
+            </div>
+
+            {% if hot_products %}
+            <div class="home-products-grid" id="home-product-feed">
+                {% for p in hot_products %}
+                <a href="{{ url_for('web.product_detail', product_id=p.id, keyword=p.title[:10]) }}" class="home-prod-card">
+                    <div class="home-prod-img">
+                        {% set mi = (p.main_image or '')|trim %}
+                        {% if mi %}
+                        {% set imgsrc = product_image_src(p) %}
+                        {% if imgsrc %}
+                        <img class="home-prod-thumb" src="{{ imgsrc }}" alt="{{ p.title }}" loading="lazy" referrerpolicy="no-referrer"
+                             onerror="this.style.display='none';var n=this.nextElementSibling;if(n&&n.hasAttribute('data-img-fallback')){n.hidden=false;}">
+                        <div class="home-prod-placeholder" data-img-fallback hidden>暂无图片</div>
+                        {% else %}
+                        <div class="home-prod-placeholder">暂无图片</div>
+                        {% endif %}
+                        {% else %}
+                        <div class="home-prod-placeholder">暂无图片</div>
+                        {% endif %}
+                        <span class="plat-pill" style="--pc:{{ platform_colors.get(p.platform, '#666') }}">{{ platform_names.get(p.platform, p.platform) }}</span>
+                    </div>
+                    <div class="home-prod-info">
+                        <h4 class="home-prod-title">{{ p.title[:40] }}{% if p.title|length > 40 %}...{% endif %}</h4>
+                        <div class="home-prod-bottom">
+                            {% if p.price is defined and p.price is not none and p.price > 0 %}
+                            <span class="home-prod-price">&yen;{{ "%.2f"|format(p.price) }}</span>
+                            {% else %}
+                            <span class="home-prod-price home-prod-price-muted">暂无报价</span>
+                            {% endif %}
+                            {% if p.original_price and p.price and p.original_price > p.price %}
+                            <span class="home-prod-original">&yen;{{ "%.2f"|format(p.original_price) }}</span>
+                            {% endif %}
+                        </div>
+                    </div>
+                </a>
+                {% endfor %}
+            </div>
+            {% else %}
+            <div class="empty-state">
+                <p>暂无商品数据，请先采集商品</p>
+                <a href="{{ url_for('web.crawler_manage') }}" class="btn-primary sm">去爬虫中心采集数据</a>
+            </div>
+            {% endif %}
+        </div>
+    </div>
+</section>
+
+{% if today_drops %}
+<section class="price-drops-section page-wrap" aria-label="今日降价">
+    <h2 class="section-title-left price-drops-heading">📉 今日降价</h2>
+    <p class="chart-note sm price-drops-note">相对上一笔入库价格的降幅（需当日有新记录）；数据随采集增加会更丰富。</p>
+    <div class="price-drops-grid">
+        {% for d in today_drops[:8] %}
+        {% set kw_drop = (d.title[:24] if d.title else '精选') %}
+        <a class="price-drop-card" href="{{ url_for('web.product_detail', product_id=d.id, keyword=kw_drop) }}">
+            {% if d.main_image %}
+            {% set dimg = product_image_src(d) %}
+            {% if dimg %}
+            <img src="{{ dimg }}" alt="" loading="lazy" class="price-drop-img" referrerpolicy="no-referrer"
+                 onerror="this.style.display='none'">
+            {% endif %}
+            {% endif %}
+            <div class="drop-info">
+                <h4 class="price-drop-title">{{ d.title|truncate(48, True, '…') }}</h4>
+                <div class="price-line">
+                    <span class="new-price">&yen;{{ "%.2f"|format(d.price) }}</span>
+                    {% if d.original_price %}
+                    <span class="old-price">&yen;{{ "%.2f"|format(d.original_price) }}</span>
+                    {% endif %}
+                    <span class="drop-badge">-{{ d.drop_pct|round(0) }}%</span>
+                </div>
+                <span class="plat-pill sm price-drop-plat" style="--pc:{{ platform_colors.get(d.platform, '#666') }}">{{ platform_names.get(d.platform, d.platform) }}</span>
+            </div>
+        </a>
+        {% endfor %}
+    </div>
+</section>
+{% endif %}
+
+<!-- 功能特性 -->
+<section class="features-section">
+    <div class="features-inner">
+        <h2 class="section-title">核心功能</h2>
+        <div class="feature-row">
+            <div class="feat">
+                <div class="feat-icon-wrap feat-icon-1"><span>📈</span></div>
+                <h3>多平台走势</h3>
+                <p>商品详情页双折线图，对比各平台历史价格走势</p>
+            </div>
+            <div class="feat">
+                <div class="feat-icon-wrap feat-icon-2"><span>⚡</span></div>
+                <h3>并行采集</h3>
+                <p>爬虫中心全平台同时跑，进度分块实时可见</p>
+            </div>
+            <div class="feat">
+                <div class="feat-icon-wrap feat-icon-3"><span>🔔</span></div>
+                <h3>订阅涨跌</h3>
+                <p>登录自动对照库内最新价，涨跌状态实时刷新</p>
+            </div>
+            <div class="feat">
+                <div class="feat-icon-wrap feat-icon-4"><span>🎯</span></div>
+                <h3>精准比价</h3>
+                <p>跨平台同款商品智能匹配，最低价高亮标注</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<script>
+// 数字滚动动画
+function animateCounters() {
+    document.querySelectorAll('.stat-num[data-target]').forEach(el => {
+        const target = parseInt(el.dataset.target);
+        const suffix = el.dataset.suffix || '';
+        const duration = 1500;
+        const start = performance.now();
+        function update(now) {
+            const elapsed = now - start;
+            const progress = Math.min(elapsed / duration, 1);
+            const eased = 1 - Math.pow(1 - progress, 3);
+            el.textContent = Math.round(target * eased) + suffix;
+            if (progress < 1) requestAnimationFrame(update);
+        }
+        requestAnimationFrame(update);
+    });
+}
+const statsRow = document.querySelector('.stats-row');
+if (statsRow) {
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                animateCounters();
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.5 });
+    observer.observe(statsRow);
+}
+(function(){
+  document.querySelectorAll('.cat-l1-row').forEach(function(row){
+    row.querySelectorAll('.cat-l2-btn').forEach(function(btn, idx){
+      btn.addEventListener('click', function(e){
+        e.preventDefault();
+        row.querySelectorAll('.cat-l2-btn').forEach(function(b){ b.classList.remove('on'); });
+        btn.classList.add('on');
+        var panels = row.querySelectorAll('.cat-l3-cloud');
+        panels.forEach(function(p, j){ p.classList.toggle('on', j === idx); });
+      });
+    });
+  });
+})();
+(function(){
+  var NAMES = {{ platform_names | tojson }};
+  var COLORS = {{ platform_colors | tojson }};
+  var feed = document.getElementById('home-product-feed');
+  var feedTitle = document.getElementById('home-feed-title');
+  var defaultHtml = feed ? feed.innerHTML : '';
+  var defaultTitle = feedTitle ? feedTitle.textContent : '🔥 热门商品';
+  function esc(s){ return (s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;'); }
+  function cardFromItem(p){
+    var plat = p.platform||'';
+    var cn = COLORS[plat]||'#666';
+    var nm = NAMES[plat]||plat;
+    var img = p.main_image ? '<img class="home-prod-thumb" src="'+esc(p.main_image)+'" alt="" loading="lazy" referrerpolicy="no-referrer">' : '<div class="home-prod-placeholder">暂无图片</div>';
+    var price = (p.price!=null && p.price>0) ? ('<span class="home-prod-price">&yen;'+Number(p.price).toFixed(2)+'</span>') : '<span class="home-prod-price home-prod-price-muted">暂无报价</span>';
+    var kwo = encodeURIComponent((p.title||'').slice(0,20));
+    return '<a href="/product/'+p.id+'?keyword='+kwo+'" class="home-prod-card">'+
+      '<div class="home-prod-img">'+img+'<span class="plat-pill" style="--pc:'+esc(cn)+'">'+esc(nm)+'</span></div>'+
+      '<div class="home-prod-info"><h4 class="home-prod-title">'+esc((p.title||'').slice(0,42))+'</h4><div class="home-prod-bottom">'+price+'</div></div></a>';
+  }
+  var restoreT;
+  document.querySelectorAll('.cat-l1-row[data-l1-id]').forEach(function(row){
+    row.addEventListener('mouseenter', function(){
+      clearTimeout(restoreT);
+      var id = row.getAttribute('data-l1-id');
+      if (!feed || !id) return;
+      var l1name = row.querySelector('.cat-l1-txt');
+      fetch('/api/v1/home/category-hot/'+id).then(function(r){ return r.json(); }).then(function(d){
+        var items = d.items||[];
+        if (!items.length) return;
+        feed.innerHTML = items.map(cardFromItem).join('');
+        if (feedTitle && l1name) feedTitle.textContent = l1name.textContent.trim() + ' · 代表商品';
+      }).catch(function(){});
+    });
+    row.addEventListener('mouseleave', function(){
+      restoreT = setTimeout(function(){
+        if (feed) feed.innerHTML = defaultHtml;
+        if (feedTitle) feedTitle.textContent = defaultTitle;
+      }, 420);
+    });
+  });
+})();
+</script>
+
+{% endblock %}

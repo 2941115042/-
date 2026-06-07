@@ -1,0 +1,420 @@
+[
+  {
+    "idx": 4,
+    "caption_guess": "",
+    "text": "",
+    "rids": [
+      "rId16"
+    ],
+    "files": [
+      "D:\\project_new_demo\\ecommerce_price_comparison\\docs\\thesis_images\\4_image2.png"
+    ]
+  },
+  {
+    "idx": 98,
+    "caption_guess": "图 2.1 Flask框架核心架构与扩展生态",
+    "text": "",
+    "rids": [
+      "rId17"
+    ],
+    "files": [
+      "D:\\project_new_demo\\ecommerce_price_comparison\\docs\\thesis_images\\98_image3.png"
+    ]
+  },
+  {
+    "idx": 104,
+    "caption_guess": "图 2.2 Vue.js项目技术栈架构图",
+    "text": "",
+    "rids": [
+      "rId18"
+    ],
+    "files": [
+      "D:\\project_new_demo\\ecommerce_price_comparison\\docs\\thesis_images\\104_image4.png"
+    ]
+  },
+  {
+    "idx": 110,
+    "caption_guess": "图 2.3 爬虫技术在系统中的应用",
+    "text": "",
+    "rids": [
+      "rId19"
+    ],
+    "files": [
+      "D:\\project_new_demo\\ecommerce_price_comparison\\docs\\thesis_images\\110_image5.png"
+    ]
+  },
+  {
+    "idx": 116,
+    "caption_guess": "图 2.4 系统数据库E-R图",
+    "text": "",
+    "rids": [
+      "rId20"
+    ],
+    "files": [
+      "D:\\project_new_demo\\ecommerce_price_comparison\\docs\\thesis_images\\116_image6.png"
+    ]
+  },
+  {
+    "idx": 119,
+    "caption_guess": "图 2.5 数据库技术图",
+    "text": "",
+    "rids": [
+      "rId21"
+    ],
+    "files": [
+      "D:\\project_new_demo\\ecommerce_price_comparison\\docs\\thesis_images\\119_image7.png"
+    ]
+  },
+  {
+    "idx": 137,
+    "caption_guess": "",
+    "text": "",
+    "rids": [
+      "rId22"
+    ],
+    "files": [
+      "D:\\project_new_demo\\ecommerce_price_comparison\\docs\\thesis_images\\137_image8.png"
+    ]
+  },
+  {
+    "idx": 141,
+    "caption_guess": "",
+    "text": "",
+    "rids": [
+      "rId23"
+    ],
+    "files": [
+      "D:\\project_new_demo\\ecommerce_price_comparison\\docs\\thesis_images\\141_image9.png"
+    ]
+  },
+  {
+    "idx": 155,
+    "caption_guess": "图 4.1 总体架构设计图",
+    "text": "",
+    "rids": [
+      "rId24"
+    ],
+    "files": [
+      "D:\\project_new_demo\\ecommerce_price_comparison\\docs\\thesis_images\\155_image10.png"
+    ]
+  },
+  {
+    "idx": 160,
+    "caption_guess": "图 4.2 前端应用层设计图",
+    "text": "",
+    "rids": [
+      "rId25"
+    ],
+    "files": [
+      "D:\\project_new_demo\\ecommerce_price_comparison\\docs\\thesis_images\\160_image11.png"
+    ]
+  },
+  {
+    "idx": 168,
+    "caption_guess": "图 4.3 Web控制层设计图",
+    "text": "",
+    "rids": [
+      "rId26"
+    ],
+    "files": [
+      "D:\\project_new_demo\\ecommerce_price_comparison\\docs\\thesis_images\\168_image12.png"
+    ]
+  },
+  {
+    "idx": 174,
+    "caption_guess": "图 4.4 业务服务层设计图",
+    "text": "",
+    "rids": [
+      "rId27"
+    ],
+    "files": [
+      "D:\\project_new_demo\\ecommerce_price_comparison\\docs\\thesis_images\\174_image13.png"
+    ]
+  },
+  {
+    "idx": 180,
+    "caption_guess": "图 4.5 爬虫层设计图",
+    "text": "",
+    "rids": [
+      "rId28"
+    ],
+    "files": [
+      "D:\\project_new_demo\\ecommerce_price_comparison\\docs\\thesis_images\\180_image14.png"
+    ]
+  },
+  {
+    "idx": 200,
+    "caption_guess": "图 4.6 数据库层设计图",
+    "text": "",
+    "rids": [
+      "rId29"
+    ],
+    "files": [
+      "D:\\project_new_demo\\ecommerce_price_comparison\\docs\\thesis_images\\200_image15.png"
+    ]
+  },
+  {
+    "idx": 236,
+    "caption_guess": "图 5.1 用户注册界面",
+    "text": "",
+    "rids": [
+      "rId30"
+    ],
+    "files": [
+      "D:\\project_new_demo\\ecommerce_price_comparison\\docs\\thesis_images\\236_image16.png"
+    ]
+  },
+  {
+    "idx": 239,
+    "caption_guess": "图 5.2 系统首页1",
+    "text": "",
+    "rids": [
+      "rId31"
+    ],
+    "files": [
+      "D:\\project_new_demo\\ecommerce_price_comparison\\docs\\thesis_images\\239_image17.png"
+    ]
+  },
+  {
+    "idx": 241,
+    "caption_guess": "图 5.3 系统首页2",
+    "text": "",
+    "rids": [
+      "rId32"
+    ],
+    "files": [
+      "D:\\project_new_demo\\ecommerce_price_comparison\\docs\\thesis_images\\241_image18.png"
+    ]
+  },
+  {
+    "idx": 243,
+    "caption_guess": "",
+    "text": "",
+    "rids": [
+      "rId33"
+    ],
+    "files": [
+      "D:\\project_new_demo\\ecommerce_price_comparison\\docs\\thesis_images\\243_image19.png"
+    ]
+  },
+  {
+    "idx": 247,
+    "caption_guess": "图 5.4 商品搜索结果页图",
+    "text": "",
+    "rids": [
+      "rId34"
+    ],
+    "files": [
+      "D:\\project_new_demo\\ecommerce_price_comparison\\docs\\thesis_images\\247_image20.png"
+    ]
+  },
+  {
+    "idx": 249,
+    "caption_guess": "图5.5 首页三级分类选择图",
+    "text": "",
+    "rids": [
+      "rId35"
+    ],
+    "files": [
+      "D:\\project_new_demo\\ecommerce_price_comparison\\docs\\thesis_images\\249_image21.png"
+    ]
+  },
+  {
+    "idx": 252,
+    "caption_guess": "图 5.6 首页分类进入商品搜索结果页图",
+    "text": "",
+    "rids": [
+      "rId36"
+    ],
+    "files": [
+      "D:\\project_new_demo\\ecommerce_price_comparison\\docs\\thesis_images\\252_image22.png"
+    ]
+  },
+  {
+    "idx": 256,
+    "caption_guess": "图 5.5 商品详细页及订阅图",
+    "text": "",
+    "rids": [
+      "rId37"
+    ],
+    "files": [
+      "D:\\project_new_demo\\ecommerce_price_comparison\\docs\\thesis_images\\256_image23.png"
+    ]
+  },
+  {
+    "idx": 258,
+    "caption_guess": "图 5.6 商品详细页推荐商品图",
+    "text": "",
+    "rids": [
+      "rId38"
+    ],
+    "files": [
+      "D:\\project_new_demo\\ecommerce_price_comparison\\docs\\thesis_images\\258_image24.png"
+    ]
+  },
+  {
+    "idx": 261,
+    "caption_guess": "图 5.7 我的订阅页面图",
+    "text": "",
+    "rids": [
+      "rId39"
+    ],
+    "files": [
+      "D:\\project_new_demo\\ecommerce_price_comparison\\docs\\thesis_images\\261_image25.png"
+    ]
+  },
+  {
+    "idx": 266,
+    "caption_guess": "图 5.8 爬虫中心图",
+    "text": "",
+    "rids": [
+      "rId40"
+    ],
+    "files": [
+      "D:\\project_new_demo\\ecommerce_price_comparison\\docs\\thesis_images\\266_image26.png"
+    ]
+  },
+  {
+    "idx": 268,
+    "caption_guess": "图 5.9 启动采集图",
+    "text": "",
+    "rids": [
+      "rId41"
+    ],
+    "files": [
+      "D:\\project_new_demo\\ecommerce_price_comparison\\docs\\thesis_images\\268_image27.png"
+    ]
+  },
+  {
+    "idx": 273,
+    "caption_guess": "图 5.10 多任务实时运行状态图",
+    "text": "",
+    "rids": [
+      "rId42"
+    ],
+    "files": [
+      "D:\\project_new_demo\\ecommerce_price_comparison\\docs\\thesis_images\\273_image28.png"
+    ]
+  },
+  {
+    "idx": 275,
+    "caption_guess": "图 5.11 查看实时已入库商品",
+    "text": "",
+    "rids": [
+      "rId43"
+    ],
+    "files": [
+      "D:\\project_new_demo\\ecommerce_price_comparison\\docs\\thesis_images\\275_image29.png"
+    ]
+  },
+  {
+    "idx": 279,
+    "caption_guess": "图 5.12 任务完成结果展示图",
+    "text": "",
+    "rids": [
+      "rId44"
+    ],
+    "files": [
+      "D:\\project_new_demo\\ecommerce_price_comparison\\docs\\thesis_images\\279_image30.png"
+    ]
+  },
+  {
+    "idx": 282,
+    "caption_guess": "图 5.13 查看数据详细图",
+    "text": "",
+    "rids": [
+      "rId45"
+    ],
+    "files": [
+      "D:\\project_new_demo\\ecommerce_price_comparison\\docs\\thesis_images\\282_image31.png"
+    ]
+  },
+  {
+    "idx": 286,
+    "caption_guess": "图 5.14 数据分析页面可视化呈现图1",
+    "text": "",
+    "rids": [
+      "rId46"
+    ],
+    "files": [
+      "D:\\project_new_demo\\ecommerce_price_comparison\\docs\\thesis_images\\286_image32.png"
+    ]
+  },
+  {
+    "idx": 288,
+    "caption_guess": "图 5.15 数据分析页面可视化呈现效果图2",
+    "text": "",
+    "rids": [
+      "rId47"
+    ],
+    "files": [
+      "D:\\project_new_demo\\ecommerce_price_comparison\\docs\\thesis_images\\288_image33.png"
+    ]
+  },
+  {
+    "idx": 290,
+    "caption_guess": "",
+    "text": "",
+    "rids": [
+      "rId48"
+    ],
+    "files": [
+      "D:\\project_new_demo\\ecommerce_price_comparison\\docs\\thesis_images\\290_image34.png"
+    ]
+  },
+  {
+    "idx": 295,
+    "caption_guess": "",
+    "text": "",
+    "rids": [
+      "rId49"
+    ],
+    "files": [
+      "D:\\project_new_demo\\ecommerce_price_comparison\\docs\\thesis_images\\295_image35.png"
+    ]
+  },
+  {
+    "idx": 298,
+    "caption_guess": "",
+    "text": "",
+    "rids": [
+      "rId50"
+    ],
+    "files": [
+      "D:\\project_new_demo\\ecommerce_price_comparison\\docs\\thesis_images\\298_image36.png"
+    ]
+  },
+  {
+    "idx": 300,
+    "caption_guess": "",
+    "text": "",
+    "rids": [
+      "rId51"
+    ],
+    "files": [
+      "D:\\project_new_demo\\ecommerce_price_comparison\\docs\\thesis_images\\300_image37.png"
+    ]
+  },
+  {
+    "idx": 302,
+    "caption_guess": "",
+    "text": "",
+    "rids": [
+      "rId52"
+    ],
+    "files": [
+      "D:\\project_new_demo\\ecommerce_price_comparison\\docs\\thesis_images\\302_image38.png"
+    ]
+  },
+  {
+    "idx": 304,
+    "caption_guess": "",
+    "text": "删除成功及页面提示图",
+    "rids": [
+      "rId53"
+    ],
+    "files": [
+      "D:\\project_new_demo\\ecommerce_price_comparison\\docs\\thesis_images\\304_image39.png"
+    ]
+  }
+]

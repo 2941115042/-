@@ -1,0 +1,634 @@
+{% extends "base.html" %}
+{% from '_product_images.html' import product_image_src %}
+{% block title %}{{ sel_product.title[:48] }}{% if sel_product.title|length > 48 %}…{% endif %} · 智比购{% endblock %}
+{% block head_extra %}
+<script src="https://cdn.jsdelivr.net/npm/echarts@5.4.3/dist/echarts.min.js"></script>
+{% endblock %}
+{% block content %}
+<div class="page-wrap detail-shell detail-shell-compact">
+    <nav class="breadcrumb-row detail-bc-top" aria-label="面包屑">
+      <a href="{{ url_for('web.index') }}">首页</a>
+      {% if keyword %}
+      <span class="bc-sep">›</span>
+      <a href="{{ url_for('web.search', keyword=keyword) }}">搜索「{{ keyword[:24] }}{% if keyword|length > 24 %}…{% endif %}」</a>
+      {% endif %}
+      <span class="bc-sep">›</span>
+      <span class="bc-current">商品详情</span>
+    </nav>
+
+    {% if compare_group and keyword %}
+    <section class="compare-strip detail-compare-strip-top">
+        <div class="strip-head">
+            <span>同款低价参考</span>
+            <small>点击下方平台缩略图可切换当前详情</small>
+        </div>
+        <div class="strip-items">
+            {% for p in compare_group %}
+            <a class="strip-item {% if p.id == sel_id %}active{% endif %} {% if loop.index0 == 0 %}is-lowest{% endif %}"
+               href="{{ url_for('web.product_detail', product_id=p.id, keyword=keyword) }}"
+               style="--c: {{ platform_colors[p.platform] }}">
+                {% if p.main_image %}
+                {% set simg = product_image_src(p) %}
+                {% if simg %}
+                <img src="{{ simg }}" alt="" referrerpolicy="no-referrer"
+                     onerror="this.style.display='none';var n=this.nextElementSibling;if(n)n.style.display='inline-flex';">
+                <span class="strip-fallback" style="display:none;font-size:10px;opacity:.7;">暂无</span>
+                {% endif %}
+                {% endif %}
+                <span class="strip-plat">{{ platform_names[p.platform] }}</span>
+                {% if p.price is not none and p.price > 0 %}
+                <b>¥{{ "%.0f"|format(p.price) }}</b>
+                {% else %}
+                <b class="muted">价格待定</b>
+                {% endif %}
+                {% if loop.index0 == 0 %}<i class="low-tag">低</i>{% endif %}
+            </a>
+            {% endfor %}
+        </div>
+    </section>
+    {% if compare_group|length < 2 %}
+    <div class="detail-monitor-banner panel sm" role="status">
+        <strong>各平台监控中</strong>
+        <p class="sm muted" style="margin:0.35rem 0 0;">当前同款仅在 {{ compare_group|length }} 个平台有可用报价入库。系统将随采集增加更多平台的比价与走势数据。</p>
+    </div>
+    {% endif %}
+    {% endif %}
+
+    <div class="detail-top-grid">
+      <div class="detail-col-left">
+        <div class="detail-main-visual">
+            {% if sel_product.main_image %}
+            {% set hero_src = product_image_src(sel_product) %}
+            {% if hero_src %}
+            <img src="{{ hero_src }}" alt="{{ (sel_product.title or '商品')[:200] }}" class="detail-img-400" loading="lazy" referrerpolicy="no-referrer"
+                 onerror="this.style.display='none';var n=this.nextElementSibling;if(n&&n.hasAttribute('data-img-fallback')){n.hidden=false;}">
+            <div class="ph ph-400" data-img-fallback hidden>📦</div>
+            {% else %}
+            <div class="ph ph-400">📦</div>
+            {% endif %}
+            {% else %}
+            <div class="ph ph-400">📦</div>
+            {% endif %}
+        </div>
+        {% if compare_group and keyword %}
+        <div class="detail-plat-thumbs detail-plat-thumbs-inline" aria-label="各平台缩略图">
+            {% for p in compare_group %}
+            <a class="detail-thumb-item {% if p.id == sel_id %}is-active{% endif %} {% if loop.index0 == 0 %}is-lowest{% endif %}"
+               href="{{ url_for('web.product_detail', product_id=p.id, keyword=keyword) }}"
+               style="--c: {{ platform_colors[p.platform] }}">
+                {% if p.main_image %}
+                {% set timg = product_image_src(p) %}
+                {% if timg %}
+                <img src="{{ timg }}" alt="" loading="lazy" referrerpolicy="no-referrer"
+                     onerror="this.style.display='none';var n=this.nextElementSibling;if(n)n.style.display='flex';">
+                <span class="thumb-fallback" style="display:none">图</span>
+                {% endif %}
+                {% endif %}
+                <span class="thumb-plat">{{ platform_names[p.platform] }}</span>
+                {% if p.price is not none and p.price > 0 %}
+                <span class="thumb-price">¥{{ "%.0f"|format(p.price) }}</span>
+                {% else %}
+                <span class="thumb-price muted">价格待定</span>
+                {% endif %}
+                {% if loop.index0 == 0 %}<i class="low-tag">低</i>{% endif %}
+            </a>
+            {% endfor %}
+        </div>
+        {% endif %}
+        {% if keyword %}
+        <section class="detail-subchart panel">
+            <h3 class="detail-subchart-title">📊 各平台价格对比（库内走势）</h3>
+            <p class="chart-note sm">同一搜索下各平台「历史最低价」随日期的变化；数据随采集次数增加会更完整。</p>
+            <div id="chartMultiPlatform" class="ech-box ech-box-mid"></div>
+        </section>
+        {% endif %}
+      </div>
+      <div class="detail-col-right">
+        {% if keyword %}
+        <section id="price-chart" class="chart-card chart-card-side panel">
+            <div class="forecast-head">
+                <div>
+                    <h2>📈 历史价格 + 趋势预测</h2>
+                    <p class="chart-note">实线：各平台历史；灰色虚线：慢慢买；紫色点线：预测。</p>
+                    {% if keyword and manmanbuy_status %}
+                    <p class="mmb-status-line chart-note sm">
+                      {% if manmanbuy_status.get('attempted') %}
+                        {% if manmanbuy_status.get('success') and (manmanbuy_status.get('saved') or 0) > 0 %}
+                        <span class="mmb-ok">已写入慢慢买 {{ manmanbuy_status.saved }} 条{% if manmanbuy_status.get('price_source') %}（来源：{{ manmanbuy_status.price_source }}）{% endif %}{% if manmanbuy_status.get('match_score') is not none %}，匹配度 {{ "%.0f"|format(manmanbuy_status.match_score * 100) }}%{% endif %}。<a href="{{ url_for('web.product_detail', product_id=sel_id, keyword=keyword) }}">刷新本页</a> 查看曲线。</span>
+                        {% elif manmanbuy_status.get('success') and manmanbuy_status.get('matched_title') %}
+                        <span class="mmb-warn">已匹配「{{ manmanbuy_status.matched_title[:48] }}{% if manmanbuy_status.matched_title|length > 48 %}…{% endif %}」但未解析到可入库价格点。可 <a href="{{ url_for('web.product_detail', product_id=sel_id, keyword=keyword, refresh_mmb=1) }}">重试</a>。</span>
+                        {% elif manmanbuy_status.get('error') %}
+                        <span class="mmb-warn">慢慢买未返回数据：{{ manmanbuy_status.error }}。可 <a href="{{ url_for('web.product_detail', product_id=sel_id, keyword=keyword, refresh_mmb=1) }}">重试拉取</a>。</span>
+                        {% else %}
+                        <span class="mmb-warn">慢慢买请求已完成但未写入新数据，可 <a href="{{ url_for('web.product_detail', product_id=sel_id, keyword=keyword, refresh_mmb=1) }}">重试</a>。</span>
+                        {% endif %}
+                      {% elif manmanbuy_status.get('skipped') %}
+                        <span class="muted">打开页面时不会自动请求慢慢买。需要灰色参考曲线时请点击下方按钮（可能较慢，需爬虫环境）。</span>
+                        <a href="{{ url_for('web.product_detail', product_id=sel_id, keyword=keyword, refresh_mmb=1) }}" class="btn-secondary sm mmb-fetch-btn">获取慢慢买历史数据</a>
+                      {% endif %}
+                    </p>
+                    {% endif %}
+                    <p class="chart-note" id="mmb-disclaimers"></p>
+                    <p class="chart-note muted-note" id="mmb-empty-hint" hidden>暂无慢慢买历史价格数据。</p>
+                </div>
+                <div class="forecast-horizon" role="group" aria-label="预测天数">
+                    <button type="button" class="fh-btn is-on" data-days="7">7 天预测</button>
+                    <button type="button" class="fh-btn" data-days="30">30 天预测</button>
+                </div>
+            </div>
+            <div id="chartCombined" class="ech-box ech-box-tall"></div>
+        </section>
+        {% else %}
+        <section class="chart-card muted-card panel">
+            <p>从搜索结果带关键词进入后可查看多平台走势、慢慢买参考与价格预测。</p>
+        </section>
+        {% endif %}
+      </div>
+    </div>
+
+    <div class="detail-info-below glass-card">
+        <span class="plat-pill lg" data-plat="{{ sel_product.platform }}">{{ platform_names[sel_product.platform] }}</span>
+        <h1 class="detail-title-full">{{ sel_product.title }}</h1>
+        <div class="detail-price-block">
+            {% if display_price is not none %}
+            <span class="detail-price-big" aria-label="当前价格">&yen;{{ "%.2f"|format(display_price) }}</span>
+            {% else %}
+            <span class="muted">价格待定</span>
+            {% endif %}
+            {% if historical_min and historical_min > 0 %}
+            <span class="detail-hist-low">历史最低 <span class="hist-num">&yen;{{ "%.2f"|format(historical_min) }}</span><span class="hist-arrow" aria-hidden="true">↓</span></span>
+            {% endif %}
+        </div>
+        {% if sel_product.shop_name %}
+        <div class="detail-shop-line">店铺：{{ sel_product.shop_name }}</div>
+        {% endif %}
+        <div class="detail-actions-row detail-actions-3">
+            <a href="{{ sel_product.product_url }}" target="_blank" rel="noopener" class="btn-primary" aria-label="前往电商平台购买">🛒 去购买</a>
+            {% if keyword %}
+            <a href="#price-chart" class="btn-secondary">📊 查看趋势</a>
+            {% endif %}
+            {% if nav_user and keyword %}
+            <form method="post" action="{{ url_for('web.product_subscribe', product_id=sel_id) }}" class="detail-subscribe-form">
+                <input type="hidden" name="keyword" value="{{ keyword }}">
+                <label class="sr-only" for="detail-target-price">目标价（可选）</label>
+                <input type="number" name="target_price" id="detail-target-price" class="input-target-mini" step="0.01" min="0" placeholder="目标价">
+                <button type="submit" class="btn-secondary" aria-label="加入价格订阅">🔔 订阅</button>
+            </form>
+            {% elif not nav_user and keyword %}
+            <a href="{{ url_for('auth.login', next=request.full_path) }}" class="btn-secondary">登录后订阅</a>
+            {% endif %}
+        </div>
+        {% if price_suggestion %}
+        <p class="detail-smart-tip" role="status"><span class="tip-lead" aria-hidden="true">💡</span><span>智能建议：{{ price_suggestion }}</span></p>
+        {% endif %}
+        <div class="detail-share-row">
+            <button type="button" class="btn-ghost sm js-copy-link" data-url="{{ request.url }}" aria-label="复制本页链接">🔗 复制链接</button>
+        </div>
+    </div>
+
+    {% if compare_group and keyword %}
+    <section class="plat-live-strip glass-card" aria-label="各平台当前价">
+        <h3 class="plat-live-title">💹 各平台当前价一览</h3>
+        <div class="plat-live-grid">
+            {% for p in compare_group %}
+            <a class="plat-live-card {% if compare_min_price is not none and p.price is not none and p.price > 0 and ((p.price|fnum) - (compare_min_price|fnum))|abs < 0.01 %}is-lowest{% endif %}"
+               href="{{ url_for('web.product_detail', product_id=p.id, keyword=keyword) }}"
+               style="--plat-c: {{ platform_colors[p.platform] }}">
+                <span class="plat-live-name">{{ platform_names[p.platform] }}</span>
+                {% if p.price is not none and p.price > 0 %}
+                <span class="plat-live-price">&yen;{{ "%.2f"|format(p.price) }}</span>
+                {% else %}
+                <span class="plat-live-price muted">价格待定</span>
+                {% endif %}
+                {% if compare_min_price is not none and p.price is not none and p.price > 0 and ((p.price|fnum) - (compare_min_price|fnum))|abs < 0.01 %}
+                <span class="plat-live-badge">✓ 最低</span>
+                {% else %}
+                <span class="plat-live-sub">比价</span>
+                {% endif %}
+            </a>
+            {% endfor %}
+        </div>
+    </section>
+    {% endif %}
+
+    {% if compare_group and keyword %}
+    <section class="panel detail-compare-table-wrap">
+        <h2 class="section-title-left">📊 平台比价</h2>
+        <div class="sub-table-wrap">
+            <table class="data-table detail-compare-table">
+                <thead>
+                    <tr><th>平台</th><th>商品名</th><th>价格</th><th>最低价</th><th>操作</th></tr>
+                </thead>
+                <tbody>
+                    {% for p in compare_group %}
+                    <tr>
+                        <td><span class="plat-pill sm" data-plat="{{ p.platform }}">{{ platform_names[p.platform] }}</span></td>
+                        <td class="detail-td-title"><a href="{{ url_for('web.product_detail', product_id=p.id, keyword=keyword) }}">{{ p.title[:56] }}{% if p.title|length > 56 %}…{% endif %}</a></td>
+                        <td>{% if p.price is not none and p.price > 0 %}&yen;{{ "%.2f"|format(p.price) }}{% else %}价格待定{% endif %}</td>
+                        <td class="td-low-flag">{% if compare_min_price is not none and p.price is not none and p.price > 0 and ((p.price|fnum) - (compare_min_price|fnum))|abs < 0.01 %}<span class="lowest-check">✓ 最低</span>{% else %}—{% endif %}</td>
+                        <td><a class="btn-ghost sm" href="{{ p.product_url }}" target="_blank" rel="noopener">去购买</a></td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </section>
+    {% endif %}
+
+    {% if similar %}
+    <section class="similar-section">
+        <h2 class="section-title-left">🔍 同类商品推荐</h2>
+        <div class="similar-grid">
+            {% for s in similar %}
+            <a href="{{ url_for('web.product_detail', product_id=s.id, keyword=keyword) }}" class="home-prod-card">
+                <div class="home-prod-img">
+                    {% if s.main_image %}
+                    {% set sim_src = product_image_src(s) %}
+                    {% if sim_src %}
+                    <img src="{{ sim_src }}" alt="{{ s.title }}" loading="lazy" referrerpolicy="no-referrer"
+                         onerror="this.style.display='none';var n=this.nextElementSibling;if(n&&n.hasAttribute('data-img-fallback')){n.hidden=false;}">
+                    <div class="home-prod-placeholder" data-img-fallback hidden>暂无图片</div>
+                    {% else %}
+                    <div class="home-prod-placeholder">暂无图片</div>
+                    {% endif %}
+                    {% else %}
+                    <div class="home-prod-placeholder">暂无图片</div>
+                    {% endif %}
+                    <span class="plat-pill" style="--pc:{{ platform_colors.get(s.platform, '#666') }}">{{ platform_names.get(s.platform, s.platform) }}</span>
+                </div>
+                <div class="home-prod-info">
+                    <h4 class="home-prod-title">{{ s.title[:40] }}{% if s.title|length > 40 %}...{% endif %}</h4>
+                    <div class="home-prod-bottom">
+                        {% if s.price is not none and s.price > 0 %}
+                        <span class="home-prod-price">&yen;{{ "%.2f"|format(s.price) }}</span>
+                        {% else %}
+                        <span class="home-prod-price home-prod-price-muted">价格待定</span>
+                        {% endif %}
+                        {% if s.original_price and s.price and s.price > 0 and s.original_price > s.price %}
+                        <span class="home-prod-original">&yen;{{ "%.2f"|format(s.original_price) }}</span>
+                        {% endif %}
+                    </div>
+                </div>
+            </a>
+            {% endfor %}
+        </div>
+    </section>
+    {% endif %}
+
+    {% if guess_like %}
+    <section class="similar-section guess-like-section">
+        <h2 class="section-title-left">💡 猜你喜欢</h2>
+        <div class="similar-grid">
+            {% for s in guess_like %}
+            <a href="{{ url_for('web.product_detail', product_id=s.id, keyword=keyword or s.title[:16]) }}" class="home-prod-card">
+                <div class="home-prod-img">
+                    {% if s.main_image %}
+                    {% set sim_src = product_image_src(s) %}
+                    {% if sim_src %}
+                    <img src="{{ sim_src }}" alt="" class="home-prod-thumb" loading="lazy" referrerpolicy="no-referrer"
+                         onerror="this.style.display='none';var n=this.nextElementSibling;if(n&&n.hasAttribute('data-img-fallback')){n.hidden=false;}">
+                    <div class="home-prod-placeholder" data-img-fallback hidden>暂无图片</div>
+                    {% else %}
+                    <div class="home-prod-placeholder">暂无图片</div>
+                    {% endif %}
+                    {% else %}
+                    <div class="home-prod-placeholder">暂无图片</div>
+                    {% endif %}
+                    <span class="plat-pill" style="--pc:{{ platform_colors.get(s.platform, '#666') }}">{{ platform_names.get(s.platform, s.platform) }}</span>
+                </div>
+                <div class="home-prod-info">
+                    <h4 class="home-prod-title">{{ s.title[:40] }}{% if s.title|length > 40 %}...{% endif %}</h4>
+                    <div class="home-prod-bottom">
+                        {% if s.price is not none and s.price > 0 %}
+                        <span class="home-prod-price">&yen;{{ "%.2f"|format(s.price) }}</span>
+                        {% else %}
+                        <span class="home-prod-price home-prod-price-muted">价格待定</span>
+                        {% endif %}
+                    </div>
+                </div>
+            </a>
+            {% endfor %}
+        </div>
+    </section>
+    {% endif %}
+</div>
+
+<script>
+(function() {
+  const COLORS = {{ platform_colors | tojson }};
+  const NAMES = {{ platform_names | tojson }};
+  const keyword = {{ keyword | tojson }};
+  const selId = {{ sel_id }};
+  const MMB_GRAY = '#9ca3af';
+  const FC_PURPLE = '#a855f7';
+
+  function seriesHasValues(arr) {
+    return arr && arr.some(function(v) { return v != null && v !== ''; });
+  }
+
+  function mergeSortedDates(a, b) {
+    const s = new Set();
+    (a || []).forEach(function(d) { s.add(d); });
+    (b || []).forEach(function(d) { s.add(d); });
+    return Array.from(s).sort();
+  }
+
+  function buildPromoMarks(dates, prices) {
+    const out = [];
+    if (!dates || !prices) return out;
+    dates.forEach(function(d, i) {
+      const pr = prices[i];
+      if (pr == null || pr === '' || isNaN(Number(pr))) return;
+      const s = String(d);
+      const m = s.match(/(\d{4})-(\d{2})-(\d{2})/);
+      if (!m) return;
+      const month = parseInt(m[2], 10);
+      const day = parseInt(m[3], 10);
+      let label = null;
+      if (month === 6 && day === 18) label = '618';
+      else if (month === 11 && day === 11) label = '双11';
+      if (!label) return;
+      out.push({
+        name: label,
+        coord: [s, pr],
+        symbol: 'pin',
+        symbolSize: 40
+      });
+    });
+    return out;
+  }
+
+  function alignSeries(oldDates, values, newDates) {
+    const idx = {};
+    (oldDates || []).forEach(function(d, i) { idx[d] = i; });
+    return (newDates || []).map(function(d) {
+      var j = idx[d];
+      return j === undefined ? null : (values[j] === undefined ? null : values[j]);
+    });
+  }
+
+  function countValidPointsInSeriesList(seriesList) {
+    var n = 0;
+    (seriesList || []).forEach(function(ser) {
+      (ser.data || []).forEach(function(v) {
+        if (v != null && v !== '' && !isNaN(Number(v))) n++;
+      });
+    });
+    return n;
+  }
+
+  function countMultiDaysWithData(multi) {
+    var md = multi.dates || [];
+    var plats = Object.keys(multi.series || {});
+    var days = 0;
+    for (var i = 0; i < md.length; i++) {
+      var any = false;
+      plats.forEach(function(plat) {
+        var vals = multi.series[plat];
+        var v = vals && vals[i];
+        if (v != null && v !== '' && !isNaN(Number(v))) any = true;
+      });
+      if (any) days++;
+    }
+    return days;
+  }
+
+  function sparseGraphicPair(title, subtext) {
+    return [
+      { type: 'text', left: 'center', top: '9%', style: { text: title, fill: '#94a3b8', fontSize: 14, fontWeight: 600, textAlign: 'center' } },
+      { type: 'text', left: 'center', top: '15%', style: { text: subtext, fill: '#64748b', fontSize: 11, textAlign: 'center' } }
+    ];
+  }
+
+  function yAxisMinZero(ext) {
+    if (!ext || ext.min == null) return 0;
+    return Math.max(0, Math.floor(ext.min * 0.92));
+  }
+
+  function clampForecastSeries(alignedForecast, historicalPrices) {
+    var histMin = null;
+    (historicalPrices || []).forEach(function(x) {
+      var n = Number(x);
+      if (!isNaN(n) && n > 0) histMin = histMin === null ? n : Math.min(histMin, n);
+    });
+    var soft = histMin != null && histMin > 0 ? histMin * 0.2 : 0;
+    return (alignedForecast || []).map(function(v) {
+      if (v == null || v === '' || isNaN(Number(v))) return v;
+      var x = Math.max(0, Number(v));
+      if (soft > 0 && x < soft) x = Math.max(0, histMin * 0.85);
+      return x;
+    });
+  }
+
+  let combinedChart = null;
+  let multiChart = null;
+  let forecastDays = 7;
+
+  function renderMultiOnly(chart, multi) {
+    var md = multi.dates || [];
+    var plats = Object.keys(multi.series || {});
+    var lowest = multi.lowest_platform || null;
+    var series = [];
+    plats.forEach(function(plat) {
+      var vals = multi.series[plat];
+      if (!seriesHasValues(vals)) return;
+      var isLow = plat === lowest;
+      series.push({
+        name: NAMES[plat] || plat,
+        type: 'line',
+        smooth: true,
+        showSymbol: true,
+        data: vals,
+        lineStyle: { width: isLow ? 3 : 2, color: COLORS[plat] },
+        itemStyle: { color: COLORS[plat] }
+      });
+    });
+    if (!series.length) {
+      chart.setOption({
+        title: { text: '暂无多平台数据', left: 'center', top: 'middle',
+          textStyle: { color: '#94a3b8', fontSize: 13 } }
+      });
+      return;
+    }
+    var daysWith = countMultiDaysWithData(multi);
+    var sparseM = daysWith > 0 && daysWith < 3;
+    var symSize = sparseM ? 14 : 6;
+    series.forEach(function(s) {
+      s.showSymbol = true;
+      s.symbolSize = symSize;
+    });
+    var opt = {
+      tooltip: { trigger: 'axis' },
+      legend: { type: 'scroll', top: 0 },
+      grid: { left: 48, right: 16, bottom: 44, top: sparseM ? 72 : 44 },
+      xAxis: { type: 'category', data: md, boundaryGap: sparseM },
+      yAxis: { type: 'value', name: '元', min: yAxisMinZero },
+      series: series,
+      graphic: sparseM ? sparseGraphicPair('平台价格数据积累中', '仅 ' + daysWith + ' 个日期有打点，继续采集后曲线会更完整') : []
+    };
+    chart.setOption(opt);
+  }
+
+  async function loadCombined() {
+    if (!keyword) return;
+    var el = document.getElementById('chartCombined');
+    var elMp = document.getElementById('chartMultiPlatform');
+
+    var multiRes = await fetch('/api/v1/compare/series/detail?q=' + encodeURIComponent(keyword));
+    var multi = await multiRes.json();
+
+    if (elMp) {
+      if (!multiChart) multiChart = echarts.init(elMp);
+      renderMultiOnly(multiChart, multi);
+    }
+
+    if (!el) return;
+    if (!combinedChart) combinedChart = echarts.init(el);
+
+    var fcRes = await fetch('/api/v1/products/' + selId + '/forecast?days=' + forecastDays);
+    var fc = await fcRes.json();
+
+    var meta = multi.mmb_meta || {};
+    var disclaimEl = document.getElementById('mmb-disclaimers');
+    var emptyHint = document.getElementById('mmb-empty-hint');
+    var anyMmb = false;
+    var discParts = [];
+    Object.keys(meta).forEach(function(plat) {
+      var m = meta[plat];
+      if (m && m.has_data) anyMmb = true;
+      if (m && m.disclaimer) discParts.push((NAMES[plat] || plat) + '：' + m.disclaimer);
+    });
+    if (emptyHint) emptyHint.hidden = anyMmb;
+    if (disclaimEl) disclaimEl.textContent = discParts.length ? discParts.join('；') : '';
+
+    var h = fc.historical || { dates: [], prices: [] };
+    var f = fc.forecast || { labels: [], prices: [] };
+    var md = multi.dates || [];
+    var allDates = mergeSortedDates(md, f.labels || []);
+
+    var series = [];
+    var plats = Object.keys(multi.series || {});
+    var lowest = multi.lowest_platform || null;
+
+    plats.forEach(function(plat) {
+      var vals = alignSeries(md, multi.series[plat], allDates);
+      var isLow = plat === lowest;
+      series.push({
+        name: NAMES[plat] || plat,
+        type: 'line',
+        smooth: true,
+        showSymbol: true,
+        data: vals,
+        lineStyle: { width: isLow ? 4 : 2, color: COLORS[plat] },
+        itemStyle: { color: COLORS[plat] },
+        emphasis: { focus: 'series' }
+      });
+      var solidMmb = alignSeries(md, (multi.mmb_solid || {})[plat], allDates);
+      if (seriesHasValues(solidMmb)) {
+        series.push({
+          name: '慢慢买·' + (NAMES[plat] || plat) + '（同日）',
+          type: 'line',
+          smooth: true,
+          showSymbol: true,
+          data: solidMmb,
+          lineStyle: { width: 2, color: MMB_GRAY, type: 'solid' },
+          itemStyle: { color: MMB_GRAY }
+        });
+      }
+      var dashMmb = alignSeries(md, (multi.mmb_dashed || {})[plat], allDates);
+      if (seriesHasValues(dashMmb)) {
+        series.push({
+          name: '慢慢买·' + (NAMES[plat] || plat),
+          type: 'line',
+          smooth: true,
+          showSymbol: true,
+          data: dashMmb,
+          lineStyle: { width: 2, type: 'dashed', color: MMB_GRAY },
+          itemStyle: { color: MMB_GRAY }
+        });
+      }
+    });
+
+    var histPrices = alignSeries(h.dates, h.prices, allDates);
+    var fcPrices = alignSeries(f.labels || [], f.prices || [], allDates);
+    fcPrices = clampForecastSeries(fcPrices, h.prices || []);
+    if (seriesHasValues(histPrices)) {
+      var promoMarks = buildPromoMarks(h.dates || [], h.prices || []);
+      var histSer = {
+        name: '本商品历史',
+        type: 'line',
+        smooth: true,
+        data: histPrices,
+        lineStyle: { width: 2, color: '#38bdf8' },
+        z: 3
+      };
+      if (promoMarks.length) {
+        histSer.markPoint = {
+          data: promoMarks,
+          label: { show: true, formatter: '{b}' }
+        };
+      }
+      series.push(histSer);
+    }
+    if (seriesHasValues(fcPrices)) {
+      series.push({
+        name: '预测（当前商品）',
+        type: 'line',
+        smooth: true,
+        data: fcPrices,
+        lineStyle: { type: 'dotted', color: FC_PURPLE, width: 2 },
+        itemStyle: { color: FC_PURPLE }
+      });
+    }
+
+    if (!series.length) {
+      combinedChart.setOption({
+        title: {
+          text: '暂无图表数据',
+          left: 'center',
+          top: 'middle',
+          textStyle: { color: '#94a3b8', fontSize: 14 }
+        }
+      });
+      return;
+    }
+
+    var ptCount = countValidPointsInSeriesList(series);
+    var sparse = ptCount > 0 && ptCount < 3;
+    var boundaryGap = sparse || (allDates.length < 4);
+
+    combinedChart.setOption({
+      tooltip: { trigger: 'axis' },
+      legend: { type: 'scroll', top: 0, selectedMode: true },
+      grid: { left: 52, right: 20, bottom: 52, top: sparse ? 88 : 64 },
+      xAxis: { type: 'category', data: allDates, boundaryGap: boundaryGap },
+      yAxis: { type: 'value', name: '元', min: yAxisMinZero },
+      series: series.map(function(s) {
+        var c = Object.assign({}, s);
+        if (sparse) {
+          c.showSymbol = true;
+          c.symbolSize = Math.max(c.symbolSize || 6, 14);
+        }
+        return c;
+      }),
+      graphic: sparse ? sparseGraphicPair('价格数据积累中', '当前共 ' + ptCount + ' 个有效价格点，监控与采集持续写入中…') : []
+    });
+  }
+
+  document.querySelectorAll('.fh-btn').forEach(function(btn) {
+    btn.addEventListener('click', function() {
+      document.querySelectorAll('.fh-btn').forEach(function(b) { b.classList.remove('is-on'); });
+      btn.classList.add('is-on');
+      forecastDays = parseInt(btn.getAttribute('data-days') || '7', 10);
+      loadCombined();
+    });
+  });
+
+  if (keyword) loadCombined();
+  window.addEventListener('resize', function() {
+    if (combinedChart) combinedChart.resize();
+    if (multiChart) multiChart.resize();
+  });
+})();
+</script>
+{% endblock %}

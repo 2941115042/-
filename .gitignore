@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.env
+
+# Node
+node_modules/
+dist/
+
+# IDE
+.vscode/
+.idea/
+
+# Browser profiles (not code)
+cookies/
+
+# Thesis extracted files (generated)
+docx_extracted/
+
+# Logs
+*.log
+
+# Generated exports
+PROJECT_FULL_EXPORT.txt
+my_thesis_full.txt
+ref_paper_full.txt
+
+# System
+.DS_Store
+Thumbs.db

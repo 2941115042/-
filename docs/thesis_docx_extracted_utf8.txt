@@ -1,0 +1,569 @@
+
+单位代码：  10300                                
+false
+本科毕业设计
+题  目   基于Python的商品优惠信息
+               爬取与管理系统设计与实现  
+学生姓名：         庞相玉           
+学    号：      202283290130        
+专    业：    计算机科学与技术      
+学    院：  计算机学院、软件学院    
+指导教师：         王明亮           
+二○二六年五月
+郑  重  声  明
+本人以“求实 创新”的科学精神从事科学研究工作，所呈交的论文是我个人在导师指导下进行的研究工作及取得的研究成果。本论文尽我所知，所有测试、数据和相关材料均真实有效；文中除引文和致谢内容外，未抄袭其他人或其他机构已经发表或撰写过的研究成果。与我一同工作同志对本研究所做的贡献均已在论文中作了声明并表示谢意。
+本人毕业论文及涉及相关资料若有不实，愿意承担一切相关的法律责任。
+论文作者签名：  （手写签名）             签字日期：______________
+论文使用授权说明
+本人授权南京信息工程大学可以保留并向国家有关部门或机构送交论文和电子文档；允许论文被查阅和借阅；可以将学位论文的全部或部分内容编入有关数据库进行检索；可以采用影印、缩印或扫描等复制手段保存、汇编本学位论文。不可用于任何非法用途。论文的公布（包括刊登）授权南京信息工程大学办理。
+论文作者签名：                             签字日期：_______________
+指导教师签名：                             签字日期：_______________
+基于Python的商品优惠信息爬取与管理系统设计与实现
+  
+庞相玉
+南京信息工程大学计算机学院、软件学院 江苏 南京 210044
+摘  要：随着电子商务的快速发展，京东、淘宝、拼多多、苏宁易购等主流电商平台频繁推出限时折扣、满减活动、优惠券发放等多种促销策略，使得商品优惠信息呈现高度分散、动态变化和规则复杂的特征，消费者难以高效获取和比较跨平台优惠信息。针对上述问题，本文设计并实现了一个基于Python的多平台商品优惠信息爬取与管理系统。系统采用Flask后端框架与Vue.js前端框架构建前后端分离的Web应用架构，通过Requests、DrissionPage、Selenium等多种爬虫技术组合，实现了对京东、淘宝、苏宁三大电商平台商品数据的差异化采集。系统设计了基于SPU/SKU模型的商品数据标准化方案，支持跨平台商品匹配与比价分析；实现了基于移动平均与线性外推相结合的价格预测算法，为用户提供购买时机建议；构建了涵盖品类分布、平台占比、价格区间、价格趋势四个维度的数据可视化分析模块；开发了基于站内消息和电子邮件双渠道的降价提醒功能。测试结果表明，系统功能完整、运行稳定，能够有效帮助消费者降低比价成本、提升购物决策效率。
+关键词：网络爬虫；Flask；Vue.js；价格监控；数据可视化
+Design and Implementation of a Multi-Platform Product Discount Information Crawling and Management System Based on Python
+Pang Xiangyu
+School of Computer science and Software，NUIST,Nanjing 210044，China
+Abstract:With the rapid development of e-commerce, major platforms such as JD.com, Taobao, Pinduoduo, and Suning have frequently introduced various promotional strategies including flash sales, discounts, and coupons, making discount information highly scattered, dynamically changing, and complexly structured. Consumers face significant challenges in efficiently acquiring and comparing cross-platform discount information. To address these issues, this paper designs and implements a multi-platform product discount information crawling and management system based on Python. The system adopts a front-end and back-end separated web application architecture using Flask backend framework and Vue.js 3 frontend framework. Through the combination of multiple web crawling technologies including Requests, DrissionPage, and Selenium, the system achieves differentiated data collection from three major e-commerce platforms including JD.com, Taobao, and Suning. An SPU/SKU-based product data standardization scheme is designed to support cross-platform product matching and price comparison. A price prediction algorithm combining moving average and linear extrapolation is implemented to provide purchasing timing recommendations. A data visualization analysis module covering four dimensions including category distribution, platform proportion, price range, and price trends is constructed. A price drop alert function with dual channels of in-app notifications and emails is developed. Test results demonstrate that the system is functionally complete and operationally stable, effectively helping consumers reduce comparison costs and improve shopping decision efficiency.
+Key Words: Web Crawler; Flask; Vue.js; Price Monitoring; Data Visualization
+目   录
+TOC \o &quot;1-3&quot; \h \u  HYPERLINK \l _Toc24397 1 绪论 PAGEREF _Toc24397 \h 1
+ HYPERLINK \l _Toc13614 1.1 研究背景与意义 PAGEREF _Toc13614 \h 1
+ HYPERLINK \l _Toc25370 1.2 国内外研究现状 PAGEREF _Toc25370 \h 2
+ HYPERLINK \l _Toc16734 1.2.1 国外研究现状 PAGEREF _Toc16734 \h 2
+ HYPERLINK \l _Toc19055 1.2.2 国内研究现状 PAGEREF _Toc19055 \h 2
+ HYPERLINK \l _Toc28626 1.2.3 现有研究的不足 PAGEREF _Toc28626 \h 3
+ HYPERLINK \l _Toc31057 1.3 研究目标与内容 PAGEREF _Toc31057 \h 3
+ HYPERLINK \l _Toc32142 1.4 论文组织结构 PAGEREF _Toc32142 \h 4
+ HYPERLINK \l _Toc9627 2 相关技术介绍 PAGEREF _Toc9627 \h 5
+ HYPERLINK \l _Toc2646 2.1 Python Web框架Flask PAGEREF _Toc2646 \h 5
+ HYPERLINK \l _Toc5107 2.2 Vue.js前端框架与Element Plus组件库 PAGEREF _Toc5107 \h 6
+ HYPERLINK \l _Toc9316 2.3 网络爬虫技术 PAGEREF _Toc9316 \h 8
+ HYPERLINK \l _Toc11561 2.4 MySQL数据库与ORM技术 PAGEREF _Toc11561 \h 10
+ HYPERLINK \l _Toc24255 3 系统分析 PAGEREF _Toc24255 \h 14
+ HYPERLINK \l _Toc14268 3.1 可行性分析 PAGEREF _Toc14268 \h 14
+ HYPERLINK \l _Toc12088 3.1.1 技术可行性 PAGEREF _Toc12088 \h 14
+ HYPERLINK \l _Toc7771 3.1.2 经济可行性 PAGEREF _Toc7771 \h 14
+ HYPERLINK \l _Toc31065 3.1.3 操作可行性 PAGEREF _Toc31065 \h 15
+ HYPERLINK \l _Toc13212 3.2 功能需求分析 PAGEREF _Toc13212 \h 15
+ HYPERLINK \l _Toc5580 3.2.1 用户端功能需求 PAGEREF _Toc5580 \h 15
+ HYPERLINK \l _Toc9281 3.2.2 管理端功能需求 PAGEREF _Toc9281 \h 16
+ HYPERLINK \l _Toc25095 3.3 非功能需求分析 PAGEREF _Toc25095 \h 17
+ HYPERLINK \l _Toc5307 4 系统设计 PAGEREF _Toc5307 \h 18
+ HYPERLINK \l _Toc570 4.1 系统架构设计 PAGEREF _Toc570 \h 18
+ HYPERLINK \l _Toc3033 4.2 前端应用层设计 PAGEREF _Toc3033 \h 18
+ HYPERLINK \l _Toc4055 4.2.1 路由设计 PAGEREF _Toc4055 \h 19
+ HYPERLINK \l _Toc7099 4.2.2 状态管理 PAGEREF _Toc7099 \h 19
+ HYPERLINK \l _Toc298 4.3 Web控制层设计 PAGEREF _Toc298 \h 20
+ HYPERLINK \l _Toc891 4.3.1 页面组件设计 PAGEREF _Toc891 \h 20
+ HYPERLINK \l _Toc15065 4.4 业务服务层设计 PAGEREF _Toc15065 \h 21
+ HYPERLINK \l _Toc5949 4.4.1 认证机制 PAGEREF _Toc5949 \h 21
+ HYPERLINK \l _Toc584 4.4.2 接口列表 PAGEREF _Toc584 \h 22
+ HYPERLINK \l _Toc26996 4.5 爬虫层设计 PAGEREF _Toc26996 \h 22
+ HYPERLINK \l _Toc50 4.5.1 多策略爬虫架构 PAGEREF _Toc50 \h 23
+ HYPERLINK \l _Toc18342 4.5.2 反爬策略设计 PAGEREF _Toc18342 \h 24
+ HYPERLINK \l _Toc15606 4.5.3 数据标准化设计 PAGEREF _Toc15606 \h 25
+ HYPERLINK \l _Toc28146 4.6 数据库层设计 PAGEREF _Toc28146 \h 25
+ HYPERLINK \l _Toc3180 4.6.1 概念结构设计 PAGEREF _Toc3180 \h 26
+ HYPERLINK \l _Toc12323 4.6.2 逻辑结构设计 PAGEREF _Toc12323 \h 26
+ HYPERLINK \l _Toc19773 4.6.3 索引设计 PAGEREF _Toc19773 \h 27
+ HYPERLINK \l _Toc3104 5 系统实现 PAGEREF _Toc3104 \h 28
+ HYPERLINK \l _Toc16400 5.1 开发环境与工具 PAGEREF _Toc16400 \h 28
+ HYPERLINK \l _Toc30954 5.1.1 硬件环境 PAGEREF _Toc30954 \h 28
+ HYPERLINK \l _Toc7434 5.1.2 软件环境 PAGEREF _Toc7434 \h 28
+ HYPERLINK \l _Toc7825 5.1.3 开发工具 PAGEREF _Toc7825 \h 29
+ HYPERLINK \l _Toc631 5.2 用户端的实现 PAGEREF _Toc631 \h 29
+ HYPERLINK \l _Toc18115 5.2.1 用户注册与登录 PAGEREF _Toc18115 \h 29
+ HYPERLINK \l _Toc28055 5.2.2 商品搜索与浏览 PAGEREF _Toc28055 \h 31
+ HYPERLINK \l _Toc4834 5.2.3 商品详情查看 PAGEREF _Toc4834 \h 32
+ HYPERLINK \l _Toc14045 5.3 管理端的实现 PAGEREF _Toc14045 \h 34
+ HYPERLINK \l _Toc11207 5.3.1 爬虫任务创建 PAGEREF _Toc11207 \h 34
+ HYPERLINK \l _Toc5415 5.3.2 爬虫进度监控 PAGEREF _Toc5415 \h 35
+ HYPERLINK \l _Toc155 5.3.3 爬虫结果展示 PAGEREF _Toc155 \h 36
+ HYPERLINK \l _Toc1975 5.3.4 数据可视化分析 PAGEREF _Toc1975 \h 37
+ HYPERLINK \l _Toc5480 6 系统测试 PAGEREF _Toc5480 \h 39
+ HYPERLINK \l _Toc17654 6.1 测试环境 PAGEREF _Toc17654 \h 39
+ HYPERLINK \l _Toc10071 6.2 功能测试 PAGEREF _Toc10071 \h 39
+ HYPERLINK \l _Toc31814 6.3 性能测试 PAGEREF _Toc31814 \h 40
+ HYPERLINK \l _Toc23474 6.3.1 页面响应时间测试 PAGEREF _Toc23474 \h 40
+ HYPERLINK \l _Toc27504 6.3.2 爬虫效率测试 PAGEREF _Toc27504 \h 41
+ HYPERLINK \l _Toc6181 7 总结与展望 PAGEREF _Toc6181 \h 42
+ HYPERLINK \l _Toc3181 7.1 工作总结 PAGEREF _Toc3181 \h 42
+ HYPERLINK \l _Toc21969 7.2 不足与展望 PAGEREF _Toc21969 \h 42
+ HYPERLINK \l _Toc1697 参考文献 PAGEREF _Toc1697 \h 44
+ HYPERLINK \l _Toc3629 致   谢 PAGEREF _Toc3629 \h 46
+绪论
+研究背景与意义
+近年来，随着互联网技术的飞速发展和移动终端的全面普及，电子商务行业呈现出爆发式增长的态势。据星图数据统计，2025年“双十一”购物节期间，全网销售额已接近1.7万亿元人民币，同比增长14.2%，创下历史新高。这一数据不仅体现了我国电子商务市场的庞大规模，也能反映出消费者对于线上购物的深度依赖，而在当前的市场格局下，京东、淘宝、拼多多、苏宁易购等主流电商平台构成了我国电子商务生态的核心力量，各平台为争夺用户流量和市场份额，频繁推出限时折扣、满减活动、优惠券发放、秒杀抢购等多种促销策略。所以，在享受电商繁荣带来便利的同时，消费者也面临着日益突出的信息获取困境。具体而言，主要体现在以下几个方面：第一，优惠信息高度分散。不同电商平台的促销活动各具特色，用户在多个平台搜寻对比特定商品耗费大量时间和精力。第二，价格动态变化频繁。电商平台普遍采用动态定价策略，商品价格可能在短时间内发生多次波动，用户难以实时掌握价格变化趋势，容易错过最佳购买时机。第三，决策信息不对称。消费者在购物决策过程中缺乏有效的价格历史参考和跨平台比价依据，难以做出最优购买决策。然而，市场上虽然已经出现了一些比价工具和价格监测应用，但普遍存在功能单一、覆盖平台有限、数据处理深度不足等问题。多数工具仅能提供简单的价格对比功能，缺乏对优惠规则的深度解析和个性化推荐服务，难以满足消费者日益增长的精细化购物需求。而在实际开发过程中可以发现，现有比价系统在跨平台数据整合和价格趋势分析方面仍存在明显短板。例如，不同平台对同一商品的字段命名和展示方式差异较大，若不进行有效的标准化处理，后续的比价和分析功能将难以可靠运行。
+基于上述背景，本课题设计并实现了一个基于Python的多平台商品优惠信息爬取与管理系统，本系统旨在通过高度自动化数据采集技术，聚合京东、淘宝、拼多多、苏宁易购等多个主流电商平台的商品优惠信息，并在此基础上实现数据清洗标准化、价格趋势追踪、智能降价提醒、数据可视化分析等核心功能。本系统的研究与实现具有重要的理论意义和实践价值。在理论层面，本研究探索了面向多源异构电商数据的高效采集与融合方法，为电商数据挖掘领域提供了有益的技术参考；在实践层面，本系统为消费者提供了一站式的优惠信息聚合与智能决策辅助平台，能够有效降低用户的购物信息搜索成本，提升消费决策的科学性和经济性。
+国内外研究现状
+国外研究现状
+在网络爬虫与电商数据采集领域，国外的研究起步较早，技术体系相对成熟。在分布式爬虫系统方面，Google、Bing等大型搜索引擎构建了大规模的分布式网页抓取架构，其核心技术包括分布式任务调度、URL去重、增量抓取等，为后续的垂直领域爬虫研究奠定了坚实基础。在商品价格监测方面，PriceGrabber、Google Shopping、CamelCamelCamel等网络平台已经实现了较为完善的商品价格追踪与历史趋势分析功能 REF _Ref23191 \r \h  \* MERGEFORMAT[1]。其中，CamelCamelCamel专注于亚马逊平台的价格监控，能够提供详细的价格历史图表和降价提醒服务，是国外价格监测领域的代表性产品。
+在动态页面数据提取技术方面，随着前端框架的广泛应用，越来越多的电商网站采用Ajax异步加载和单页面应用（SPA）架构，传统的HTTP请求方式已无法满足数据采集需求。为此，以Playwright为代表的新一代浏览器自动化工具应运而生。Playwright由微软推出，支持Chromium、Firefox和WebKit三大浏览器引擎，具有跨平台、高性能的特点 REF _Ref23358 \r \h  \* MERGEFORMAT[2]。这些工具的出现极大提升了动态网页数据提取的效率和可靠性。
+在价格趋势分析与预测方面，国外学者积极探索机器学习方法在商品价格预测中的应用。相关研究利用时间序列分析、回归模型、神经网络等技术对商品价格走势进行建模和预测，部分研究成果已在实际商业场景中得到应用。此外，在反爬虫技术对抗方面，国外研究涵盖了用户代理（User-Agent）生成与轮换、分布式IP代理池构建、人类浏览行为模拟、验证码自动识别及模拟现实用户真人操作等多个方向，形成了较为完整的反爬对抗技术体系 REF _Ref23492 \r \h  \* MERGEFORMAT[3]。在智能推荐领域，基于协同过滤和深度学习的商品推荐系统研究也取得了显著进展，为个性化购物服务提供了技术支撑。
+国内研究现状
+随着“互联网+”战略的推进及消费者对跨平台比价需求的日益增长，电商数据采集与分析技术的研究和应用也呈现出蓬勃发展的态势，故特别是面对于京东、平多多等主流电商平台不断升级的反爬机制，如何高效稳定的获取商品信息已成为迫切需求。在数据采集技术方面，基于Scrapy框架和Selenium、DrissionPage、Playwright等浏览器自动化工具的电商数据采集的方案已得到广泛认可应用 REF _Ref23616 \r \h  \* MERGEFORMAT[4]。通过分布式爬取大量商品数据，且对平台、商品、店铺等多类信息从而进行整合处理与可视化展示呈现功能。Scrapy作为Python生态中最为流行的爬虫框架，提供了完善的请求调度、数据管道和中间件机制，能够高效处理大规模数据采集任务。仅凭Scrapy框架的统一调度机制在面对不同电商平台差异化的反爬策略时灵活性不足，所以部分研究者开始探索基于Requests、DrissionPage、Selenium等工具组合的自研爬虫方案，以实现更精细化的平台适配。Selenium可通过驱动真实浏览器实现对动态渲染页面的数据提取，在处理JavaScript重度依赖的电商网站时表现出色，在实际采集任务中表现出较强的适应性。
+在数据存储方案方面，国内研究者根据不同的应用场景提出了多种解决方案。对于结构化程度较高的电商数据，MySQL等关系型数据库因其事务支持和查询性能优势而被广泛采用，对于半结构化或非结构化数据，部分研究采用MongoDB等NoSQL数据库存储，也有研究利用MySQL的JSON字段类型在关系型数据库中实现半结构化数据的灵活存储，在保证事务一致性的同时降低了系统架构复杂度。在查询性能优化方面，数据库索引优化和前端缓存策略是常用的技术手段。
+在系统架构方面，国内研究普遍采用前后端分离的开发模式。后端基于Flask或Django框架构建RESTful服务，而前端则采用Vue.js或React框架实现用户界面。Flask以其轻量灵活的特点在中小型项目中应用广泛，Django则凭借其&quot;电池齐全&quot;的设计理念在大型项目中占据优势。在数据可视化方面，ECharts和D3.js是国内研究者最常采用的图表库，能够实现丰富的交互式数据展示效果。此外，商品价格历史追踪与降价提醒功能已成为国内电商数据系统研究的热点方向之一。
+现有研究的不足
+综合分析国内外研究现状，可以发现现有研究和系统仍存在以下不足之处：第一，数据处理深度不够。多数系统仅实现了简单的数据爬取和展示功能，缺乏对异构数据的深度清洗、标准化处理和关联分析，难以提供高质量的决策支持信息。第二，反爬虫能力薄弱。面对主流电商平台日益严格的反爬虫机制，许多系统缺乏有效的应对策略，导致数据采集的稳定性和持续性难以保障。第三，个性化服务欠缺。现有系统大多采用&quot;一刀切&quot;的信息展示方式，缺乏基于用户偏好和行为特征的智能推荐功能，无法为不同用户提供差异化的服务体验。第四，前端交互体验不佳。部分系统的前端界面设计简陋，数据可视化功能薄弱，难以直观、高效地呈现复杂的优惠信息。第五，多平台整合能力不足。大多数系统仅支持单一或少数几个电商平台的数据采集，跨平台比价和综合分析能力欠缺，无法满足用户对全平台优惠信息的聚合需求 REF _Ref23733 \r \h  \* MERGEFORMAT[5]。
+研究目标与内容
+本课题的研究目标是设计并实现一个基于Python的多平台商品优惠信息爬取与管理系统，旨在解决当前消费者在多平台购物场景下面临的优惠信息获取难、价格对比难、决策辅助不足等核心问题。围绕上述目标，本课题重点开展以下三个方向的研究：
+①多平台电商数据爬取与反爬策略研究。针对京东、淘宝、拼多多、苏宁易购等主流电商平台的不同页面特征和反爬机制，研究并实现差异化的数据采集方案，探索高效、稳定的反爬对抗策略，确保数据采集的全面性和持续性。
+②异构数据清洗与标准化处理研究。针对不同电商平台数据结构差异大的问题，研究基于平台来源与外部商品ID的去重与标准化方法，实现多源异构数据的统一表示和高效关联。系统在数据清洗阶段实现了品类自动识别、价格异常过滤、重复商品合并等功能，为后续的跨平台比价和分析提供了统一的数据基础。
+③系统架构及性能优化研究。设计合理的系统整体架构，研究前后端分离开发模式下的接口设计、数据库优化、缓存策略等关键技术，确保系统在高并发场景下的稳定运行和良好响应性能。
+④系统权限与实时监控机制研究。设计用户模式与管理模式切换机制，通过路由守卫实现权限控制；同时实现爬虫任务的实时进度监控与样本数据展示，支持管理员高效管理多平台并行采集任务。
+论文组织结构
+本论文共分为七章，各章内容安排如下：
+第一章：绪论。阐述研究背景及意义，综述国内外的研究现状并明确研究的目标及内容。
+第二章：相关技术介绍。介绍本系统相关的Flask、Vue.js、网络爬虫技术、MySQL与ORM等关键技术等。
+第三章：系统分析。从可行性、功能需求与非功能需求三个维度分析系统目标，并对各功能模块进行流程图阐释。
+第四章：系统设计。阐述了系统总体架构、数据库、接口以及各功能模块的详细设计。
+第五章：系统实现。对实现的功能进行详细介绍。
+第六章：系统测试。对功能完整性及性能表现进行测试及结果分析。
+第七章；总结与展望。总结项目、展望未来及阐述后续的优化方向。
+相关技术介绍
+Python Web框架Flask
+Flask是由Armin Ronacher开发的一款轻量级Web应用框架，基于Werkzeug WSGI工具箱和Jinja2模板引擎构建，遵循WSGI（Web Server Gateway Interface）规范，且因其核心简洁且易于扩展，也常被称作为“微框架”。与Django等“全栈式”Web框架不同，Flask采用微框架的设计理念，核心功能精简而灵活，开发者可以根据实际需求自由选择和集成第三方扩展组件，构建出符合特定应用场景的Web服务。
+Flask的核心特性主要体现在以下几个方面。在路由管理方面，Flask提供了简洁优雅的路由装饰器机制，开发者可以通过简单的装饰器定义将URL路径映射到对应的处理函数，支持动态路由参数、HTTP方法限定等高级功能。且Flask集成了Jinja2模板引擎，在SSR模式下支持服务端渲染；同时通过RESTful API与Vue 3前端进行数据交互，实现了前后端分离的灵活架构。在调试支持方面，Flask内置了强大的调试器和重载器，在开发模式下代码修改后服务器会自动重启，并提供了详细的错误追踪信息，显著提升了开发调试效率。
+Flask拥有丰富且成熟的扩展生态系统，本系统主要使用了以下扩展组件：Flask-SQLAlchemy是一个ORM（Object-Relational Mapping）扩展，将数据库操作抽象为Python对象的操作，简化了数据库访问层的开发 REF _Ref23838 \r \h  \* MERGEFORMAT[6]；Flask原生Session机制配合Werkzeug的密码哈希功能，实现了安全可靠的用户认证；Flask-Migrate基于Alembic实现数据库版本化管理；Flask-CORS用于处理跨域资源共享问题，在前后端分离的开发模式下，前端应用与后端API服务通常部署在不同的域或端口上，Flask-CORS能够灵活配置跨域访问策略，确保前端请求的正常通信；Flask-Mail提供了邮件发送功能，用于实现系统中的降价提醒邮件通知等业务场景，如 REF _Ref13324 \h  \* MERGEFORMAT图  STYLEREF 1 \s \* ARABIC 2.1所示。
+图  STYLEREF 1 \s \* ARABIC 2. SEQ 图 \* ARABIC \s 1 1 Flask框架核心架构与扩展生态
+在系统架构层面，本系统采用了Flask推荐的应用工厂模式（Application Factory Pattern）。该模式通过create_app工厂函数创建Flask应用实例，将应用的配置、扩展初始化、蓝图注册等操作封装在工厂函数中。这种设计方式带来了多方面的优势：首先，该模式将配置加载、扩展初始化、蓝图注册等操作封装在工厂函数中，使得配置管理更加灵活，可根据不同运行环境（开发/生产）加载相应配置；同时有利于模块化开发，各功能模块以蓝图形式独立注册，降低了代码耦合度；其次，配置管理更加灵活，可以根据不同的运行环境加载相应的配置文件；最后，有利于模块化开发，各功能模块以蓝图（Blueprint）的形式独立开发和注册，降低了代码耦合度。
+本系统选择Flask作为后端框架主要基于以下考量：第一，Flask轻量灵活的特性使其能够与爬虫模块无缝集成，爬虫任务可以作为后台服务或定时任务在Flask应用中统一调度管理；第二，Flask的学习曲线相对平缓，API设计简洁直观，适合本系统以RESTful API为核心的后端架构；第三，Flask的扩展生态完善，能够满足本系统在数据库访问、用户认证、跨域处理等方面的全部需求。
+Vue.js前端框架与Element Plus组件库
+Vue.js 3是目前国内Web前端开发中最受欢迎的渐进式JavaScript框架之一，其核心特性包括响应式数据绑定、组件化开发及Composition API带来的灵活逻辑复用能力。在响应式Web设计方面， REF _Ref21959 \r \h  \* MERGEFORMAT“一源多屏”的设计方案较为流行，其具体实现主要是通过融合Viewport属性、流动布局、媒体查询和弹性视觉媒体等关键技术，使网页在不同设备下均能提供良好的用户体验。Vue.js 3作为当前的主要版本，在性能优化和开发体验方面进行了全面升级。 Vue.js 3引入了Composition API（组合式API），相较于Vue.js 2中的Options API，Composition API提供了更加灵活和强大的代码组织方式。并且依托Vue.js框架来构建统一组件目录结构、制定标准化开发流程，并实施异步组件与懒加载机制，可以高效验证组件化开发模式在提升模块复用率与渲染性能方面的有效性 REF _Ref23962 \r \h  \* MERGEFORMAT[7]。通过setup函数或&lt;script setup&gt;语法糖，开发者可以将相关的逻辑代码组织在一起，避免了Options API中同一功能逻辑分散在不同选项中的问题，显著提升了大型应用中代码的可维护性和可复用性。此外，Vue.js 3在底层架构上采用了Proxy替代Object.defineProperty实现响应式系统，不仅提升了响应式数据的性能表现，还解决了Vue.js 2中无法检测对象属性添加和删除等局限性。
+Element Plus是一套基于Vue.js 3的桌面端UI组件库，是Element UI的官方升级版本。该组件库提供了涵盖表单、数据展示、导航、反馈、布局等多个类别的丰富组件，具有完善的中文文档和活跃的社区支持。本系统在用户界面开发中大量采用了Element Plus的组件，如表格（Table）组件用于商品列表展示，表单（Form）组件用于搜索条件输入，对话框（Dialog）组件用于商品详情弹窗，标签页（Tabs）组件用于多维度信息切换等 REF _Ref24018 \r \h  \* MERGEFORMAT[8]。Element Plus组件的统一设计风格和完善的交互细节，有效保障了系统前端界面的美观性和一致性。Vue.js项目技术栈架构如 REF _Ref15502 \h  \* MERGEFORMAT图  STYLEREF 1 \s \* ARABIC 2.2所示。
+图  STYLEREF 1 \s \* ARABIC 2. SEQ 图 \* ARABIC \s 1 2 Vue.js项目技术栈架构图
+在前端状态管理方面，本系统采用了Pinia作为全局状态管理工具。Pinia是Vue.js官方推荐的新一代状态管理库，相较于Vuex，Pinia具有API更加简洁、TypeScript支持更好、模块化设计更自然等优势 REF _Ref24393 \r \h  \* MERGEFORMAT[9]。通过Pinia，本系统实现了用户登录状态、搜索条件、商品收藏列表等全局状态的集中管理和跨组件共享。
+在路由管理方面，本系统使用Vue Router实现单页面应用（SPA）的前端路由功能。Vue Router支持嵌套路由、路由守卫、动态路由匹配等特性，本系统利用路由守卫实现了页面访问权限控制，确保未登录用户无法访问需要认证的功能页面。
+在构建工具方面，本系统采用Vite作为前端项目的构建和开发工具。Vite利用浏览器原生ES Module支持，在开发环境下实现了极快的模块热替换（HMR）和页面加载速度，显著提升了前端开发体验。在生产构建阶段，Vite基于Rollup进行代码打包和优化，能够生成高效的生产部署包。
+在数据可视化方面，本系统集成了Apache ECharts图表库。ECharts是一款功能强大的开源数据可视化引擎，支持折线图、柱状图、饼图、散点图等多种图表类型，提供了丰富的交互功能和主题定制能力。本系统利用ECharts实现了商品价格历史趋势图、多平台价格对比图、优惠力度分析图等可视化功能，帮助用户直观地理解和分析商品价格数据。
+在HTTP通信方面，本系统使用Axios作为前端与后端API之间的HTTP客户端。Axios支持Promise API、请求拦截器、响应拦截器、自动JSON转换等功能，本系统通过Axios拦截器统一处理了请求的Cookie携带和响应错误的全局处理。
+网络爬虫技术
+网络爬虫技术是本系统的核心支撑技术之一，负责从多个电商平台自动采集商品信息和优惠数据。正如Python网络爬虫技术分析中提到的，Python作为目前最受欢迎的编程语言，具有丰富的第三方库和框架，已成为网络爬虫开发中的首选语言 REF _Ref24449 \r \h  \* MERGEFORMAT[10]。根据目标网站的技术特征和反爬策略的不同，本系统采用了多种爬虫技术方案的组合应用。
+Requests库是Python生态中最常用的HTTP请求库，提供了简洁优雅的API接口，支持HTTP/HTTPS协议的各种请求方法、会话管理、Cookie持久化等功能。此外，网络爬虫可以利用Python程序设计语言对浏览器网页中的HTTP超文本协议、URL地址等进行访问与爬取，不需要人为干预即可完成网站中数据的获取 REF _Ref24507 \r \h  \* MERGEFORMAT[11]。在本系统中，Requests库主要用于采集页面结构相对简单、数据通过服务端渲染的电商页面。配合BeautifulSoup库进行HTML文档解析，可以高效地提取页面中的商品名称、价格、促销信息等结构化数据。BeautifulSoup支持多种HTML解析器，能够处理格式不规范的HTML文档，并提供了类似jQuery的标签查找和过滤API，使得数据提取代码简洁易读，系统爬虫技术架构如 REF _Ref15640 \h  \* MERGEFORMAT图  STYLEREF 1 \s \* ARABIC 2.3所示。
+图  STYLEREF 1 \s \* ARABIC 2. SEQ 图 \* ARABIC \s 1 3 爬虫技术在系统中的应用
+DrissionPage是近年来兴起的新一代浏览器自动化工具，相较于传统的Selenium框架，DrissionPage具有显著的技术优势。DrissionPage直接通过底层协议控制浏览器，无需WebDriver中间层的转发，因此启动速度更快、运行效率更高。DrissionPage内置了反检测机制，能够有效规避部分网站对自动化工具的识别和拦截。此外，DrissionPage提供了便捷的Cookie管理功能，支持Cookie的导入、导出和持久化存储，这对于需要维持登录状态的电商数据采集场景尤为重要。在本系统中，DrissionPage主要用于京东等平台的数据采集，其创新性地融合了浏览器控制与HTTP请求功能，相比Selenium更轻量，无需WebDriver中间层，内置反检测机制。本系统针对不同电商平台的技术特征和反爬强度，采用差异化的工具选型策略。苏宁平台页面结构相对简单，默认采用Requests配合BeautifulSoup进行轻量级HTTP采集，支持非登录状态下的商品数据采集；虽然京东平台反爬机制较为严格，但系统通过利用DrissionPage实现浏览器自动化控制与特殊网页路径进入商品搜索页，目前已支持非登录状态下的商品信息获取；淘宝平台反爬机制最为严格，目前仅支持登录状态下的商品信息采集，系统通过taobao_spider_lite（基于Requests）为默认方案，Selenium作为备选，以平衡采集效率与账号安全性，但平台检测机制及反爬机制完善，依然易导致相关测试账号的封禁；拼多多平台支持多引擎动态切换，通过环境变量PDD_ENGINE可在DrissionPage、Selenium、Playwright之间灵活配置，以适应其频繁变化的反爬策略，拼多多则是通过多多进宝API和拼多多开放平台接口，支持授权账号的商品数据获取。
+Selenium是目前应用最为广泛的浏览器自动化测试工具，通过WebDriver驱动真实浏览器执行操作，能够完整模拟用户的浏览行为 REF _Ref24556 \r \h  \* MERGEFORMAT[12]。Selenium Web UI自动化测试方法可以基于深度学习进行实现，以电商应用为案例验证了自动化框架的有效性。Selenium支持Chrome、Firefox、Edge等多种浏览器，并提供丰富的元素定位和交互操作API。在本系统中，Selenium主要作为淘宝等平台的备选采集方案，通过连接用户已启动的浏览器调试端口（debuggerAddress）或使用无头浏览器模式实现自动化操作。
+随着数据获取需求的日益增长，爬虫对抗技术已成为网络数据采集领域的关键研究方向 REF _Ref25046 \r \h  \* MERGEFORMAT[13]，而针对电商平台日益严格的反爬虫机制，本系统在数据采集过程中实施了多层次的反爬对抗策略。本系统的反爬策略主要包括以下方面：
+①请求行为的合理。用户代理（User-Agent）轮换：系统维护了一个包含多条主流浏览器User-Agent字符串的池，每次请求随机选取不同的User-Agent，避免因单一UA被识别为爬虫程序导致的相关测试账号被识别封禁 REF _Ref25249 \r \h  \* MERGEFORMAT[14]；动态请求延迟：系统在连续请求之间引入随机化的时间延迟，模拟人类用户的浏览节奏和上网习惯以避免因请求频率过高而触发平台的反爬策略；Cookie持久化管理：系统将获取的Cookie保存至本地文件，后续请求时自动加载，维持会话状态的一致性。
+②人机真实交互的模仿。人类行为模拟：系统在页面操作过程中随机模拟鼠标移动、滚动、停留等浏览行为；贝塞尔曲线轨迹：采用贝塞尔曲线算法模拟鼠标移动轨迹，使操作模式更加自然，降低被行为分析系统识别的风险。
+③平台认证签名处理。Sign签名算法：针对淘宝等平台的接口鉴权需求，实现请求参数的动态签名生成，确保请求合法性。
+④验证码、滑块等应对处理。异常检测与处理：系统持续监测响应状态，通过匹配页面中的&quot;验证码&quot;&quot;滑块&quot;&quot;安全验证&quot;等关键词，实时判断是否触发了反爬机制；滑块验证码识别：集成OpenCV实现滑块验证码的自动识别与处理，通过图像匹配算法计算滑块缺口位置。
+⑤字体反爬应对。WOFF字体解析：针对部分平台会采用的字体反爬机制，系统通过解析WOFF字体文件，建立字体编码与真实字符的映射关系，实现反爬字体的识别与转换。
+MySQL数据库与ORM技术
+MySQL是目前全球最为流行的开源关系型数据库管理系统之一，本系统采用MySQL 8.0版本作为数据存储引擎。MySQL 8.0在性能、安全性和功能特性方面均进行了大幅提升，引入了窗口函数、通用表表达式（CTE）、原子DDL操作等重要特性，能够更好地满足本系统的数据管理需求。上述数据表通过外键关联和索引优化，形成了完整的数据关系网络。实体关系图（E-R图）更详细地展示了这些实体间的结构和联系。现有表结构经过规范化设计，满足多平台商品信息采集与价格监控的需求。系统数据库E-R图如 REF _Ref15682 \h  \* MERGEFORMAT图  STYLEREF 1 \s \* ARABIC 2.4所示，数据库技术图如 REF _Ref15839 \h  \* MERGEFORMAT图  STYLEREF 1 \s \* ARABIC 2.5所示。
+图  STYLEREF 1 \s \* ARABIC 2. SEQ 图 \* ARABIC \s 1 4 系统数据库E-R图
+图  STYLEREF 1 \s \* ARABIC 2. SEQ 图 \* ARABIC \s 1 5 数据库技术图
+在字符集配置方面，本系统采用utf8mb4字符集。相较于传统的utf8字符集（仅支持最多3字节的Unicode字符），utf8mb4支持完整的4字节Unicode字符编码，能够正确存储包括中文、emoji表情在内的各类字符。考虑到电商商品信息中可能包含特殊符号和表情字符，utf8mb4字符集的选择确保了数据存储的完整性和准确性。
+在数据库访问层，本系统采用Flask-SQLAlchemy作为ORM（Object-Relational Mapping）工具。ORM技术通过将数据库表映射为Python类、将表字段映射为类属性、将数据记录映射为类实例，实现了面向对象方式操作关系型数据库。Flask-SQLAlchemy在SQLAlchemy的基础上进行了Flask框架的适配封装，提供了更加简洁的配置和使用方式。系统采用ORM与原始SQL并行的双轨数据访问模式。简单数据操作通过Flask-SQLAlchemy的ORM接口完成，复杂分析查询则通过原始SQL语句实现，充分利用了窗口函数和通用表表达式等MySQL 8.0高级特性。同时，Flask-SQLAlchemy支持数据库迁移工具Flask-Migrate（基于Alembic），能够以版本化的方式管理数据库表结构的变更，确保数据库模式与代码模型的同步演进。
+在数据模型设计方面，本系统参考了电商行业通用的SPU（Standard Product Unit）和SKU（Stock Keeping Unit）模型思想。SPU即标准产品单元，是对一类具有相同核心属性的商品的抽象描述，例如&quot;iPhone 15 Pro 256GB&quot;是一个SPU；SKU即库存量单位，是对具体可售卖的最小商品单元的描述，例如&quot;iPhone 15 Pro 256GB 暗夜蓝&quot;是一个SKU。SPU与SKU之间为一对多关系，一个SPU可以包含多个不同颜色、规格等维度的SKU。采用SPU/SKU模型进行数据建模，能够有效地组织和关联多平台采集到的商品信息，实现跨平台的商品匹配和价格比较。本系统在数据库中设计了商品表products（对应SPU）、商品规格表skus（对应SKU）、价格记录表、订阅表、提醒日志表和用户表等核心数据表，通过外键关联和索引优化，保障了数据的一致性和查询效率。
+系统分析
+可行性分析
+技术可行性
+本系统采用Python作为后端开发语言，前端采用Vue.js 3框架，数据库选用MySQL，整体技术栈成熟稳定，具备充分的技术可行性。
+在数据采集层面，Python拥有全球最为丰富的爬虫开发生态。Requests库能够高效处理静态页面的数据抓取；BeautifulSoup库支持灵活的HTML/XML文档解析，可快速定位和提取目标数据；DrissionPage库集成了浏览器自动化与网页数据抓取功能，能够有效应对JavaScript动态渲染页面；Selenium作为业界标准的浏览器自动化测试工具，在处理复杂交互场景（如滑块验证、登录认证）方面表现卓越。上述工具的组合使用，使得系统能够针对不同电商平台的技术特征采取差异化的爬取策略。并且已有以京东为目标网站，并采用Requests库进行商品信息下载、Beautiful Soup对数据进行清洗，以验证Python爬虫技术在电商商品信息采集中的可行性 REF _Ref25314 \r \h  \* MERGEFORMAT[15]。
+在后端服务层面，Flask框架以其轻量灵活的特性著称，核心代码量极小，学习曲线平缓，同时提供了丰富的扩展插件（如Flask-SQLAlchemy、Flask-CORS、Flask-Mail等），能够快速构建功能完备的RESTful API服务。且Flask的微框架设计理念赋予了开发者高度的架构自由度，非常适合本系统这类中小型Web应用的开发需求。
+在前端展示层面，Vue.js 3引入了Composition API和响应式系统重构，在开发效率和运行性能方面均有显著提升。再加上搭配Element Plus组件库，可快速构建美观且功能丰富的用户界面，大幅降低前端开发工作量。而Vite构建工具提供了极速的热模块替换（HMR）能力，显著改善了开发体验。
+在数据存储层面，MySQL作为全球使用最为广泛的开源关系型数据库管理系统，经过二十余年的发展，已在稳定性、可靠性和性能优化方面达到企业级水准，完全能够满足本系统的数据存储与查询需求。
+综上所述，本系统所选用的全部技术组件均经过大量生产环境验证，社区活跃度高，文档资料齐全，技术风险可控，技术可行性充分。
+经济可行性
+本系统的开发与部署成本较低，具备良好的经济可行性。首先，系统所采用的全部技术组件，包括Python语言及其生态库、Flask框架、Vue.js框架、MySQL数据库等均为开源免费软件，无需支付任何软件许可费用。其次，系统的硬件要求较低，在开发阶段仅需一台普通个人计算机即可完成全部开发与测试工作；在部署阶段，一台配置适中的云服务器（年费用约数百元）即可支撑系统的正常运行。相较于商业化的价格监控服务（如慢慢买等平台提供的付费功能），本系统作为自主开发的解决方案，在长期使用中能够有效降低信息获取成本，具有显著的经济效益。
+操作可行性
+本系统采用B/S（浏览器/服务器）架构，用户仅需通过Web浏览器即可访问系统的全部功能，无需安装任何客户端软件。系统界面设计遵循简洁直观的原则，采用Element Plus组件库提供统一的视觉风格和交互体验，用户无需具备专业的技术背景即可熟练操作。系统支持用户模式与管理模式的切换，切换至管理模式后，用户可以通过图形化界面完成爬虫任务的创建、进度监控与结果查看等管理操作，无需直接操作命令行工具，大幅降低了系统的使用门槛。
+功能需求分析
+通过对多平台商品优惠信息管理的业务流程进行深入分析，将系统的功能需求划分为用户端功能和管理端功能两大模块。
+用户端功能需求
+用户端用例图
+用户端用例图如 REF _Ref16057 \h 图  STYLEREF 1 \s \* ARABIC 3.1所示，用户端面向普通消费者，提供商品信息的查询、比较和订阅服务，具体功能需求如下：
+（1）用户注册与登录：支持用户通过邮箱进行注册，提供登录、登出功能等，采用Session机制实现用户认证。
+（2）商品搜索与浏览：提提供多维度商品检索功能，包括关键词模糊搜索、商品分类筛选、价格区间过滤以及按价格升序、价格降序、最新采集时间等条件的排序功能，帮助用户快速定位目标商品。
+（3）商品详情查看：展示商品的详细信息，包括当前各平台售价、多商品价格对比分析等以辅助用户做出最优购买决策。
+（4）浏览历史：系统自动记录用户的浏览历史，支持首页热门商品推荐。
+（5）价格订阅与降价提醒：用户可对特定商品进行订阅，设置目标价格，当商品价格降至目标价格以下时，系统通过站内消息渠道向用户发送降价提醒通知。
+（6）个性化推荐：基于用户的浏览历史，为用户推荐可能感兴趣的商品信息。
+（7）数据分析可视化：以图表形式展示商品价格趋势、平台价格差异等分析数据，提供直观的数据洞察。
+（8）搜索建议：用户在搜索框输入时，系统实时返回匹配的商品名称建议列表，提升用户搜索效率。
+管理端功能需求
+管理端功能需求用例图
+管理端功能需求用例图如 REF _Ref16178 \h 图  STYLEREF 1 \s \* ARABIC 3.2所示。管理端面向系统管理员，提供系统运维和数据管理功能，具体功能需求如下：
+（1）爬虫任务管理：管理员可以创建采集任务，指定关键词、目标平台（京东、淘宝、拼多多、苏宁）、最大采集页数等参数，实时监控爬虫执行进度、状态和数据采集量。
+（2）数据可视化分析：以图表形式展示各平台商品占比、品类分布、价格区间等系统级统计数据，帮助用户掌握整体运营情况。
+非功能需求分析
+除功能需求外，系统还需满足以下非功能需求，以保障系统的服务质量：
+（1）性能需求：系统页面响应时间应控制在2秒以内，API接口响应迅速。爬虫模块应支持多平台并发采集，单次采集任务的数据处理量应满足日常业务需求。
+（2）安全需求：用户认证采用Session机制，用户密码使用Werkzeug提供的pbkdf2:sha256算法加密存储，防止明文泄露。系统应对常见的Web安全威胁（如SQL注入、XSS跨站脚本攻击）采取防护措施。
+（3）可用性需求：前端界面采用响应式设计，适配不同尺寸的显示设备，支持Edge等主流浏览器。界面布局合理，操作流程清晰，提供必要的操作提示和错误反馈信息。
+（4）可扩展性需求：系统采用前后端分离的架构设计，前端与后端通过RESTful API进行通信，各模块之间耦合度低。爬虫模块采用工厂模式设计，通过SpiderManager根据环境变量动态选择爬虫引擎，新增电商平台爬虫时仅需实现统一接口并注册到工厂类，无需修改核心框架代码，具备良好的可扩展性。
+系统设计
+系统架构设计
+本系统采用前后端分离的五层架构设计，将系统整体划分为前端应用层、Web控制层、业务服务层、爬虫层和数据库层五个逻辑层次，各层之间通过明确定义的接口进行通信，实现了关注点分离和模块解耦。系统总体架构图如 REF _Ref16221 \h 图  STYLEREF 1 \s \* ARABIC 4.1所示。
+图  STYLEREF 1 \s \* ARABIC 4. SEQ 图 \* ARABIC \s 1 1 总体架构设计图
+前端应用层设计
+前端应用层位于架构的最顶层，基于Vue.js 3框架构建单页面应用（SPA），负责呈现用户界面、处理用户交互操作，通过Axios库向后端API发送HTTP请求获取数据，并在浏览器端完成页面的渲染和状态管理，前端应用层设计如 REF _Ref16361 \h 图  STYLEREF 1 \s \* ARABIC 4.2所示。
+图  STYLEREF 1 \s \* ARABIC 4. SEQ 图 \* ARABIC \s 1 2 前端应用层设计图
+路由设计
+前端应用采用Vue Router实现单页面应用的路由管理，共设计多条路由规则，覆盖用户端和管理端的全部页面。系统支持用户模式与管理模式的切换，通过导航栏实现两种模式的切换入口。
+无需认证的路由：/（首页）、/login（登录页面）、/register（注册页面）、/product/:id（商品详情页面）、/analytics（数据分析页面）。
+需要认证的路由：/user（个人中心）、/subscriptions（订阅管理页面）、/crawler（爬虫管理页面，管理模式下可见）。
+路由守卫机制用于保护需要认证的页面，未登录用户将被自动重定向至登录页面。
+状态管理
+前端应用采用Pinia作为全局状态管理工具，按照功能职责划分两个核心Store：
+用户状态Store（useUserStore）：管理用户认证相关的全局状态，包括用户登录信息、用户角色等。提供登录、登出等操作方法，并通过Pinia的持久化插件将认证状态保存至localStorage，实现页面刷新后的状态恢复。
+应用状态Store（useAppStore）：管理应用级别的全局状态，包括搜索关键词、筛选条件、分页参数等。提供状态更新和重置方法，确保各页面之间的数据共享和状态同步。
+Web控制层设计
+Web控制层基于Flask框架构建，负责接收前端发起的HTTP请求，通过蓝图路由机制将请求分发至对应的处理函数，执行用户认证、参数校验等控制逻辑，并调用业务服务层完成具体的业务处理，Web控制层设计图如下 REF _Ref16440 \h 图  STYLEREF 1 \s \* ARABIC 4.3所示。
+图  STYLEREF 1 \s \* ARABIC 4. SEQ 图 \* ARABIC \s 1 3 Web控制层设计图
+页面组件设计
+前端应用共设计多个核心Vue组件，按功能模块组织如下：
+布局组件：App.vue作为应用唯一的根组件，集成了顶部导航栏和全局布局。
+页面组件：HomePage（首页）、LoginPage（登录页面）、RegisterPage（注册页面）、ProductDetailPage（商品详情页，含价格走势图表和跨平台比价面板）、AnalyticsPage（数据分析页）、UserCenterPage（个人中心）、SubscriptionsPage（订阅管理页）、CrawlerManagePage（爬虫管理页，管理模式下可见）。
+各页面组件遵循单一职责原则，通过组合Element Plus的基础组件构建功能完备的用户界面。组件之间的数据传递采用Props向子组件传递数据、Emit向父组件发送事件的标准模式，对于跨层级的通信则通过Pinia状态管理实现。
+业务服务层设计
+业务服务层是系统的核心中间层，包含爬虫编排、分类服务、价格服务、认证服务等核心业务模块，负责执行具体的业务逻辑处理，并与数据库层进行数据交互，系统业务服务层设计如 REF _Ref16577 \h 图  STYLEREF 1 \s \* ARABIC 4.4所示。
+图  STYLEREF 1 \s \* ARABIC 4. SEQ 图 \* ARABIC \s 1 4 业务服务层设计图
+认证机制
+系统采用Session机制实现用户认证。用户登录成功后，服务端创建Session并通过Set-Cookie响应头将Session ID返回给前端。前端在后续请求中由浏览器自动携带Cookie，服务端通过Flask原生Session机制验证用户身份和权限。用户密码使用Werkzeug提供的pbkdf2:sha256算法加密存储，防止明文泄露。系统通过自定义的login_required装饰器保护需要认证的API端点，未登录用户的请求将被拒绝并返回401状态码。
+接口列表
+系统共设计约27个API端点，按功能模块分类如下：
+认证模块（/api/auth）：POST /api/auth/register（用户注册）、POST /api/auth/login（用户登录）、GET /api/auth/me（获取当前用户信息）、PATCH /api/auth/preferences（更新用户偏好）。
+商品模块（/api/products）：GET /api/products（商品列表，支持分页/筛选/排序）、GET /api/products/&lt;id&gt;（商品详情，含价格历史和预测）、GET /api/spu/&lt;id&gt;/compare（SPU跨平台比价）。
+搜索模块（/api/search）：GET /api/search/suggestions（搜索建议）。
+订阅模块（/api/subscriptions）：GET /api/subscriptions（查询订阅列表）、POST /api/subscriptions（创建订阅）、PATCH /api/subscriptions/&lt;id&gt;（修改订阅）、DELETE /api/subscriptions/&lt;id&gt;（取消订阅）、POST /api/subscriptions/check（手动触发降价检查）。
+通知模块（/api/notifications）：GET /api/notifications（获取未读通知）、POST /api/notifications/&lt;id&gt;/read（标记通知已读）、POST /api/notifications/read-all（全部标记已读）。
+数据分析模块（/api/analytics）：GET /api/analytics/charts（图表数据，支持概览/品类/平台/价格维度）、GET /api/analytics/quality（数据质量评估）。
+推荐模块（/api/recommend）：GET /api/recommend（个性化推荐）。
+爬虫管理模块（/api/crawler）：POST /api/crawler/crawl（单平台爬取）、POST /api/crawler/crawl-all（全平台并行爬取）、GET /api/crawler/progress（爬取进度查询）、GET /api/crawler/health（平台健康检查）。
+商品操作模块（/api/product）：POST /api/product/&lt;id&gt;/hide（隐藏商品）、POST /api/product/&lt;id&gt;/hide-similar（隐藏相似商品）、POST /api/product/&lt;id&gt;/delete（删除商品）。
+收藏和浏览历史功能采用前端Pinia状态管理结合localStorage实现，无需后端存储。
+爬虫层设计
+爬虫层负责从各大电商平台抓取商品优惠信息，采用工厂模式设计，通过SpiderManager根据环境变量动态选择爬虫引擎，并将采集到的原始数据经过清洗、标准化处理后写入数据库，爬虫层设计图如 REF _Ref16727 \h 图  STYLEREF 1 \s \* ARABIC 4.5所示。
+图  STYLEREF 1 \s \* ARABIC 4. SEQ 图 \* ARABIC \s 1 5 爬虫层设计图
+多策略爬虫架构
+鉴于不同电商平台在页面渲染方式、反爬机制强度和数据结构方面存在显著差异，本系统设计了基于工厂模式的多策略爬虫架构，为每个平台定制最优的采集方案。
+该架构的核心是SpiderManager爬虫工厂类，通过读取环境变量（如JD_ENGINE、PDD_ENGINE、SUNING_ENGINE等）动态选择各平台对应的爬虫引擎。系统同时实现了Celery异步队列与ThreadPoolExecutor线程池两种执行方式，当Celery不可用时自动降级为线程池执行，保证了任务调度的可靠性。各平台爬虫共享基础的反爬策略库和统一的数据入库接口，通过品类猜测算法实现入库前的自动分类。
+基于上述基类体系，各平台爬虫的具体实现策略如下：
+苏宁爬虫：采用Requests + BeautifulSoup方案。通过HTTP请求直接获取苏宁商品页面HTML，配合BeautifulSoup解析库提取结构化商品数据，利用UA轮换、动态延迟和Referer伪装等反爬策略确保数据采集的稳定性。
+京东爬虫：采用DrissionPage全自动化方案。系统为京东平台开发了两种爬虫实现，即Requests+BeautifulSoup轻量版和DrissionPage全自动化版。在当前系统调度中，默认使用DrissionPage版，该方案通过自动启动Edge浏览器、复用已登录的Cookie会话、模拟人类滚动行为等方式，能够有效应对京东的动态加载和反爬机制。
+淘宝爬虫：系统为淘宝平台开发了多种爬虫实现方案，包括taobao_spider_lite（基于Requests的轻量版）、Selenium + debuggerAddress版等。在当前系统调度中，默认使用taobao_spider_lite，该方案利用用户手动登录后的浏览器会话，有效规避了淘宝严格的登录检测机制。需要注意的是，淘宝平台反爬机制最为严格，目前仅支持登录状态下的商品信息采集，且反爬检测精准，平台识别能力极强。
+拼多多爬虫：系统为拼多多平台设计了多种采集策略，包括DrissionPage方案、Selenium方案和Playwright方案，通过环境变量PDD_ENGINE动态切换，目前的系统实现更基于多多进宝及拼多多开发平台提供的账号权限进行相关数据获取，账号权限相
+较于淘宝易申请且API每日调用次数高，并可有效规避因为反爬应对导致的账号封禁。各平台爬虫策略比对表如下 REF _Ref19679 \h 表  STYLEREF 1 \s \* ARABIC 4-1所示。
+平台
+主要方案
+备用方案
+反爬策略
+京东
+DrissionPage全自动化
+Requests+BeautifulSoup
+UA轮换、Cookie复用、行为模拟、利用反爬应对轻的入口
+淘宝
+Selenium+debuggerAddress
+DrissionPage / OneBound API
+手动登录、行为模拟、异常检测
+苏宁
+Requests+BeautifulSoup
+—
+UA轮换、动态延迟、Referer伪装
+拼多多
+多多进宝、拼多多开放平台API+DrissionPage/Playwright/Requests
+—
+行为模拟、多引擎切换
+表  STYLEREF 1 \s \* ARABIC 4- SEQ 表 \* ARABIC \s 1 1 各平台爬虫策略对比
+反爬策略设计
+为应对各电商平台的多层次反爬机制，本系统设计了四层递进式反爬对抗策略：
+第一层，请求行为层：通过User-Agent轮换机制，每次HTTP请求随机选择一个主流浏览器的UA字符串，避免因UA固定而被识别为爬虫程序。在请求之间引入动态延迟机制，延迟时间在预设区间内随机生成，模拟人类用户的浏览节奏。同时设置合理的Referer请求头，模拟从平台内页面跳转的访问路径，降低被风控系统标记的概率。
+第二层，人机交互层：对于浏览器自动化方案，系统采用贝塞尔曲线算法模拟鼠标移动轨迹，使操作模式更加自然。同时随机模拟页面滚动、停留等浏览行为，降低被行为分析系统识别的风险。
+第三层，身份管理层：实现Cookie的持久化存储机制，将登录后的会话Cookie保存至本地文件系统，后续请求自动加载Cookie，维持登录状态。为每个平台建立独立的用户数据目录，隔离不同平台的会话数据，避免数据交叉污染。
+第四层，认证签名层：针对淘宝等平台的接口鉴权需求，实现Sign签名算法，确保请求参数的合法性和完整性。
+第五层，异常处理层：在爬虫运行过程中持续监测响应状态，当检测到反爬触发信号（如返回验证码页面、跳转至风控页面等）时，集成OpenCV实现滑块验证码的自动识别，并采用WOFF字体解析技术应对字体反爬机制。
+数据标准化设计
+不同电商平台的商品数据在字段命名、数据格式和粒度方面存在较大差异，为实现跨平台数据的统一管理和比较分析，本系统设计了数据标准化处理流程。
+在品类标准化方面，系统设计了基于关键词映射的品类猜测算法。该算法预定义了多个一级品类，每个品类下配置了若干特征关键词。算法对商品标题进行关键词遍历匹配，返回首个匹配成功的品类名称。前端展示时提供更细粒度的分类选项，以提供更丰富的浏览体验。
+数据标准化的完整处理流程为：原始数据采集 → 品类识别（基于关键词映射） → 平台内去重（基于平台标识和商品外部ID的唯一性校验） → 标准化数据入库（创建商品记录并记录价格历史）。
+数据库层设计
+数据库层采用MySQL 8.0作为数据存储引擎，通过ORM与原始SQL并行的双轨数据访问模式实现数据的高效读写，数据库层设计图如 REF _Ref16858 \h 图  STYLEREF 1 \s \* ARABIC 4.6所示。
+图  STYLEREF 1 \s \* ARABIC 4. SEQ 图 \* ARABIC \s 1 6 数据库层设计图
+在通信机制方面，前端应用通过Axios库发起HTTP请求，数据交换格式统一采用JSON。生产环境中通过Nginx反向代理实现前后端的统一部署和请求路由。
+概念结构设计
+基于系统需求分析，本系统的核心数据实体包括用户、商品、内部价格历史、外部价格历史、订阅、浏览记录、分类、商品分类关联、采集任务等。各实体之间的关系为：一个用户可以拥有多条订阅记录和多条浏览记录；一个商品可以拥有多条内部价格历史记录和外部价格历史记录；一个商品可以关联多个分类；一条订阅记录关联一个用户和一个商品。
+逻辑结构设计
+根据概念结构设计，将E-R模型转换为关系模型，设计多张数据表。以下为主要表的结构说明。
+（1）用户表（users）：用户表（users）：存储系统注册用户的基本信息和认证数据，包含id、username、password_hash、created_at等字段。
+（2）商品表（products）：存储跨平台商品基本信息，包含id、external_product_id、platform、title、main_image、shop_name、product_url、created_at、updated_at等字段。
+（3）内部价格历史表（price_history）：记录系统采集的商品价格变动轨迹，包含id、product_id（外键关联商品表）、price、original_price、discount、sales_volume、record_date等字段，通过(product_id, record_date)联合唯一约束防止重复。
+（4）外部价格历史表（price_history_external）：存储从慢慢买等第三方来源导入的历史价格数据，包含id、product_id、platform、product_name、price、price_date、data_source等字段。
+（5）订阅表（subscriptions）：记录用户对商品的价格提醒设置，包含id、user_id（外键关联用户表）、product_id（外键关联商品表）、keyword、target_price、last_price、last_notified_price等字段。
+（6）浏览记录表（browse_history）：记录登录用户的商品浏览行为，包含id、user_id（外键关联用户表）、product_id（外键关联商品表）、viewed_at等字段。（7）商品分类关联表（product_categories）：记录商品与分类的多对多关系，包含id、product_id（外键关联商品表）、category_id（外键关联分类表）、match_score等字段。
+索引设计
+为提升数据查询性能，在以下字段上建立索引：用户表的username字段建立唯一索引；商品表的platform字段建立普通索引；内部价格历史表的product_id字段建立普通索引；外部价格历史表的product_id和price_date字段建立普通索引；订阅表的user_id和product_id字段建立普通索引；浏览记录表的user_id和product_id字段建立普通索引并建立复合索引(idx_browse_user_time)；分类表的parent_id字段建立普通索引；商品分类关联表的product_id和category_id字段建立普通索引。
+系统实现
+开发环境与工具
+本系统采用前后端分离架构进行开发，前端基于Vue.js 3框架构建单页面应用，后端基于Flask框架提供RESTful API服务，数据持久化选用MySQL 8.0并通过SQLAlchemy ORM与原始SQL双轨模式进行数据访问。系统核心功能包括多平台商品数据爬取与标准化处理、跨平台价格对比与历史走势分析、基于线性外推的价格预测、用户订阅降价提醒以及管理员对采集任务的实时监控。本章从开发环境、爬虫模块实现、后端核心模块实现、前端页面实现和价格预测算法五个方面详细阐述系统的具体实现过程。本系统的开发与运行依赖于特定的硬件和软件环境配置。合理的开发环境是保证系统稳定运行和高效开发的基础。系统开发所使用的硬件环境配置如下：windows 11
+硬件环境
+系统开发所使用的硬件环境配置如 REF _Ref19810 \h  \* MERGEFORMAT表  STYLEREF 1 \s \* ARABIC 5-1所示。
+表  STYLEREF 1 \s \* ARABIC 5- SEQ 表 \* ARABIC \s 1 1 硬件环境配置
+项目
+配置
+操作系统
+Windows 11 专业版
+处理器
+Intel Core i7-12700H
+内存
+16GB DDR5
+硬盘
+512GB NVMe SSD
+软件环境
+系统开发和部署所使用的软件环境如所示。
+表  STYLEREF 1 \s \* ARABIC 5- SEQ 表 \* ARABIC \s 1 2 软件环境配置
+软件
+版本
+Python
+3.14
+Node.js
+18.x
+MySQL
+8.0
+Flask
+3.x
+Vue.js
+3.x
+Edge浏览器
+最新版
+系统核心依赖库如 REF _Ref21309 \h  \* MERGEFORMAT表  STYLEREF 1 \s \* ARABIC 5-3所示。
+表  STYLEREF 1 \s \* ARABIC 5- SEQ 表 \* ARABIC \s 1 3 系统核心依赖库
+依赖库及用途
+版本
+SQLAlchemyORM 对象关系映射
+&gt;=2.0.0
+Flask-SQLAlchemy Flask SQLAlchemy扩展
+&gt;=3.1.0
+Flask-Migrate 数据库迁移管理
+&gt;=4.0.0
+DrissionPage 浏览器自动化
+&gt;=4.0.0
+Selenium 浏览器自动化
+&gt;=4.18.0
+Requests HTTP请求
+&gt;=2.31.0
+BeautifulSoup4 HTML解析
+&gt;=4.12.0
+Pillow 图像处理、滑块验证
+&gt;=10.2.0
+Fonttools WOFF字体解析
+&gt;=4.47.0
+Pycryptodome 加密算法
+&gt;=3.19.0
+ECharts 数据可视化
+5.x
+Element Plus UI组件库
+2.x
+Axios 前端HTTP客户端
+1.x
+Pinia 前端状态管理
+2.x
+Vue Router 前端路由管理
+4.x
+开发工具
+本系统采用的主要开发工具包括：Visual Studio Code作为集成开发环境，提供Python、Vue.js的语法高亮、代码补全和调试功能；Git作为版本控制工具，用于代码的版本管理和开发历史追踪；Postman用于API接口测试，验证后端RESTful接口的正确性。此外，系统还使用了以下专项工具：DrissionPage和Selenium用于浏览器自动化测试与数据采集；Playwright用于拼多多移动端模拟；Chrome DevTools Protocol（CDP）用于浏览器特征隐藏和反检测配置。
+用户端的实现
+用户端主要面向普通用户，提供商品搜索、价格查看、订阅提醒等核心功能。系统通过Vue.js前端页面与Flask后端API交互，实现从搜索到订阅的完整购物决策链条。
+用户注册与登录
+用户注册与登录功能是系统安全访问的基础。用户首次使用时需在注册页面输入用户名和密码完成账号创建，后端通过Flask路由接收请求，将用户信息存储至users表，并对密码进行哈希加密处理。登录时，用户在登录页面输入凭据，前端将表单数据以POST方式提交至后端，后端验证用户名和密码正确性后，将用户ID写入Session实现会话管理，并根据登录状态跳转至首页或原访问页面。系统采用Session机制进行身份认证，避免了JWT等无状态令牌在服务端集中管理用户状态的复杂性，同时通过路由守卫确保未登录用户无法访问订阅等受保护页面。如 REF _Ref16936 \h 图  STYLEREF 1 \s \* ARABIC 5.1所示，用户注册界面简洁明了，支持基本信息填写与提交。
+登录成功后，用户进入系统首页。如 REF _Ref16962 \h 图  STYLEREF 1 \s \* ARABIC 5.2、 REF _Ref16985 \h 图  STYLEREF 1 \s \* ARABIC 5.3所示，系统首页展示了搜索框、平台快速入口以及今日降价与热门搜索区块，为用户提供便捷的入口。
+图  STYLEREF 1 \s \* ARABIC 5. SEQ 图 \* ARABIC \s 1 1 用户注册界面
+图  STYLEREF 1 \s \* ARABIC 5. SEQ 图 \* ARABIC \s 1 2 系统首页1
+图  STYLEREF 1 \s \* ARABIC 5. SEQ 图 \* ARABIC \s 1 3 系统首页2
+商品搜索与浏览
+商品搜索与浏览是用户端最常用的功能。用户在首页或搜索页输入关键词并可选择特定平台进行过滤，前端调用后端/api/products/search接口，后端通过模糊匹配在MySQL中查询products表，返回聚合后的商品列表。搜索结果以卡片形式展示，每个卡片包含商品主图、标题、当前价格、历史最低价、平台标识以及店铺名称，用户可通过价格、销量等维度进行排序。如 REF _Ref17050 \h 图  STYLEREF 1 \s \* ARABIC 5.4所示，商品搜索结果页面清晰呈现了多平台商品的对比信息。并且首页提供的三级分类也可快速跳转分类商品搜索页面，如 REF _Ref17076 \h 图  STYLEREF 1 \s \* ARABIC 5.5所示。
+图  STYLEREF 1 \s \* ARABIC 5. SEQ 图 \* ARABIC \s 1 4 商品搜索结果页图
+图  STYLEREF 1 \s \* ARABIC 5. SEQ 图 \* ARABIC \s 1 5 首页分类进入商品搜索结果页图
+商品详情查看
+用户点击搜索结果中的商品卡片后，可进入商品详情页查看详细信息。详情页通过商品ID向后端请求完整数据。前端使用ECharts同时绘制多平台价格历史曲线与未来预测曲线，预测部分以虚线和置信区间阴影形式展示，帮助用户判断购买时机。此外，页面下方展示相似商品推荐，用户可直接在详情页设置目标价格并创建订阅，每次登录系统会查询商品价格是否有新变化，无变化则无提醒，若有变化则会在“我的订阅”部分右上角显示以红点包裹变动商品数目的数字。如 REF _Ref17112 \h 图  STYLEREF 1 \s \* ARABIC 5.6、 REF _Ref17135 \h 图  STYLEREF 1 \s \* ARABIC 5.7、 REF _Ref17158 \h 图  STYLEREF 1 \s \* ARABIC 5.8所示。
+图  STYLEREF 1 \s \* ARABIC 5. SEQ 图 \* ARABIC \s 1 6 商品详细页及订阅图
+图  STYLEREF 1 \s \* ARABIC 5. SEQ 图 \* ARABIC \s 1 7 商品详细页推荐商品图
+图  STYLEREF 1 \s \* ARABIC 5. SEQ 图 \* ARABIC \s 1 8 我的订阅图
+管理端的实现
+爬虫任务创建
+管理员在管理模式下进入Crawler页面，可通过表单创建新的采集任务。表单允许指定采集关键词、每平台最大抓取页数以及目标平台（京东、淘宝、苏宁可多选）。任务提交后，后端在crawl_tasks表中创建一条状态为pending的记录，并通过Celery异步队列执行采集任务。如 REF _Ref17191 \h 图  STYLEREF 1 \s \* ARABIC 5.9、 REF _Ref17207 \h 图  STYLEREF 1 \s \* ARABIC 5.10等所示，爬虫任务创建表单界面简洁，支持关键词输入与平台多选。
+图  STYLEREF 1 \s \* ARABIC 5. SEQ 图 \* ARABIC \s 1 9 爬虫中心图
+图  STYLEREF 1 \s \* ARABIC 5. SEQ 图 \* ARABIC \s 1 10 启动采集图
+爬虫进度监控
+任务创建后，页面自动刷新任务监控列表。每个任务以卡片形式展示任务ID、关键词、整体进度、每平台独立进度条以及当前状态（pending/running/success/failed）。系统通过轮询接口每3秒获取最新progress_json数据，实现实时进度反馈。如 REF _Ref17344 \h 图  STYLEREF 1 \s \* ARABIC 5.11所示，爬虫任务监控列表清晰展示了多个任务的实时运行状态。系统爬取任务进行时可以实时查看数据采集时的实时已入库商品，点击平台右方的小箭头即可，如 REF _Ref17367 \h 图  STYLEREF 1 \s \* ARABIC 5.12。
+图  STYLEREF 1 \s \* ARABIC 5. SEQ 图 \* ARABIC \s 1 11 多任务实时运行状态图
+图  STYLEREF 1 \s \* ARABIC 5. SEQ 图 \* ARABIC \s 1 12 查看实时已入库商品
+爬虫结果展示
+当采集任务成功完成后，任务卡片下方展示本次任务入库的样本商品。管理员可点击“查看数据”按钮打开模态框，浏览本次任务采集到的完整商品列表，支持快速审核与验证。如 REF _Ref17449 \h 图  STYLEREF 1 \s \* ARABIC 5.13所示，爬虫结果展示界面呈现了样本商品信息与详细数据模态框。点击查看数据后会在小窗口中显示本次爬取获得的数据，如 REF _Ref17667 \h 图  STYLEREF 1 \s \* ARABIC 5.14所示。
+图  STYLEREF 1 \s \* ARABIC 5. SEQ 图 \* ARABIC \s 1 13 任务完成结果展示图
+图  STYLEREF 1 \s \* ARABIC 5. SEQ 图 \* ARABIC \s 1 14 查看数据详细图
+数据可视化分析
+管理员可访问数据分析页面查看系统级数据统计。该页面通过多个ECharts图表展示平台商品数量占比、品类分布、价格区间分布以及近期采集任务成功率趋势。数据来源于后端对products、price_history与crawl_tasks表的聚合查询。如 REF _Ref17703 \h 图  STYLEREF 1 \s \* ARABIC 5.15所示，数据分析看板通过多维度图表直观呈现系统运行状况与数据采集效果。如 REF _Ref17723 \h 图  STYLEREF 1 \s \* ARABIC 5.16所示，数据分析看板还有各一级分类下商品数量柱状图。如 REF _Ref17739 \h 图  STYLEREF 1 \s \* ARABIC 5.17所示，数据分析面板还提供各平台采集热度折线图与用户点击搜索量高的热门商品展示。
+图  STYLEREF 1 \s \* ARABIC 5. SEQ 图 \* ARABIC \s 1 15 数据商品占比等图
+图  STYLEREF 1 \s \* ARABIC 5. SEQ 图 \* ARABIC \s 1 16 分类商品柱状图
+图  STYLEREF 1 \s \* ARABIC 5. SEQ 图 \* ARABIC \s 1 17 平台采集趋势及热门商品展示图
+系统测试
+测试环境
+为确保系统测试结果的准确性和可复现性，本节详细列出系统测试所使用的硬件环境和软件环境配置，分别如 REF _Ref21684 \h 表  STYLEREF 1 \s \* ARABIC 6-1、 REF _Ref21700 \h 表  STYLEREF 1 \s \* ARABIC 6-2所示。
+表  STYLEREF 1 \s \* ARABIC 6- SEQ 表 \* ARABIC \s 1 1 测试硬件环境
+项目
+配置
+操作系统
+Windows 11 专业版
+处理器
+Intel Core i7-12700H
+内存
+16GB DDR5
+网络环境
+校园网 / 家庭宽带
+表  STYLEREF 1 \s \* ARABIC 6- SEQ 表 \* ARABIC \s 1 2 测试软件环境表
+软件
+版本
+浏览器
+Google Chrome 120+
+测试工具
+Apache JMeter 5.6
+Python
+3.10
+Node.js
+18.x
+MySQL
+8.0
+功能测试
+功能测试是验证系统各模块功能是否符合需求规格的重要环节。本节针对系统的核心功能设计了10个测试用例，采用黑盒测试方法，对输入数据和预期输出进行验证。测试结果如表6-3所示。
+从测试结果可以看出，系统10个核心功能测试用例全部通过，各模块功能均符合需求规格说明书的要求。用户认证模块的注册和登录流程运行正常，JWT Token机制有效保障了接口安全性。商品搜索和详情展示功能响应准确，价格走势图表渲染流畅。爬虫模块能够正常启动并完成多平台并行爬取任务，进度反馈及时。价格订阅和降价提醒功能触发准确，通知渠道畅通。数据分析页面各项统计图表数据准确、展示完整。推荐功能能够根据用户行为提供个性化推荐结果。&quot;不感兴趣&quot;功能有效过滤了用户不关注的商品内容。相关功能测试详细如下 REF _Ref21909 \h 表  STYLEREF 1 \s \* ARABIC 6-3所示。
+表  STYLEREF 1 \s \* ARABIC 6- SEQ 表 \* ARABIC \s 1 3 功能测试用例表
+用例编号
+用例名称
+输入
+预期输出
+测试结果
+TC-01
+用户注册
+未注册过的邮箱和密码
+注册成功
+通过
+TC-02
+用户登录
+已注册过的邮箱和对应密码
+登录成功
+通过
+TC-03
+商品搜索
+搜索框中输入商品名称，按下回车键
+显示指定商品名称的搜索结果
+通过
+TC-04
+商品浏览
+鼠标滑动，分页跳转
+商品页支持滑动查看，分页跳转
+通过
+TC-05
+商品查看
+点击某一商品
+跳转至商品详情页，包含底价信息
+通过
+TC-06
+价格订阅
+在商品详情页点击订阅按钮
+订阅成功
+通过
+TC-07
+降价提醒
+外部平台商品价格变化
+首页个人中心提示
+通过
+TC-08
+爬虫创建
+点击开始爬取
+任务创建成功，爬取开始
+通过
+TC-09
+爬虫监控
+用户点击价格爬取
+百分比进度条展示爬取进度
+通过
+TC-10
+爬虫展示
+爬取完成
+结果展示在当前爬取界面
+TC-10
+数据可视化
+访问数据分析页面
+展示数据分析结果图表
+通过
+性能测试
+为评估系统在实际使用场景下的性能表现，本节从页面响应时间、爬虫效率和并发用户处理能力三个维度进行性能测试。
+页面响应时间测试
+页面响应时间是衡量用户体验的重要指标。测试使用Chrome浏览器开发者工具的Network面板，分别记录系统各主要页面的首次加载时间（含API请求时间）。测试结果如表6-4所示。
+测试结果表明，系统各页面的首次加载时间均在2.5秒以内，二次加载时间（利用浏览器缓存）均在1秒以内，满足Web应用响应时间的常规标准。数据分析页因需要加载多个ECharts图表，首次加载时间略长，但仍在可接受范围内，如下 REF _Ref22053 \h 表  STYLEREF 1 \s \* ARABIC 6-4所示。
+表  STYLEREF 1 \s \* ARABIC 6- SEQ 表 \* ARABIC \s 1 4 页面响应时间测试结果
+页面
+首次加载时间
+二次加载时间
+首页
+1.2s
+0.3s
+商品详情页
+1.5s
+0.4s
+数据分析页
+2.3s
+0.6s
+爬虫管理页
+1.1s
+0.3s
+爬虫效率测试
+爬虫效率测试评估各平台爬虫在单位时间内的数据采集能力。测试以&quot;机械键盘&quot;为关键词，各平台爬取3页商品数据，记录爬取时间和采集商品数量。测试结果如 REF _Ref22141 \h 表  STYLEREF 1 \s \* ARABIC 6-5所示。
+测试结果显示，京东爬虫效率较高，平均每页耗时约6秒；淘宝爬虫因反爬机制较为严格，耗时最长。各平台爬虫均能正常完成数据采集任务，数据质量良好。
+表  STYLEREF 1 \s \* ARABIC 6- SEQ 表 \* ARABIC \s 1 5 爬虫效率测试结果
+平台
+爬取页数
+采集商品数
+耗时
+平均每页耗时
+京东
+3
+144
+18s
+6s
+淘宝
+3
+144
+45s
+15s
+苏宁
+3
+240
+24s
+8s
+拼多多
+3
+116
+15s
+5s
+总结与展望
+工作总结
+本文针对消费者在多电商平台比价难、优惠信息获取效率低的问题，设计并实现了一套基于Python的多平台商品优惠信息爬取与管理系统。经过需求分析、系统设计、编码实现和系统测试等完整开发流程，系统已达到预期的设计目标。本课题的主要工作成果如下：
+（1）完成了多平台爬虫系统的设计与实现。系统针对京东、淘宝、苏宁三大主流电商平台，分别设计了适配各平台特点的爬虫方案。此外，系统也为拼多多平台开发了爬虫模块，但因反爬机制过于严格而暂停使用。通过BaseCrawler通用基类封装了UA轮换、动态延迟、自动重试等通用反爬策略，通过DrissionPage基类实现了浏览器自动化管理、Cookie持久化和人类行为模拟等高级功能。爬虫调度器支持多平台并行爬取，并提供了实时进度反馈机制。
+（2）实现了SPU/SKU数据标准化模型。系统设计了统一的商品数据模型，通过品类猜测机制实现了商品的自动分类标注，通过标题相似度匹配实现了跨平台SPU关联与比价功能，有效解决了不同平台数据格式不一致的问题。
+（3）开发了前后端分离的Web管理系统。后端采用Flask框架提供RESTful API接口，实现了用户认证（JWT Token）、商品管理（分页筛选排序）、订阅通知（站内+邮件）等核心功能。前端采用Vue.js框架结合Element Plus组件库，实现了首页、商品详情页、爬虫管理页、数据分析页和个人中心等功能页面，界面美观、交互友好。
+（4）实现了价格预测、降价提醒和数据分析等增值功能。价格预测模块采用移动平均与线性外推相结合的算法，基于最近3个价格数据点对未来3天价格进行预测，为用户提供购买建议。数据分析模块通过ECharts可视化图表展示品类分布、平台占比、价格趋势等多维统计数据，帮助用户全面了解市场行情。
+本系统的技术亮点在于：采用多策略爬虫架构，针对不同平台的反爬机制灵活选择最优方案；设计了可扩展的爬虫基类体系，便于后续新增平台爬虫；实现了完整的数据采集、存储、分析、展示闭环，具有良好的实用价值。
+不足与展望
+尽管本系统在功能实现上取得了预期成果，但仍存在以下不足之处，有待在后续工作中改进：
+（1）拼多多平台的爬虫未能实现稳定的数据采集。由于拼多多PC端官网未提供搜索功能，系统只能通过移动端页面进行数据采集，而拼多多的风控机制极为强大，在测试过程中两个账号均被封禁了搜索及商品查看功能。后续可考虑引入代理IP池、更精细的行为模拟策略以及分布式采集架构来增强爬虫的稳定性。
+（2）推荐算法目前仅基于品类偏好的简单统计模型，推荐精度和多样性有限。后续可引入协同过滤、深度学习等更先进的推荐算法，结合用户行为特征和商品属性特征构建更加精准的推荐模型。
+（3）系统尚未实现定时任务功能，爬虫的触发依赖管理员手动操作。后续可引入Celery等分布式任务调度框架，实现爬虫的定时自动执行和降价检查的自动化运行。
+（4）系统目前仅支持PC端Web访问，尚未进行移动端适配。后续可通过响应式布局或开发独立的移动端应用，提升系统的可访问性和用户体验。
+（5）系统在高并发场景下的性能优化空间较大。后续可引入Redis缓存热点数据、使用CDN加速静态资源加载、优化数据库查询索引等手段，进一步提升系统的响应速度和并发处理能力。
+参考文献
+Khder M A. Web Scraping or Web Crawling: State of Art, Techniques, Approaches and Application[J]. Int. J. Advance Soft Compu. Appl, 2021, 13(3): 145-168.
+致   谢
+日月如梭，转眼四年的时光又悄无声息的从沙漏中落下。在本次毕业设计完成之际，我要向所有给予我不断前行力量的人表达最真诚的感谢与最真挚的祝福。
+首先，我最想要感谢的人是我的父亲，一个个子不高却顶天立地的人。在整个青少年时期，你给我的陪伴总是太少太少，你与我的交流总是太短太短，但你给我的力量却是太多太多。希望如今22岁的我依然能像18岁的我一样，让你在任何人面前都直的起你那被货物压弯的腰。
+其次，我要感谢的人是我的母亲，一个性格软弱却愿意为了给我力量而强作坚强的女人。在高中大学的七年时光里，你用着你那副被煤气熏弃的身躯，未曾让我在任何方面有自卑于同龄孩子的羞涩，未曾让我在任何时候陷入长时间的迷茫，希望我也可以成为您的一束光。
+同时，我要感谢所有曾经遇到的人们，形形色色的人们丰富了我灵魂，滋养了我的人生。感谢你们让我成长，让我自强，让我成为如今的我。
+最后，我还要感谢我的哥哥，一个被迫长大的孩子告诉另一个孩子要主动长大，但却为他挡住了所有外界的压力与重担。感谢生命中有你的支持与陪伴，有你，我很幸运能够在江苏的省会见过一个新奇的世界。
+我没有什么要补充的了，但祝愿大家每年每月每天每时每刻，平安顺遂，健康幸福。

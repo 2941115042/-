@@ -1,0 +1,10 @@
+{# 京东主图需走本站代理；其余平台直链；main_image 会先 trim #}
+{% macro product_image_src(entity) -%}
+{%- set mi = (entity.main_image or '')|trim -%}
+{%- if not mi -%}
+{%- elif entity.platform == 'jingdong' or '360buyimg' in mi|lower or 'jdcdn' in mi|lower or 'jcloudcdn' in mi|lower -%}
+{{- url_for('web.proxy_image', url=mi) -}}
+{%- else -%}
+{{- mi -}}
+{%- endif -%}
+{%- endmacro %}

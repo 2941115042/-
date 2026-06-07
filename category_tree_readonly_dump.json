@@ -1,0 +1,1992 @@
+{
+  "database": "ecommerce_price_comparison",
+  "host": "localhost",
+  "l1_count": 11,
+  "categories_total": 253,
+  "nav_tree": [
+    {
+      "id": 1,
+      "name": "图书 游戏 文娱",
+      "level": 1,
+      "listing_domain": "book",
+      "children": [
+        {
+          "id": 2,
+          "name": "图书",
+          "level": 2,
+          "listing_domain": "book",
+          "children": [
+            {
+              "id": 3,
+              "name": "保健心理类书籍",
+              "level": 3,
+              "listing_domain": "book",
+              "linked_product_count": 426
+            },
+            {
+              "id": 4,
+              "name": "法律",
+              "level": 3,
+              "listing_domain": "book",
+              "linked_product_count": 0
+            },
+            {
+              "id": 5,
+              "name": "字帖",
+              "level": 3,
+              "listing_domain": "book",
+              "linked_product_count": 0
+            },
+            {
+              "id": 6,
+              "name": "历史",
+              "level": 3,
+              "listing_domain": "book",
+              "linked_product_count": 0
+            },
+            {
+              "id": 7,
+              "name": "管理",
+              "level": 3,
+              "listing_domain": "book",
+              "linked_product_count": 27
+            },
+            {
+              "id": 8,
+              "name": "文学",
+              "level": 3,
+              "listing_domain": "book",
+              "linked_product_count": 0
+            },
+            {
+              "id": 9,
+              "name": "经济",
+              "level": 3,
+              "listing_domain": "book",
+              "linked_product_count": 0
+            },
+            {
+              "id": 97,
+              "name": "励志",
+              "level": 3,
+              "listing_domain": "book",
+              "linked_product_count": 0
+            },
+            {
+              "id": 112,
+              "name": "音乐",
+              "level": 3,
+              "listing_domain": "book",
+              "linked_product_count": 0
+            },
+            {
+              "id": 251,
+              "name": "心理学",
+              "level": 3,
+              "listing_domain": "book",
+              "linked_product_count": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "生鲜 酒水 粮油",
+      "level": 1,
+      "listing_domain": null,
+      "children": [
+        {
+          "id": 11,
+          "name": "水果",
+          "level": 2,
+          "listing_domain": "fresh_produce",
+          "children": [
+            {
+              "id": 12,
+              "name": "苹果",
+              "level": 3,
+              "listing_domain": "fresh_produce",
+              "linked_product_count": 157
+            },
+            {
+              "id": 41,
+              "name": "百香果",
+              "level": 3,
+              "listing_domain": "fresh_produce",
+              "linked_product_count": 0
+            },
+            {
+              "id": 131,
+              "name": "石榴",
+              "level": 3,
+              "listing_domain": "fresh_produce",
+              "linked_product_count": 0
+            },
+            {
+              "id": 155,
+              "name": "芭乐",
+              "level": 3,
+              "listing_domain": "fresh_produce",
+              "linked_product_count": 0
+            },
+            {
+              "id": 165,
+              "name": "草莓",
+              "level": 3,
+              "listing_domain": "fresh_produce",
+              "linked_product_count": 0
+            },
+            {
+              "id": 166,
+              "name": "香蕉",
+              "level": 3,
+              "listing_domain": "fresh_produce",
+              "linked_product_count": 0
+            },
+            {
+              "id": 172,
+              "name": "牛油果",
+              "level": 3,
+              "listing_domain": "fresh_produce",
+              "linked_product_count": 0
+            },
+            {
+              "id": 174,
+              "name": "荔枝",
+              "level": 3,
+              "listing_domain": "fresh_produce",
+              "linked_product_count": 0
+            },
+            {
+              "id": 238,
+              "name": "柠檬",
+              "level": 3,
+              "listing_domain": "fresh_produce",
+              "linked_product_count": 165
+            },
+            {
+              "id": 241,
+              "name": "橙子",
+              "level": 3,
+              "listing_domain": "fresh_produce",
+              "linked_product_count": 0
+            }
+          ]
+        },
+        {
+          "id": 37,
+          "name": "水饮",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 38,
+              "name": "饮料",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 73
+            }
+          ]
+        },
+        {
+          "id": 39,
+          "name": "热门品牌",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 40,
+              "name": "三只松鼠",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 1270
+            },
+            {
+              "id": 62,
+              "name": "百草味",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            },
+            {
+              "id": 64,
+              "name": "金龙鱼",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 63
+            },
+            {
+              "id": 68,
+              "name": "京鲜生",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            },
+            {
+              "id": 173,
+              "name": "雀巢",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 199
+            },
+            {
+              "id": 180,
+              "name": "蒙牛",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 220
+            },
+            {
+              "id": 181,
+              "name": "伊利",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 113
+            },
+            {
+              "id": 196,
+              "name": "茅台",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            }
+          ]
+        },
+        {
+          "id": 45,
+          "name": "茗茶",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 46,
+              "name": "茉莉花茶",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            },
+            {
+              "id": 152,
+              "name": "红茶",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            },
+            {
+              "id": 167,
+              "name": "龙井",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            },
+            {
+              "id": 171,
+              "name": "铁观音",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            },
+            {
+              "id": 239,
+              "name": "绿茶",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 157
+            },
+            {
+              "id": 240,
+              "name": "白茶",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            }
+          ]
+        },
+        {
+          "id": 47,
+          "name": "中外酒水",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 48,
+              "name": "葡萄酒",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            }
+          ]
+        },
+        {
+          "id": 56,
+          "name": "休闲食品",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 57,
+              "name": "休闲零食",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 676
+            },
+            {
+              "id": 93,
+              "name": "巧克力",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            }
+          ]
+        },
+        {
+          "id": 58,
+          "name": "禽蛋肉类",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 59,
+              "name": "牛肉",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 264
+            },
+            {
+              "id": 160,
+              "name": "猪肉",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            },
+            {
+              "id": 161,
+              "name": "鸡肉",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 352
+            },
+            {
+              "id": 236,
+              "name": "鲜肉",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 257
+            },
+            {
+              "id": 246,
+              "name": "鸭肉",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            },
+            {
+              "id": 247,
+              "name": "羊肉",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            }
+          ]
+        },
+        {
+          "id": 60,
+          "name": "粮油副食",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 61,
+              "name": "杂粮",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            },
+            {
+              "id": 63,
+              "name": "食用油",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 56
+            }
+          ]
+        },
+        {
+          "id": 182,
+          "name": "牛奶乳品",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 183,
+              "name": "低温奶",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "name": "手机 电脑 办公",
+      "level": 1,
+      "listing_domain": null,
+      "children": [
+        {
+          "id": 14,
+          "name": "智能设备",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 15,
+              "name": "摄像头",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 2708
+            },
+            {
+              "id": 30,
+              "name": "智能眼镜",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            },
+            {
+              "id": 36,
+              "name": "智能手表",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            },
+            {
+              "id": 113,
+              "name": "智能音箱",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            }
+          ]
+        },
+        {
+          "id": 16,
+          "name": "手机通讯",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 17,
+              "name": "手机",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 1610
+            }
+          ]
+        },
+        {
+          "id": 18,
+          "name": "热门品牌",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 19,
+              "name": "华为",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 2541
+            },
+            {
+              "id": 20,
+              "name": "小米",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 874
+            },
+            {
+              "id": 21,
+              "name": "荣耀",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 166
+            },
+            {
+              "id": 22,
+              "name": "oppo",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 26
+            },
+            {
+              "id": 27,
+              "name": "vivo",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 636
+            },
+            {
+              "id": 53,
+              "name": "联想",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 2
+            },
+            {
+              "id": 55,
+              "name": "惠普",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            },
+            {
+              "id": 70,
+              "name": "得力",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 501
+            },
+            {
+              "id": 80,
+              "name": "爱国者",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            },
+            {
+              "id": 94,
+              "name": "罗技",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 686
+            },
+            {
+              "id": 184,
+              "name": "晨光",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 2
+            },
+            {
+              "id": 219,
+              "name": "齐心",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            }
+          ]
+        },
+        {
+          "id": 23,
+          "name": "时尚影音",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 24,
+              "name": "蓝牙耳机",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 384
+            },
+            {
+              "id": 25,
+              "name": "有线耳机",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            },
+            {
+              "id": 26,
+              "name": "麦克风",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            }
+          ]
+        },
+        {
+          "id": 28,
+          "name": "电脑整机",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 29,
+              "name": "平板电脑",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 19
+            },
+            {
+              "id": 49,
+              "name": "台式机电脑",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            },
+            {
+              "id": 114,
+              "name": "一体机电脑",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            }
+          ]
+        },
+        {
+          "id": 31,
+          "name": "笔记本电脑",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 32,
+              "name": "笔记本电脑",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 393
+            }
+          ]
+        },
+        {
+          "id": 50,
+          "name": "电脑组件",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 51,
+              "name": "硬盘",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 3
+            },
+            {
+              "id": 52,
+              "name": "显示器",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 303
+            },
+            {
+              "id": 54,
+              "name": "显卡",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 13
+            },
+            {
+              "id": 69,
+              "name": "电源",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 50
+            }
+          ]
+        },
+        {
+          "id": 71,
+          "name": "手机配件",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 72,
+              "name": "手机电池",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 275
+            },
+            {
+              "id": 88,
+              "name": "手机贴膜",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 201
+            }
+          ]
+        },
+        {
+          "id": 89,
+          "name": "外设产品",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 90,
+              "name": "键盘",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 660
+            },
+            {
+              "id": 91,
+              "name": "鼠标",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 727
+            },
+            {
+              "id": 92,
+              "name": "键鼠套装",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 7
+            },
+            {
+              "id": 98,
+              "name": "鼠标垫",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 7
+            },
+            {
+              "id": 126,
+              "name": "头戴式耳机",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            }
+          ]
+        },
+        {
+          "id": 95,
+          "name": "文具",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 96,
+              "name": "办公文具",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 66
+            },
+            {
+              "id": 218,
+              "name": "学生文具",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            }
+          ]
+        },
+        {
+          "id": 116,
+          "name": "摄影摄像",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 117,
+              "name": "数码相机",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 125
+            },
+            {
+              "id": 118,
+              "name": "单反相机",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            }
+          ]
+        },
+        {
+          "id": 121,
+          "name": "数码配件",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 122,
+              "name": "存储卡",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 23
+            }
+          ]
+        },
+        {
+          "id": 123,
+          "name": "游戏设备",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 124,
+              "name": "游戏手柄",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 145
+            }
+          ]
+        },
+        {
+          "id": 178,
+          "name": "办公设备",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 179,
+              "name": "投影机",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 16
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "name": "大家电 生活电器",
+      "level": 1,
+      "listing_domain": null,
+      "children": [
+        {
+          "id": 34,
+          "name": "个人护理",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 35,
+              "name": "剃须刀",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 4
+            }
+          ]
+        },
+        {
+          "id": 86,
+          "name": "生活家电",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 87,
+              "name": "电话机",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            },
+            {
+              "id": 102,
+              "name": "空调扇",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            },
+            {
+              "id": 104,
+              "name": "扫地机器人",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 2
+            },
+            {
+              "id": 105,
+              "name": "吸尘器",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 187
+            }
+          ]
+        },
+        {
+          "id": 99,
+          "name": "大家电",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 100,
+              "name": "中央空调",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 267
+            },
+            {
+              "id": 101,
+              "name": "空调",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 8
+            },
+            {
+              "id": 103,
+              "name": "冰箱",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 270
+            },
+            {
+              "id": 125,
+              "name": "电视",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 144
+            },
+            {
+              "id": 217,
+              "name": "酒柜",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            },
+            {
+              "id": 252,
+              "name": "洗衣机",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 120
+            },
+            {
+              "id": 253,
+              "name": "洗烘套装",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            }
+          ]
+        },
+        {
+          "id": 106,
+          "name": "厨卫小电",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 107,
+              "name": "电饭煲",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 310
+            },
+            {
+              "id": 108,
+              "name": "电压力锅",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            },
+            {
+              "id": 175,
+              "name": "咖啡机",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            },
+            {
+              "id": 208,
+              "name": "电磁炉",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 191
+            }
+          ]
+        },
+        {
+          "id": 109,
+          "name": "视听影音",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 110,
+              "name": "蓝牙音箱",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 144
+            },
+            {
+              "id": 115,
+              "name": "家庭影院",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 111
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "name": "美妆个护",
+      "level": 1,
+      "listing_domain": null,
+      "children": [
+        {
+          "id": 43,
+          "name": "魅力彩妆",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 44,
+              "name": "口红",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 197
+            },
+            {
+              "id": 153,
+              "name": "润唇膏",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 80
+            },
+            {
+              "id": 156,
+              "name": "卸妆",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            },
+            {
+              "id": 159,
+              "name": "粉底/遮瑕",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            }
+          ]
+        },
+        {
+          "id": 84,
+          "name": "热门品牌",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 85,
+              "name": "巴黎欧莱雅",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 722
+            },
+            {
+              "id": 146,
+              "name": "珀莱雅",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 235
+            },
+            {
+              "id": 147,
+              "name": "雅诗兰黛",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            },
+            {
+              "id": 148,
+              "name": "资生堂",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 114
+            },
+            {
+              "id": 154,
+              "name": "兰蔻",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 10
+            }
+          ]
+        },
+        {
+          "id": 149,
+          "name": "面部护理",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 150,
+              "name": "洁面乳",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 570
+            },
+            {
+              "id": 151,
+              "name": "面膜面贴",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 9
+            },
+            {
+              "id": 157,
+              "name": "防晒霜",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 246
+            },
+            {
+              "id": 158,
+              "name": "防晒隔离",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 3
+            },
+            {
+              "id": 250,
+              "name": "眼膜",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "name": "服饰 鞋包 运动",
+      "level": 1,
+      "listing_domain": null,
+      "children": [
+        {
+          "id": 66,
+          "name": "热门品牌",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 67,
+              "name": "耐克",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 1121
+            },
+            {
+              "id": 135,
+              "name": "回力",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 629
+            },
+            {
+              "id": 136,
+              "name": "安踏",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 444
+            },
+            {
+              "id": 137,
+              "name": "海澜之家",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            },
+            {
+              "id": 138,
+              "name": "阿迪达斯",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 313
+            },
+            {
+              "id": 144,
+              "name": "真维斯",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            }
+          ]
+        },
+        {
+          "id": 78,
+          "name": "功能箱包",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 79,
+              "name": "行李箱",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            },
+            {
+              "id": 141,
+              "name": "双肩包",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 191
+            },
+            {
+              "id": 142,
+              "name": "旅行包",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 44
+            },
+            {
+              "id": 143,
+              "name": "拉杆箱",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            }
+          ]
+        },
+        {
+          "id": 127,
+          "name": "投资金银",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 128,
+              "name": "铂金",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            },
+            {
+              "id": 145,
+              "name": "黄金",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            }
+          ]
+        },
+        {
+          "id": 129,
+          "name": "时尚饰品",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 130,
+              "name": "奢侈品",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            }
+          ]
+        },
+        {
+          "id": 201,
+          "name": "服饰配件",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 202,
+              "name": "口罩",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            }
+          ]
+        },
+        {
+          "id": 248,
+          "name": "钟表眼镜",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 249,
+              "name": "手表",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "name": "生活 家纺 家装",
+      "level": 1,
+      "listing_domain": null,
+      "children": [
+        {
+          "id": 74,
+          "name": "热门品牌",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 75,
+              "name": "京东京造",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 3
+            },
+            {
+              "id": 185,
+              "name": "公牛",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 1267
+            },
+            {
+              "id": 190,
+              "name": "雷士照明",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 150
+            },
+            {
+              "id": 213,
+              "name": "林氏家居",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            },
+            {
+              "id": 216,
+              "name": "清风",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            }
+          ]
+        },
+        {
+          "id": 76,
+          "name": "灯具",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 77,
+              "name": "LED灯",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            },
+            {
+              "id": 111,
+              "name": "台灯",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 360
+            },
+            {
+              "id": 188,
+              "name": "吸顶灯",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            },
+            {
+              "id": 189,
+              "name": "落地灯",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            }
+          ]
+        },
+        {
+          "id": 186,
+          "name": "家纺",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 187,
+              "name": "被子",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 16
+            }
+          ]
+        },
+        {
+          "id": 193,
+          "name": "生活用品",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 194,
+              "name": "收纳整理",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 159
+            }
+          ]
+        },
+        {
+          "id": 197,
+          "name": "家具",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 198,
+              "name": "衣柜",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 1
+            },
+            {
+              "id": 205,
+              "name": "屏风",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            },
+            {
+              "id": 227,
+              "name": "椅子",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 274
+            },
+            {
+              "id": 230,
+              "name": "凳子",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 1
+            },
+            {
+              "id": 231,
+              "name": "沙发",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 316
+            },
+            {
+              "id": 234,
+              "name": "床垫",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            }
+          ]
+        },
+        {
+          "id": 199,
+          "name": "收纳保鲜",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 200,
+              "name": "保鲜盒",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            }
+          ]
+        },
+        {
+          "id": 203,
+          "name": "定制家装",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 204,
+              "name": "全屋定制",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 18
+            }
+          ]
+        },
+        {
+          "id": 209,
+          "name": "烹饪锅具",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 210,
+              "name": "炒锅",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 313
+            },
+            {
+              "id": 211,
+              "name": "锅具套装",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            },
+            {
+              "id": 212,
+              "name": "煎锅",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            },
+            {
+              "id": 244,
+              "name": "蒸锅",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            }
+          ]
+        },
+        {
+          "id": 214,
+          "name": "水具酒具",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 215,
+              "name": "茶具",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            }
+          ]
+        },
+        {
+          "id": 220,
+          "name": "厨房卫浴",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 221,
+              "name": "龙头",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            }
+          ]
+        },
+        {
+          "id": 222,
+          "name": "刀剪砧板",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 223,
+              "name": "剪刀",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            }
+          ]
+        },
+        {
+          "id": 232,
+          "name": "墙地面材料",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 233,
+              "name": "地板",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "name": "旅游 汽车",
+      "level": 1,
+      "listing_domain": null,
+      "children": [
+        {
+          "id": 82,
+          "name": "车载电器",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 83,
+              "name": "车载冰箱",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            },
+            {
+              "id": 224,
+              "name": "行车记录仪",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 277
+            },
+            {
+              "id": 225,
+              "name": "车载充电器",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 356
+            }
+          ]
+        },
+        {
+          "id": 119,
+          "name": "整车装备",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 120,
+              "name": "摩托车",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            },
+            {
+              "id": 226,
+              "name": "电动车",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            }
+          ]
+        },
+        {
+          "id": 176,
+          "name": "系统养护",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 177,
+              "name": "添加剂",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            }
+          ]
+        },
+        {
+          "id": 191,
+          "name": "自驾装备",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 192,
+              "name": "收纳箱",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 186
+            },
+            {
+              "id": 195,
+              "name": "保温箱",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            }
+          ]
+        },
+        {
+          "id": 206,
+          "name": "汽车零部件",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 207,
+              "name": "机油滤",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 130
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 132,
+      "name": "母婴 奶粉 尿裤",
+      "level": 1,
+      "listing_domain": null,
+      "children": [
+        {
+          "id": 133,
+          "name": "童装",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 134,
+              "name": "儿童裙子",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            }
+          ]
+        },
+        {
+          "id": 139,
+          "name": "童鞋",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 140,
+              "name": "皮鞋",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            }
+          ]
+        },
+        {
+          "id": 228,
+          "name": "热门品牌",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 229,
+              "name": "好奇",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 8
+            },
+            {
+              "id": 243,
+              "name": "babycare",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 162,
+      "name": "绿植农宠",
+      "level": 1,
+      "listing_domain": null,
+      "children": [
+        {
+          "id": 163,
+          "name": "宠物生活",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 164,
+              "name": "狗零食",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 0
+            },
+            {
+              "id": 235,
+              "name": "猫粮",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 306
+            },
+            {
+              "id": 237,
+              "name": "宠物营养保健",
+              "level": 3,
+              "listing_domain": "book",
+              "linked_product_count": 197
+            },
+            {
+              "id": 242,
+              "name": "宠物玩具",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 16
+            },
+            {
+              "id": 245,
+              "name": "狗粮",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 170
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 168,
+      "name": "卡券生活",
+      "level": 1,
+      "listing_domain": null,
+      "children": [
+        {
+          "id": 169,
+          "name": "热门品牌",
+          "level": 2,
+          "listing_domain": null,
+          "children": [
+            {
+              "id": 170,
+              "name": "瑞幸",
+              "level": 3,
+              "listing_domain": null,
+              "linked_product_count": 37
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "anomalies": [
+    {
+      "type": "hot_brand_leaf_high_volume",
+      "path": "生鲜 酒水 粮油>热门品牌>三只松鼠",
+      "category_id": 40,
+      "linked_product_count": 1270,
+      "hint": "易混品牌/错分，建议用 audit_and_fix_brand_categories.py 审计"
+    },
+    {
+      "type": "hot_brand_leaf_high_volume",
+      "path": "生鲜 酒水 粮油>热门品牌>金龙鱼",
+      "category_id": 64,
+      "linked_product_count": 63,
+      "hint": "易混品牌/错分，建议用 audit_and_fix_brand_categories.py 审计"
+    },
+    {
+      "type": "hot_brand_leaf_high_volume",
+      "path": "生鲜 酒水 粮油>热门品牌>雀巢",
+      "category_id": 173,
+      "linked_product_count": 199,
+      "hint": "易混品牌/错分，建议用 audit_and_fix_brand_categories.py 审计"
+    },
+    {
+      "type": "hot_brand_leaf_high_volume",
+      "path": "生鲜 酒水 粮油>热门品牌>蒙牛",
+      "category_id": 180,
+      "linked_product_count": 220,
+      "hint": "易混品牌/错分，建议用 audit_and_fix_brand_categories.py 审计"
+    },
+    {
+      "type": "hot_brand_leaf_high_volume",
+      "path": "生鲜 酒水 粮油>热门品牌>伊利",
+      "category_id": 181,
+      "linked_product_count": 113,
+      "hint": "易混品牌/错分，建议用 audit_and_fix_brand_categories.py 审计"
+    },
+    {
+      "type": "hot_brand_leaf_high_volume",
+      "path": "手机 电脑 办公>热门品牌>华为",
+      "category_id": 19,
+      "linked_product_count": 2541,
+      "hint": "易混品牌/错分，建议用 audit_and_fix_brand_categories.py 审计"
+    },
+    {
+      "type": "hot_brand_leaf_high_volume",
+      "path": "手机 电脑 办公>热门品牌>小米",
+      "category_id": 20,
+      "linked_product_count": 874,
+      "hint": "易混品牌/错分，建议用 audit_and_fix_brand_categories.py 审计"
+    },
+    {
+      "type": "hot_brand_leaf_high_volume",
+      "path": "手机 电脑 办公>热门品牌>荣耀",
+      "category_id": 21,
+      "linked_product_count": 166,
+      "hint": "易混品牌/错分，建议用 audit_and_fix_brand_categories.py 审计"
+    },
+    {
+      "type": "hot_brand_leaf_high_volume",
+      "path": "手机 电脑 办公>热门品牌>vivo",
+      "category_id": 27,
+      "linked_product_count": 636,
+      "hint": "易混品牌/错分，建议用 audit_and_fix_brand_categories.py 审计"
+    },
+    {
+      "type": "hot_brand_leaf_high_volume",
+      "path": "手机 电脑 办公>热门品牌>得力",
+      "category_id": 70,
+      "linked_product_count": 501,
+      "hint": "易混品牌/错分，建议用 audit_and_fix_brand_categories.py 审计"
+    },
+    {
+      "type": "hot_brand_leaf_high_volume",
+      "path": "手机 电脑 办公>热门品牌>罗技",
+      "category_id": 94,
+      "linked_product_count": 686,
+      "hint": "易混品牌/错分，建议用 audit_and_fix_brand_categories.py 审计"
+    },
+    {
+      "type": "hot_brand_leaf_high_volume",
+      "path": "美妆个护>热门品牌>巴黎欧莱雅",
+      "category_id": 85,
+      "linked_product_count": 722,
+      "hint": "易混品牌/错分，建议用 audit_and_fix_brand_categories.py 审计"
+    },
+    {
+      "type": "hot_brand_leaf_high_volume",
+      "path": "美妆个护>热门品牌>珀莱雅",
+      "category_id": 146,
+      "linked_product_count": 235,
+      "hint": "易混品牌/错分，建议用 audit_and_fix_brand_categories.py 审计"
+    },
+    {
+      "type": "hot_brand_leaf_high_volume",
+      "path": "美妆个护>热门品牌>资生堂",
+      "category_id": 148,
+      "linked_product_count": 114,
+      "hint": "易混品牌/错分，建议用 audit_and_fix_brand_categories.py 审计"
+    },
+    {
+      "type": "hot_brand_leaf_high_volume",
+      "path": "服饰 鞋包 运动>热门品牌>耐克",
+      "category_id": 67,
+      "linked_product_count": 1121,
+      "hint": "易混品牌/错分，建议用 audit_and_fix_brand_categories.py 审计"
+    },
+    {
+      "type": "hot_brand_leaf_high_volume",
+      "path": "服饰 鞋包 运动>热门品牌>回力",
+      "category_id": 135,
+      "linked_product_count": 629,
+      "hint": "易混品牌/错分，建议用 audit_and_fix_brand_categories.py 审计"
+    },
+    {
+      "type": "hot_brand_leaf_high_volume",
+      "path": "服饰 鞋包 运动>热门品牌>安踏",
+      "category_id": 136,
+      "linked_product_count": 444,
+      "hint": "易混品牌/错分，建议用 audit_and_fix_brand_categories.py 审计"
+    },
+    {
+      "type": "hot_brand_leaf_high_volume",
+      "path": "服饰 鞋包 运动>热门品牌>阿迪达斯",
+      "category_id": 138,
+      "linked_product_count": 313,
+      "hint": "易混品牌/错分，建议用 audit_and_fix_brand_categories.py 审计"
+    },
+    {
+      "type": "hot_brand_leaf_high_volume",
+      "path": "生活 家纺 家装>热门品牌>公牛",
+      "category_id": 185,
+      "linked_product_count": 1267,
+      "hint": "易混品牌/错分，建议用 audit_and_fix_brand_categories.py 审计"
+    },
+    {
+      "type": "hot_brand_leaf_high_volume",
+      "path": "生活 家纺 家装>热门品牌>雷士照明",
+      "category_id": 190,
+      "linked_product_count": 150,
+      "hint": "易混品牌/错分，建议用 audit_and_fix_brand_categories.py 审计"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "jingdong": {
+    "platform": "jingdong",
+    "task_id": 116,
+    "status": "success",
+    "elapsed_sec": 92.81,
+    "raw_counts": {
+      "jingdong": 96
+    },
+    "ingested_counts": null,
+    "products_total": 56
+  },
+  "suning": {
+    "platform": "suning",
+    "task_id": 117,
+    "status": "success",
+    "elapsed_sec": 78.68,
+    "raw_counts": {
+      "suning": 180
+    },
+    "ingested_counts": null,
+    "products_total": 51
+  }
+}

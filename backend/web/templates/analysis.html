@@ -1,0 +1,270 @@
+{% extends "base.html" %}
+{% block title %}数据分析中心 · 智比购{% endblock %}
+{% block body_class %}page-analysis{% endblock %}
+{% block head_extra %}
+<script src="https://cdn.jsdelivr.net/npm/echarts@5.4.3/dist/echarts.min.js"></script>
+{% endblock %}
+{% block breadcrumbs %}
+<nav class="breadcrumb-nav page-wrap" style="max-width:1200px;margin:0 auto;padding:0.5rem 1rem 0;font-size:0.88rem;">
+    <a href="{{ url_for('web.index') }}">首页</a>
+    <span class="bc-sep">›</span>
+    <span class="bc-current">数据分析</span>
+</nav>
+{% endblock %}
+{% block content %}
+<div class="page-wrap analysis-user-hint glass-card mode-user-crawler-hint">
+    <p class="page-sub">当前为<strong>用户模式</strong>，数据分析中心已隐藏。点击导航栏 <strong>「管理模式」</strong> 后刷新本页。</p>
+</div>
+<div class="analysis-admin-root">
+<div class="page-wrap analysis-page analysis-v2">
+    <header class="page-head analysis-center-head">
+        <h1>📊 数据分析中心</h1>
+        <p class="page-sub">筛选平台与时间范围，查看汇总指标、分类分布、多平台采集趋势与价格波动榜。</p>
+    </header>
+
+    <form class="analysis-filter-bar glass-card" method="get" action="{{ url_for('web.analysis_dashboard') }}">
+        <div class="afb-row">
+            <span class="afb-label">平台</span>
+            {% for p in all_platforms %}
+            <label class="afb-check"><input type="checkbox" name="p" value="{{ p }}" {% if p in selected_platforms %}checked{% endif %}> {{ platform_names[p] }}</label>
+            {% endfor %}
+        </div>
+        <div class="afb-row">
+            <span class="afb-label">时间范围</span>
+            {% set d = analysis.days %}
+            <label class="afb-check"><input type="radio" name="days" value="7" {% if d <= 7 %}checked{% endif %}> 近 7 天</label>
+            <label class="afb-check"><input type="radio" name="days" value="30" {% if d > 7 and d <= 30 %}checked{% endif %}> 近 30 天</label>
+            <label class="afb-check"><input type="radio" name="days" value="90" {% if d > 30 and d <= 90 %}checked{% endif %}> 近 90 天</label>
+            <label class="afb-check"><input type="radio" name="days" value="180" {% if d > 90 and d <= 180 %}checked{% endif %}> 近 180 天</label>
+            <label class="afb-check"><input type="radio" name="days" value="365" {% if d > 180 %}checked{% endif %}> 近 365 天</label>
+        </div>
+        <button type="submit" class="btn-primary">应用筛选</button>
+    </form>
+
+    <div class="analysis-kpi-wide">
+        <div class="analysis-kpi-card"><span class="analysis-kpi-label">商品总数</span><span class="analysis-kpi-value">{{ analysis.totals.product_count }}</span></div>
+        <div class="analysis-kpi-card"><span class="analysis-kpi-label">周期内价格记录</span><span class="analysis-kpi-value">{{ analysis.totals.price_records }}</span></div>
+        <div class="analysis-kpi-card"><span class="analysis-kpi-label">活跃商品（有打点）</span><span class="analysis-kpi-value">{{ analysis.totals.active_products }}</span></div>
+        <div class="analysis-kpi-card"><span class="analysis-kpi-label">今日更新</span><span class="analysis-kpi-value">{{ analysis.totals.today_records }}</span></div>
+    </div>
+
+    <div class="analysis-layout-v2">
+        <aside class="analysis-side-v2 panel">
+            <h3 class="analysis-side-title">导航</h3>
+            <a class="analysis-nav-a" href="#sec-l1">分类统计</a>
+            <a class="analysis-nav-a" href="#sec-trend">采集趋势</a>
+            <a class="analysis-nav-a" href="#sec-price-pie">价格分布</a>
+            <a class="analysis-nav-a" href="#sec-radar">平台雷达</a>
+            <a class="analysis-nav-a" href="#sec-hot">热门商品</a>
+            <a class="analysis-nav-a" href="#sec-board">价格涨跌榜</a>
+        </aside>
+        <main class="analysis-main-v2">
+            <section id="sec-l1" class="panel">
+                <h2>各一级分类商品关联数</h2>
+                <p class="chart-note">基于 product_categories 与分类树回溯到一级（未打标商品不计入）。</p>
+                <div id="chartL1" class="ech-box analysis-ech-tall"></div>
+            </section>
+            <section id="sec-trend" class="panel">
+                <h2>多平台采集趋势</h2>
+                <p class="chart-note">每日新增价格打点次数（面积图）。</p>
+                <div id="chartPlatTrend" class="ech-box analysis-ech-tall"></div>
+            </section>
+            <section id="sec-price-pie" class="panel">
+                <h2>价格区间分布</h2>
+                <p class="chart-note">按各商品最新一条价格记录统计。</p>
+                <div id="chartPricePie" class="ech-box analysis-ech-pie"></div>
+            </section>
+            <section id="sec-radar" class="panel">
+                <h2>平台对比雷达图</h2>
+                <p class="chart-note">商品数量、均价、更新频率、分类覆盖度（已按区间归一化到 0–100）。</p>
+                <div id="chartRadar" class="ech-box analysis-ech-radar"></div>
+            </section>
+            <section id="sec-hot" class="panel">
+                <h2>热门活跃商品 TOP10</h2>
+                <p class="chart-note">周期内价格打点次数越多表示越活跃（代理「热度」）。</p>
+                <div class="sub-table-wrap">
+                    <table class="data-table">
+                        <thead>
+                            <tr><th>#</th><th>商品</th><th>平台</th><th>当前价</th><th>打点次数</th></tr>
+                        </thead>
+                        <tbody>
+                            {% for row in analysis.hot_activity %}
+                            <tr>
+                                <td>{{ loop.index }}</td>
+                                <td><a href="{{ url_for('web.product_detail', product_id=row.product_id) }}">{{ row.title }}</a></td>
+                                <td>{{ platform_names.get(row.platform, row.platform) }}</td>
+                                <td>{% if row.cur_price is not none %}¥{{ "%.2f"|format(row.cur_price) }}{% else %}—{% endif %}</td>
+                                <td>{{ row.activity_score }}</td>
+                            </tr>
+                            {% else %}
+                            <tr><td colspan="5">暂无数据</td></tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+            <section id="sec-board" class="panel">
+                <h2>价格波动榜（最新 vs 周期内上一条）</h2>
+                <div class="sub-table-wrap">
+                    <table class="data-table" id="analysis-leader-table">
+                        <thead>
+                            <tr>
+                                <th>#</th>
+                                <th>商品</th>
+                                <th>平台</th>
+                                <th>当前价</th>
+                                <th class="th-sortable" data-sort-key="pct" title="点击排序">涨跌 ⇅</th>
+                            </tr>
+                        </thead>
+                        <tbody id="analysis-leader-body">
+                            {% for row in analysis.leaderboard %}
+                            <tr data-pct="{{ row.pct }}">
+                                <td class="cell-idx">{{ loop.index }}</td>
+                                <td><a href="{{ url_for('web.product_detail', product_id=row.product_id) }}">{{ row.title }}</a></td>
+                                <td>{{ platform_names.get(row.platform, row.platform) }}</td>
+                                <td>¥{{ "%.2f"|format(row.cur_price) }}</td>
+                                <td class="{% if row.pct > 0 %}tag-up{% elif row.pct < 0 %}tag-down{% else %}tag-same{% endif %} cell-pct">{{ "%+.1f"|format(row.pct) }}%</td>
+                            </tr>
+                            {% else %}
+                            <tr><td colspan="5">暂无足够历史对比数据</td></tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+</div>
+</div>
+<script>
+(function(){
+  var l1 = {{ analysis.l1_category_counts | tojson }};
+  var tr = {{ analysis.platform_trend | tojson }};
+  var buckets = {{ analysis.price_buckets | tojson }};
+  var radar = {{ analysis.platform_radar | tojson }};
+  var colors = {{ platform_colors | tojson }};
+  var names = {{ platform_names | tojson }};
+
+  function fmtInt(n) {
+    try { return Number(n).toLocaleString('zh-CN'); } catch (e) { return n; }
+  }
+
+  var el1 = document.getElementById('chartL1');
+  if (el1 && window.echarts) {
+    var c1 = echarts.init(el1);
+    var d0 = (l1 || []).map(function(x){ return x.count; }).reverse();
+    var y0 = (l1 || []).map(function(x){ return x.name; }).reverse();
+    c1.setOption({
+      tooltip: { trigger: 'axis' },
+      grid: { left: 120, right: 64, bottom: 40, top: 24 },
+      xAxis: { type: 'value', name: '商品数' },
+      yAxis: { type: 'category', data: y0 },
+      series: [{
+        type: 'bar',
+        data: d0,
+        itemStyle: { color: '#6366f1', borderRadius: [0, 6, 6, 0] },
+        barMaxWidth: 28,
+        label: { show: true, position: 'right', color: '#e2e8f0', formatter: function(p){ return fmtInt(p.value); } }
+      }]
+    });
+    window.addEventListener('resize', function(){ c1.resize(); });
+  }
+
+  var el2 = document.getElementById('chartPlatTrend');
+  if (el2 && window.echarts) {
+    var c2 = echarts.init(el2);
+    var labels = (tr && tr.labels) || [];
+    var ser = (tr && tr.series) || {};
+    var platKeys = Object.keys(ser);
+    var series = platKeys.map(function(p){
+      return {
+        name: names[p] || p,
+        type: 'line',
+        smooth: true,
+        areaStyle: {
+          opacity: 0.28,
+          color: new echarts.graphic.LinearGradient(0, 0, 0, 1, [
+            { offset: 0, color: (colors[p] || '#94a3b8') + '99' },
+            { offset: 1, color: (colors[p] || '#94a3b8') + '0d' }
+          ])
+        },
+        data: ser[p] || [],
+        lineStyle: { width: 2, color: colors[p] || '#94a3b8' },
+        itemStyle: { color: colors[p] }
+      };
+    });
+    c2.setOption({
+      tooltip: { trigger: 'axis' },
+      legend: { type: 'scroll', top: 0 },
+      grid: { left: 48, right: 24, bottom: labels.length > 31 ? 56 : 40, top: 48 },
+      xAxis: { type: 'category', data: labels, axisLabel: { rotate: labels.length > 31 ? 48 : 0 } },
+      yAxis: { type: 'value', name: '打点次数' },
+      series: series
+    });
+    window.addEventListener('resize', function(){ c2.resize(); });
+  }
+
+  var elp = document.getElementById('chartPricePie');
+  if (elp && window.echarts && buckets && buckets.length) {
+    var cp = echarts.init(elp);
+    cp.setOption({
+      tooltip: { trigger: 'item' },
+      legend: { bottom: 0, type: 'scroll' },
+      series: [{
+        type: 'pie',
+        radius: ['34%', '62%'],
+        itemStyle: { borderRadius: 6 },
+        label: { color: '#e2e8f0', formatter: function(p){ return p.name + '\n' + fmtInt(p.value) + ' (' + p.percent.toFixed(1) + '%)'; } },
+        data: buckets.map(function(b){ return { name: b.name, value: b.value }; })
+      }]
+    });
+    window.addEventListener('resize', function(){ cp.resize(); });
+  }
+
+  var elr = document.getElementById('chartRadar');
+  if (elr && window.echarts && radar && radar.series && radar.series.length) {
+    var cr = echarts.init(elr);
+    var ind = (radar.indicator || []).map(function(x){ return { name: x.name, max: x.max || 100 }; });
+    var data = (radar.series || []).map(function(s){
+      return {
+        value: s.value,
+        name: names[s.platform] || s.platform,
+        itemStyle: { color: colors[s.platform] || '#94a3b8' },
+        areaStyle: { opacity: 0.06 }
+      };
+    });
+    cr.setOption({
+      tooltip: {},
+      legend: { top: 0, type: 'scroll', data: data.map(function(d){ return d.name; }) },
+      radar: { indicator: ind, splitArea: { show: true } },
+      series: [{
+        type: 'radar',
+        data: data,
+        lineStyle: { width: 2 }
+      }]
+    });
+    window.addEventListener('resize', function(){ cr.resize(); });
+  }
+
+  var sortHead = document.querySelector('.th-sortable[data-sort-key="pct"]');
+  var leaderBody = document.getElementById('analysis-leader-body');
+  if (sortHead && leaderBody) {
+    var dir = -1;
+    sortHead.addEventListener('click', function(){
+      dir = -dir;
+      var rows = Array.prototype.slice.call(leaderBody.querySelectorAll('tr[data-pct]'));
+      rows.sort(function(a, b){
+        var pa = parseFloat(a.getAttribute('data-pct') || '0');
+        var pb = parseFloat(b.getAttribute('data-pct') || '0');
+        return dir * (pa - pb);
+      });
+      rows.forEach(function(tr, i){
+        var c = tr.querySelector('.cell-idx');
+        if (c) c.textContent = String(i + 1);
+        leaderBody.appendChild(tr);
+      });
+    });
+  }
+})();
+</script>
+{% endblock %}

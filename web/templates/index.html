@@ -1,0 +1,228 @@
+{% extends "base.html" %}
+{% block content %}
+
+<!-- 动态螺旋线条背景 -->
+<div class="spiral-bg" aria-hidden="true">
+    <div class="spiral spiral-1"></div>
+    <div class="spiral spiral-2"></div>
+    <div class="spiral spiral-3"></div>
+    <div class="spiral-glow spiral-glow-1"></div>
+    <div class="spiral-glow spiral-glow-2"></div>
+</div>
+
+<!-- 顶部 Hero + 搜索 -->
+<div class="hero">
+    <div class="hero-inner">
+        <div class="platform-badges">
+            <span class="plat-badge" style="--c:#ff5000">淘宝</span>
+            <span class="plat-badge" style="--c:#e2231a">京东</span>
+            <span class="plat-badge" style="--c:#dd2727">拼多多</span>
+            <span class="plat-badge" style="--c:#ff6600">苏宁</span>
+        </div>
+        <h1 class="hero-title">少花冤枉钱，先看<strong>智比购</strong></h1>
+
+        <!-- 搜索卡片 -->
+        <div class="glass-card search-card">
+            {% if error %}
+            <div class="error-inline">{{ error }}</div>
+            {% endif %}
+            <form action="{{ url_for('web.search') }}" method="GET" class="home-search">
+                <div class="home-search-row">
+                    <input type="text" name="keyword" class="input-lg" placeholder="输入商品名称，如：iPhone 15" required>
+                    <button type="submit" class="btn-primary btn-lg">搜索</button>
+                </div>
+                <div class="home-search-row secondary">
+                    <label>平台</label>
+                    <select name="platform" class="select-inline">
+                        <option value="">全部平台</option>
+                        <option value="taobao">淘宝</option>
+                        <option value="jingdong">京东</option>
+                        <option value="pinduoduo">拼多多</option>
+                        <option value="suning">苏宁</option>
+                    </select>
+                </div>
+            </form>
+            <!-- 热门标签 -->
+            <div class="hot-tags">
+                <span class="hot-tag-label">热门搜索</span>
+                <a href="{{ url_for('web.search', keyword='iPhone 15') }}" class="hot-tag">iPhone 15</a>
+                <a href="{{ url_for('web.search', keyword='华为Mate60') }}" class="hot-tag">华为Mate60</a>
+                <a href="{{ url_for('web.search', keyword='小米14') }}" class="hot-tag">小米14</a>
+                <a href="{{ url_for('web.search', keyword='MacBook Pro') }}" class="hot-tag">MacBook Pro</a>
+                <a href="{{ url_for('web.search', keyword='AirPods Pro') }}" class="hot-tag">AirPods Pro</a>
+                <a href="{{ url_for('web.search', keyword='PS5') }}" class="hot-tag">PS5</a>
+                <a href="{{ url_for('web.search', keyword='iPad') }}" class="hot-tag">iPad</a>
+            </div>
+        </div>
+
+        <!-- 真实数据统计 -->
+        <div class="stats-row">
+            <div class="stat-item">
+                <span class="stat-num" data-target="{{ stats.product_count or 0 }}">0</span>
+                <span class="stat-label">监控商品</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+                <span class="stat-num" data-target="{{ stats.price_records or 0 }}">0</span>
+                <span class="stat-label">价格记录</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+                <span class="stat-num" data-target="{{ stats.platform_count or 0 }}">0</span>
+                <span class="stat-label">覆盖平台</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+                <span class="stat-num" data-target="{{ stats.today_records or 0 }}">0</span>
+                <span class="stat-label">今日更新</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- 主体区域：分类侧栏 + 商品网格 -->
+<section class="home-main">
+    <div class="home-main-inner">
+
+        <!-- 左侧分类栏 -->
+        <aside class="category-sidebar">
+            <div class="cat-group">
+                <h3 class="cat-title">手机数码</h3>
+                <a href="{{ url_for('web.search', keyword='手机') }}" class="cat-link">手机</a>
+                <a href="{{ url_for('web.search', keyword='平板') }}" class="cat-link">平板电脑</a>
+                <a href="{{ url_for('web.search', keyword='耳机') }}" class="cat-link">耳机</a>
+                <a href="{{ url_for('web.search', keyword='智能手表') }}" class="cat-link">智能手表</a>
+                <a href="{{ url_for('web.search', keyword='充电宝') }}" class="cat-link">充电宝</a>
+            </div>
+            <div class="cat-group">
+                <h3 class="cat-title">电脑办公</h3>
+                <a href="{{ url_for('web.search', keyword='笔记本') }}" class="cat-link">笔记本</a>
+                <a href="{{ url_for('web.search', keyword='台式机') }}" class="cat-link">台式机</a>
+                <a href="{{ url_for('web.search', keyword='显示器') }}" class="cat-link">显示器</a>
+                <a href="{{ url_for('web.search', keyword='键盘') }}" class="cat-link">键盘</a>
+                <a href="{{ url_for('web.search', keyword='鼠标') }}" class="cat-link">鼠标</a>
+            </div>
+            <div class="cat-group">
+                <h3 class="cat-title">家用电器</h3>
+                <a href="{{ url_for('web.search', keyword='电视') }}" class="cat-link">电视</a>
+                <a href="{{ url_for('web.search', keyword='冰箱') }}" class="cat-link">冰箱</a>
+                <a href="{{ url_for('web.search', keyword='洗衣机') }}" class="cat-link">洗衣机</a>
+                <a href="{{ url_for('web.search', keyword='空调') }}" class="cat-link">空调</a>
+            </div>
+            <div class="cat-group">
+                <h3 class="cat-title">游戏娱乐</h3>
+                <a href="{{ url_for('web.search', keyword='PS5') }}" class="cat-link">PlayStation</a>
+                <a href="{{ url_for('web.search', keyword='Switch') }}" class="cat-link">Switch</a>
+                <a href="{{ url_for('web.search', keyword='游戏本') }}" class="cat-link">游戏本</a>
+            </div>
+            <div class="cat-group">
+                <h3 class="cat-title">美妆个护</h3>
+                <a href="{{ url_for('web.search', keyword='面膜') }}" class="cat-link">面膜</a>
+                <a href="{{ url_for('web.search', keyword='口红') }}" class="cat-link">口红</a>
+                <a href="{{ url_for('web.search', keyword='防晒') }}" class="cat-link">防晒</a>
+            </div>
+        </aside>
+
+        <!-- 右侧商品区 -->
+        <div class="home-content">
+            <div class="home-content-header">
+                <h2 class="section-title-left">最新商品</h2>
+                <a href="{{ url_for('web.crawler_manage') }}" class="btn-ghost sm">爬虫中心</a>
+            </div>
+
+            {% if recent_products %}
+            <div class="home-products-grid">
+                {% for p in recent_products %}
+                <a href="{{ url_for('web.product_detail', product_id=p.id, keyword=p.title[:10]) }}" class="home-prod-card">
+                    <div class="home-prod-img">
+                        {% if p.main_image %}
+                        <img src="{{ p.main_image }}" alt="{{ p.title }}" loading="lazy" referrerpolicy="no-referrer">
+                        {% else %}
+                        <div class="home-prod-placeholder">暂无图片</div>
+                        {% endif %}
+                        <span class="plat-pill" style="--pc:{{ platform_colors.get(p.platform, '#666') }}">{{ platform_names.get(p.platform, p.platform) }}</span>
+                    </div>
+                    <div class="home-prod-info">
+                        <h4 class="home-prod-title">{{ p.title[:40] }}{% if p.title|length > 40 %}...{% endif %}</h4>
+                        <div class="home-prod-bottom">
+                            <span class="home-prod-price">&yen;{{ "%.2f"|format(p.price) if p.price else '暂无' }}</span>
+                            {% if p.original_price and p.price and p.original_price > p.price %}
+                            <span class="home-prod-original">&yen;{{ "%.2f"|format(p.original_price) }}</span>
+                            {% endif %}
+                        </div>
+                    </div>
+                </a>
+                {% endfor %}
+            </div>
+            {% else %}
+            <div class="empty-state">
+                <p>暂无商品数据</p>
+                <a href="{{ url_for('web.crawler_manage') }}" class="btn-primary sm">去爬虫中心采集数据</a>
+            </div>
+            {% endif %}
+        </div>
+    </div>
+</section>
+
+<!-- 功能特性 -->
+<section class="features-section">
+    <div class="features-inner">
+        <h2 class="section-title">核心功能</h2>
+        <div class="feature-row">
+            <div class="feat">
+                <div class="feat-icon-wrap feat-icon-1"><span>📈</span></div>
+                <h3>多平台走势</h3>
+                <p>商品详情页双折线图，对比各平台历史价格走势</p>
+            </div>
+            <div class="feat">
+                <div class="feat-icon-wrap feat-icon-2"><span>⚡</span></div>
+                <h3>并行采集</h3>
+                <p>爬虫中心全平台同时跑，进度分块实时可见</p>
+            </div>
+            <div class="feat">
+                <div class="feat-icon-wrap feat-icon-3"><span>🔔</span></div>
+                <h3>订阅涨跌</h3>
+                <p>登录自动对照库内最新价，涨跌状态实时刷新</p>
+            </div>
+            <div class="feat">
+                <div class="feat-icon-wrap feat-icon-4"><span>🎯</span></div>
+                <h3>精准比价</h3>
+                <p>跨平台同款商品智能匹配，最低价高亮标注</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<script>
+// 数字滚动动画
+function animateCounters() {
+    document.querySelectorAll('.stat-num[data-target]').forEach(el => {
+        const target = parseInt(el.dataset.target);
+        const suffix = el.dataset.suffix || '';
+        const duration = 1500;
+        const start = performance.now();
+        function update(now) {
+            const elapsed = now - start;
+            const progress = Math.min(elapsed / duration, 1);
+            const eased = 1 - Math.pow(1 - progress, 3);
+            el.textContent = Math.round(target * eased) + suffix;
+            if (progress < 1) requestAnimationFrame(update);
+        }
+        requestAnimationFrame(update);
+    });
+}
+const statsRow = document.querySelector('.stats-row');
+if (statsRow) {
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                animateCounters();
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.5 });
+    observer.observe(statsRow);
+}
+</script>
+
+{% endblock %}

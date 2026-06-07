@@ -1,0 +1,31 @@
+{
+  "timestamp": "2026-05-23T01:06:34",
+  "aligned_with": "run_chapter6_tests.py crawl_runs",
+  "keyword": "机械键盘",
+  "max_pages": 2,
+  "platform": "taobao",
+  "task_id": 147,
+  "status": "success",
+  "seconds": 46.43,
+  "raw_count": 94,
+  "counts_after_clean": 53,
+  "products_api_total": 51,
+  "avg_sec_per_page": 23.21,
+  "peer_reference_chapter6_2026-05-23": {
+    "jingdong": {
+      "raw": 96,
+      "products_api": 54,
+      "sec": 95.11
+    },
+    "suning": {
+      "raw": 180,
+      "products_api": 44,
+      "sec": 78.9
+    },
+    "pinduoduo": {
+      "raw": 69,
+      "products_api": 65,
+      "sec": 14.19
+    }
+  }
+}

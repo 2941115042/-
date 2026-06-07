@@ -1,0 +1,73 @@
+{% extends "base.html" %}
+{% from '_product_images.html' import product_image_src %}
+{% block title %}搜索 {{ keyword }} · 智比购{% endblock %}
+{% block content %}
+<div class="page-wrap">
+    <nav class="breadcrumb-nav" aria-label="面包屑">
+        <a href="{{ url_for('web.index') }}">首页</a>
+        <span class="bc-sep">›</span>
+        <span class="bc-current">搜索「{{ keyword[:40] }}{% if keyword|length > 40 %}…{% endif %}」</span>
+    </nav>
+    <header class="page-head">
+        <h1>「{{ keyword }}」</h1>
+        <form action="{{ url_for('web.search') }}" method="GET" class="toolbar-form">
+            <div class="search-suggest-wrap toolbar-suggest-wrap">
+                <input type="text" name="keyword" value="{{ keyword }}" class="input-md js-search-suggest"
+                       data-suggest-url="{{ url_for('api.search_suggest') }}" autocomplete="off">
+                <ul class="search-suggest-list" hidden></ul>
+            </div>
+            <select name="platform">
+                <option value="">全部</option>
+                <option value="taobao" {% if platform == 'taobao' %}selected{% endif %}>淘宝</option>
+                <option value="jingdong" {% if platform == 'jingdong' %}selected{% endif %}>京东</option>
+                <option value="pinduoduo" {% if platform == 'pinduoduo' %}selected{% endif %}>拼多多</option>
+                <option value="suning" {% if platform == 'suning' %}selected{% endif %}>苏宁</option>
+            </select>
+            <button type="submit" class="btn-primary">搜索</button>
+            <a href="{{ url_for('web.compare', keyword=keyword) }}" class="btn-ghost">比价看板</a>
+        </form>
+    </header>
+
+    {% if products %}
+    <p class="meta-line">共 <strong>{{ products|length }}</strong> 条；点图进入详情（含跨平台小图）。</p>
+    <div class="products-grid">
+        {% for product in products %}
+        <article class="product-card">
+            <a href="{{ url_for('web.product_detail', product_id=product.id, keyword=keyword) }}" class="product-link">
+                {% set pm = (product.main_image or '')|trim %}
+                {% if pm %}
+                {% set psrc = product_image_src(product) %}
+                {% if psrc %}
+                <img src="{{ psrc }}" alt="" class="product-image" loading="lazy" referrerpolicy="no-referrer"
+                     onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'product-placeholder',textContent:'📦'}));">
+                {% else %}
+                <div class="product-placeholder">📦</div>
+                {% endif %}
+                {% else %}
+                <div class="product-placeholder">📦</div>
+                {% endif %}
+            </a>
+            <div class="product-info">
+                <span class="plat-pill" data-plat="{{ product.platform }}">{{ platform_names[product.platform] }}</span>
+                <a href="{{ url_for('web.product_detail', product_id=product.id, keyword=keyword) }}" class="title-link">
+                    <h3>{{ product.title[:56] }}{% if product.title|length > 56 %}…{% endif %}</h3>
+                </a>
+                <div class="price-row">
+                    {% if product.price is not none and product.price > 0 %}
+                    <span class="price-strong">&yen;{{ "%.2f"|format(product.price) }}</span>
+                    {% else %}
+                    <span class="muted">暂无价格</span>
+                    {% endif %}
+                    {% if product.original_price and product.price and product.original_price > product.price %}
+                    <span class="price-original">&yen;{{ "%.2f"|format(product.original_price) }}</span>
+                    {% endif %}
+                </div>
+            </div>
+        </article>
+        {% endfor %}
+    </div>
+    {% else %}
+    <p class="empty-hint">暂无结果，试试其他关键词。</p>
+    {% endif %}
+</div>
+{% endblock %}

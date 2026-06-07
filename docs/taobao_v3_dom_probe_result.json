@@ -1,0 +1,14 @@
+{
+  "wait_ok": true,
+  "url": "https://s.taobao.com/search?q=%E6%9C%BA%E6%A2%B0%E9%94%AE%E7%9B%98",
+  "title": "淘宝搜索",
+  "checks": {
+    "doubleCard": 0,
+    "contentWrapAdapt": 1,
+    "priceInt": 0,
+    "titleCls": 31,
+    "taobaoItemLink": 0
+  },
+  "body_text_head": "中国大陆\n\n亲，请登录\n免费注册\n网页无障碍\n淘宝网首页\n已买到的宝贝\n我的淘宝\n\n\n购物车\n\n收藏夹\n\n免费开店\n\n千牛卖家中心\n\n帮助中心\n\n搜索\n搜同款\n搜索\n搜同款\n所有宝贝\n天猫\n淘宝\n店铺\n企业购\n发货地\n1\n/100\n综合\n销量\n价格\n加载中...\n桌面版\n联系客服\n购物车\n官方客服\n反馈",
+  "body_html_head": "<body data-spm=\"1\" class=\"lg xl xxl\"><a id=\"ariaTipText\" role=\"pagedescription\" aria-label=\"欢迎进入 淘宝搜索,盲人用户使用操作智能引导，请按快捷键Ctrl+Alt+R；阅读详细操作说明请按快捷键Ctrl+Alt+问号键。\" href=\"javascript:void(0)\"></a><div id=\"J_SiteNav\" class=\"site-nav site-nav-status-logout\"><div class=\"site-nav-bd\" id=\"J_SiteNavBd\" style=\"display: block;\"><ul class=\"site-nav-bd-l\" id=\"J_SiteNavBdL\" data-spm-ab=\"1\"><li class=\"site-nav-menu site-nav-switch site-nav-multi-menu J_MultiMenu \" data-name=\"region\"><div class=\"site-nav-menu-hd\"><span class=\"site-nav-region\">中国大陆</span><span class=\"site-nav-arrow\"><span class=\"site-nav-icon\"></span></span></div><div class=\"site-nav-menu-bd site-nav-menu-list\"><div class=\"site-nav-menu-bd-panel menu-bd-panel\"><ul id=\"J_SiteNavRegionList\" class=\"site-nav-region-list\" role=\"listbox\" aria-expanded=\"true\"><li class=\"site-nav-region-item J_RegionItem\" role=\"option\">中国大陆</li><li class=\"site-nav-region-item J_RegionItem\" role=\"option\">中国香港</li><li class=\"site-nav-region-item J_RegionItem\" role=\"option\">中国台湾</li><li class=\"site-nav-region-item J_RegionItem\" role=\"option\">中国澳门</li><li class=\"site-nav-region-item J_RegionItem\" role=\"option\">韩国</li><li class=\"site-nav-region-item J_RegionItem\" role=\"option\">马来西亚</li><li class=\"site-nav-region-item J_RegionItem\" role=\"option\">澳大利亚</li><li class=\"site-nav-region-item J_RegionItem\" role=\"option\">全球</li><li class=\"site-nav-region-item J_RegionItem\" role=\"option\">新加坡</li><li class=\"site-nav-region-item J_RegionItem\" role=\"option\">新西兰</li><li class=\"site-nav-region-item J_RegionItem\" role=\"option\">加拿大</li><li class=\"site-nav-region-item J_RegionItem\" role=\"option\">日本</li><li class=\"site-nav-region-item J_RegionItem\" role=\"option\">越南</li><li class=\"site-nav-region-item J_RegionItem\" role=\"option\">泰国</li><li class=\"site-nav-region-item J_RegionItem\" role=\"option\">菲律宾</li><li class=\"site-nav-region-item J_RegionItem\" role=\"option\">柬埔寨</li></ul></div></div></li><li class=\"site-nav-menu site-nav-login \" id=\"J_SiteNavLogin\" data-name=\"login"
+}

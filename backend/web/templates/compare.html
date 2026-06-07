@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% from '_product_images.html' import product_image_src %}
+{% block title %}{{ keyword }} 比价 · 智比购{% endblock %}
+{% block content %}
+<div class="page-wrap">
+    <header class="page-head">
+        <h1>{{ keyword }} · 各平台低价</h1>
+        <a href="{{ url_for('web.search', keyword=keyword) }}" class="btn-ghost">返回搜索</a>
+    </header>
+    {% if products %}
+    {% set best = products[0] %}
+    <div class="best-banner">
+        <span>当前样本中最低</span>
+        <strong>¥{{ "%.2f"|format(best.price) }}</strong>
+        <span>{{ platform_names[best.platform] }}</span>
+    </div>
+    <div class="compare-grid">
+        {% for p in products %}
+        <article class="compare-card {% if loop.first %}is-best{% endif %}">
+            {% if loop.first %}<div class="ribbon">LOW</div>{% endif %}
+            <div class="compare-platform" style="background:{{ platform_colors[p.platform] }}">{{ platform_names[p.platform] }}</div>
+            <div class="compare-body">
+                {% if p.main_image %}
+                {% set cimg = product_image_src(p) %}
+                {% if cimg %}
+                <img src="{{ cimg }}" alt="" class="compare-img" loading="lazy" referrerpolicy="no-referrer"
+                     onerror="this.style.display='none';var n=this.nextElementSibling;if(n&&n.hasAttribute('data-img-fallback')){n.hidden=false;}">
+                <p class="compare-img-ph" data-img-fallback hidden>暂无图片</p>
+                {% endif %}
+                {% endif %}
+                <p class="compare-title">{{ p.title[:60] }}{% if p.title|length > 60 %}…{% endif %}</p>
+                <p class="compare-price">¥{{ "%.2f"|format(p.price) }}</p>
+                <div class="compare-actions">
+                    <a href="{{ url_for('web.product_detail', product_id=p.id, keyword=keyword) }}" class="btn-primary sm">详情</a>
+                    <a href="{{ p.product_url }}" target="_blank" rel="noopener" class="btn-ghost sm">购买</a>
+                </div>
+            </div>
+        </article>
+        {% endfor %}
+    </div>
+    {% else %}
+    <p class="empty-hint">无数据</p>
+    {% endif %}
+</div>
+{% endblock %}

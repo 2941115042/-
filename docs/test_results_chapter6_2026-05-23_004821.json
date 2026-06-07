@@ -1,0 +1,1933 @@
+{
+  "timestamp": "2026-05-23T00:55:20",
+  "env": {
+    "backend": "http://127.0.0.1:5000/api/v1",
+    "keyword": "机械键盘",
+    "crawl_pages": 2,
+    "bench_rounds": 5
+  },
+  "accounts": {
+    "test_user": "thesis_c8c0eae0"
+  },
+  "functional_cases": [
+    {
+      "code": "TC-01",
+      "title": "服务健康检查",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "code": "TC-02",
+      "title": "用户注册",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "code": "TC-03",
+      "title": "用户登出",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "code": "TC-04",
+      "title": "用户登录(Session)",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "code": "TC-05",
+      "title": "登录态校验",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "code": "TC-06",
+      "title": "商品搜索",
+      "passed": true,
+      "note": "items=520"
+    },
+    {
+      "code": "TC-07",
+      "title": "商品详情查看",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "code": "TC-08",
+      "title": "价格预测/走势接口",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "code": "TC-09",
+      "title": "价格订阅创建",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "code": "TC-10",
+      "title": "我的订阅查询",
+      "passed": true,
+      "note": "subscriptions=1"
+    },
+    {
+      "code": "TC-11",
+      "title": "数据分析接口",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "code": "TC-Crawl-jingdong",
+      "title": "爬虫任务(jingdong,2页)",
+      "passed": true,
+      "note": "{\"task_id\": 142, \"status\": \"success\", \"seconds\": 95.11, \"raw_count\": 96, \"products_api_total\": 54}"
+    },
+    {
+      "code": "TC-Crawl-suning",
+      "title": "爬虫任务(suning,2页)",
+      "passed": true,
+      "note": "{\"task_id\": 143, \"status\": \"success\", \"seconds\": 78.9, \"raw_count\": 180, \"products_api_total\": 44}"
+    },
+    {
+      "code": "TC-Crawl-pinduoduo",
+      "title": "爬虫任务(pinduoduo,2页)",
+      "passed": true,
+      "note": "{\"task_id\": 144, \"status\": \"success\", \"seconds\": 14.19, \"raw_count\": 69, \"products_api_total\": 65}"
+    },
+    {
+      "code": "TC-Crawl-taobao",
+      "title": "爬虫任务(taobao,2页)",
+      "passed": true,
+      "note": "{\"task_id\": 147, \"status\": \"success\", \"seconds\": 46.43, \"raw_count\": 94, \"products_api_total\": 51, \"supersedes_task_id\": 145}"
+    }
+  ],
+  "functional_passed": 15,
+  "functional_total": 15,
+  "api_benchmark_rounds_ms": {
+    "home": [643.01, 620.95, 555.11, 663.77, 779.88],
+    "search": [212.87, 228.0, 178.04, 158.06, 169.22],
+    "analysis": [2139.09, 2778.42, 2462.33, 2431.57, 2354.59],
+    "tasks_list": [121.2, 73.08, 72.74, 81.94, 65.59],
+    "detail": [371.32, 367.14, 379.24, 384.09, 399.04]
+  },
+  "api_benchmark": [
+    {
+      "target": "home",
+      "n": 5,
+      "avg_ms": 652.54,
+      "min_ms": 555.11,
+      "max_ms": 779.88,
+      "p95_ms": 663.77,
+      "rounds_ms": [643.01, 620.95, 555.11, 663.77, 779.88]
+    },
+    {
+      "target": "search",
+      "n": 5,
+      "avg_ms": 189.24,
+      "min_ms": 158.06,
+      "max_ms": 228.0,
+      "p95_ms": 212.87,
+      "rounds_ms": [212.87, 228.0, 178.04, 158.06, 169.22]
+    },
+    {
+      "target": "analysis",
+      "n": 5,
+      "avg_ms": 2433.2,
+      "min_ms": 2139.09,
+      "max_ms": 2778.42,
+      "p95_ms": 2462.33,
+      "rounds_ms": [2139.09, 2778.42, 2462.33, 2431.57, 2354.59]
+    },
+    {
+      "target": "tasks_list",
+      "n": 5,
+      "avg_ms": 82.91,
+      "min_ms": 65.59,
+      "max_ms": 121.2,
+      "p95_ms": 81.94,
+      "rounds_ms": [121.2, 73.08, 72.74, 81.94, 65.59]
+    },
+    {
+      "target": "detail",
+      "n": 5,
+      "avg_ms": 380.17,
+      "min_ms": 367.14,
+      "max_ms": 399.04,
+      "p95_ms": 384.09,
+      "rounds_ms": [371.32, 367.14, 379.24, 384.09, 399.04]
+    }
+  ],
+  "crawl_runs": {
+    "jingdong": {
+      "platform": "jingdong",
+      "task_id": 142,
+      "status": "success",
+      "seconds": 95.11,
+      "raw_count": 96,
+      "counts_after_clean": 54,
+      "products_api_total": 54,
+      "avg_sec_per_page": 47.55,
+      "error_message": null
+    },
+    "suning": {
+      "platform": "suning",
+      "task_id": 143,
+      "status": "success",
+      "seconds": 78.9,
+      "raw_count": 180,
+      "counts_after_clean": 44,
+      "products_api_total": 44,
+      "avg_sec_per_page": 39.45,
+      "error_message": null
+    },
+    "pinduoduo": {
+      "platform": "pinduoduo",
+      "task_id": 144,
+      "status": "success",
+      "seconds": 14.19,
+      "raw_count": 69,
+      "counts_after_clean": 65,
+      "products_api_total": 65,
+      "avg_sec_per_page": 7.09,
+      "error_message": null
+    },
+    "taobao": {
+      "platform": "taobao",
+      "task_id": 147,
+      "status": "success",
+      "seconds": 46.43,
+      "raw_count": 94,
+      "counts_after_clean": 53,
+      "products_api_total": 51,
+      "avg_sec_per_page": 23.21,
+      "error_message": null,
+      "supersedes_task_id": 145,
+      "aligned_rerun_ref": "docs/test_results_taobao_aligned_2026-05-23_010634.json"
+    },
+    "taobao_initial_run": {
+      "platform": "taobao",
+      "task_id": 145,
+      "status": "success",
+      "seconds": 198.05,
+      "raw_count": 0,
+      "counts_after_clean": 0,
+      "products_api_total": 0,
+      "avg_sec_per_page": 99.03,
+      "error_message": null,
+      "note": "未复用9222登录态，已作废"
+    }
+  },
+  "raw_request_logs": [
+    {
+      "name": "health",
+      "ok": true,
+      "status": 200,
+      "ms": 65.29,
+      "note": ""
+    },
+    {
+      "name": "register",
+      "ok": true,
+      "status": 200,
+      "ms": 443.69,
+      "note": ""
+    },
+    {
+      "name": "logout",
+      "ok": true,
+      "status": 200,
+      "ms": 22.46,
+      "note": ""
+    },
+    {
+      "name": "login",
+      "ok": true,
+      "status": 200,
+      "ms": 296.89,
+      "note": ""
+    },
+    {
+      "name": "auth_me",
+      "ok": true,
+      "status": 200,
+      "ms": 11.74,
+      "note": ""
+    },
+    {
+      "name": "search",
+      "ok": true,
+      "status": 200,
+      "ms": 295.69,
+      "note": ""
+    },
+    {
+      "name": "detail",
+      "ok": true,
+      "status": 200,
+      "ms": 444.28,
+      "note": ""
+    },
+    {
+      "name": "forecast",
+      "ok": true,
+      "status": 200,
+      "ms": 55.76,
+      "note": ""
+    },
+    {
+      "name": "subscribe",
+      "ok": true,
+      "status": 200,
+      "ms": 61.44,
+      "note": ""
+    },
+    {
+      "name": "subs",
+      "ok": true,
+      "status": 200,
+      "ms": 66.94,
+      "note": ""
+    },
+    {
+      "name": "analysis",
+      "ok": true,
+      "status": 200,
+      "ms": 7246.42,
+      "note": ""
+    },
+    {
+      "name": "bench_home",
+      "ok": true,
+      "status": 200,
+      "ms": 643.01,
+      "note": ""
+    },
+    {
+      "name": "bench_home",
+      "ok": true,
+      "status": 200,
+      "ms": 620.95,
+      "note": ""
+    },
+    {
+      "name": "bench_home",
+      "ok": true,
+      "status": 200,
+      "ms": 555.11,
+      "note": ""
+    },
+    {
+      "name": "bench_home",
+      "ok": true,
+      "status": 200,
+      "ms": 663.77,
+      "note": ""
+    },
+    {
+      "name": "bench_home",
+      "ok": true,
+      "status": 200,
+      "ms": 779.88,
+      "note": ""
+    },
+    {
+      "name": "bench_search",
+      "ok": true,
+      "status": 200,
+      "ms": 212.87,
+      "note": ""
+    },
+    {
+      "name": "bench_search",
+      "ok": true,
+      "status": 200,
+      "ms": 228.0,
+      "note": ""
+    },
+    {
+      "name": "bench_search",
+      "ok": true,
+      "status": 200,
+      "ms": 178.04,
+      "note": ""
+    },
+    {
+      "name": "bench_search",
+      "ok": true,
+      "status": 200,
+      "ms": 158.06,
+      "note": ""
+    },
+    {
+      "name": "bench_search",
+      "ok": true,
+      "status": 200,
+      "ms": 169.22,
+      "note": ""
+    },
+    {
+      "name": "bench_analysis",
+      "ok": true,
+      "status": 200,
+      "ms": 2139.09,
+      "note": ""
+    },
+    {
+      "name": "bench_analysis",
+      "ok": true,
+      "status": 200,
+      "ms": 2778.42,
+      "note": ""
+    },
+    {
+      "name": "bench_analysis",
+      "ok": true,
+      "status": 200,
+      "ms": 2462.33,
+      "note": ""
+    },
+    {
+      "name": "bench_analysis",
+      "ok": true,
+      "status": 200,
+      "ms": 2431.57,
+      "note": ""
+    },
+    {
+      "name": "bench_analysis",
+      "ok": true,
+      "status": 200,
+      "ms": 2354.59,
+      "note": ""
+    },
+    {
+      "name": "bench_tasks_list",
+      "ok": true,
+      "status": 200,
+      "ms": 121.2,
+      "note": ""
+    },
+    {
+      "name": "bench_tasks_list",
+      "ok": true,
+      "status": 200,
+      "ms": 73.08,
+      "note": ""
+    },
+    {
+      "name": "bench_tasks_list",
+      "ok": true,
+      "status": 200,
+      "ms": 72.74,
+      "note": ""
+    },
+    {
+      "name": "bench_tasks_list",
+      "ok": true,
+      "status": 200,
+      "ms": 81.94,
+      "note": ""
+    },
+    {
+      "name": "bench_tasks_list",
+      "ok": true,
+      "status": 200,
+      "ms": 65.59,
+      "note": ""
+    },
+    {
+      "name": "bench_detail",
+      "ok": true,
+      "status": 200,
+      "ms": 371.32,
+      "note": ""
+    },
+    {
+      "name": "bench_detail",
+      "ok": true,
+      "status": 200,
+      "ms": 367.14,
+      "note": ""
+    },
+    {
+      "name": "bench_detail",
+      "ok": true,
+      "status": 200,
+      "ms": 379.24,
+      "note": ""
+    },
+    {
+      "name": "bench_detail",
+      "ok": true,
+      "status": 200,
+      "ms": 384.09,
+      "note": ""
+    },
+    {
+      "name": "bench_detail",
+      "ok": true,
+      "status": 200,
+      "ms": 399.04,
+      "note": ""
+    },
+    {
+      "name": "crawl_create_jingdong",
+      "ok": true,
+      "status": 202,
+      "ms": 57.4,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_jingdong_0",
+      "ok": true,
+      "status": 200,
+      "ms": 27.81,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_jingdong_1",
+      "ok": true,
+      "status": 200,
+      "ms": 11.05,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_jingdong_2",
+      "ok": true,
+      "status": 200,
+      "ms": 6.35,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_jingdong_3",
+      "ok": true,
+      "status": 200,
+      "ms": 31.78,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_jingdong_4",
+      "ok": true,
+      "status": 200,
+      "ms": 34.33,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_jingdong_5",
+      "ok": true,
+      "status": 200,
+      "ms": 20.72,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_jingdong_6",
+      "ok": true,
+      "status": 200,
+      "ms": 18.5,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_jingdong_7",
+      "ok": true,
+      "status": 200,
+      "ms": 37.09,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_jingdong_8",
+      "ok": true,
+      "status": 200,
+      "ms": 21.56,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_jingdong_9",
+      "ok": true,
+      "status": 200,
+      "ms": 27.06,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_jingdong_10",
+      "ok": true,
+      "status": 200,
+      "ms": 22.83,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_jingdong_11",
+      "ok": true,
+      "status": 200,
+      "ms": 5.43,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_jingdong_12",
+      "ok": true,
+      "status": 200,
+      "ms": 31.56,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_jingdong_13",
+      "ok": true,
+      "status": 200,
+      "ms": 11.14,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_jingdong_14",
+      "ok": true,
+      "status": 200,
+      "ms": 18.06,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_jingdong_15",
+      "ok": true,
+      "status": 200,
+      "ms": 16.87,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_jingdong_16",
+      "ok": true,
+      "status": 200,
+      "ms": 25.81,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_jingdong_17",
+      "ok": true,
+      "status": 200,
+      "ms": 12.43,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_jingdong_18",
+      "ok": true,
+      "status": 200,
+      "ms": 21.7,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_jingdong_19",
+      "ok": true,
+      "status": 200,
+      "ms": 31.47,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_jingdong_20",
+      "ok": true,
+      "status": 200,
+      "ms": 9.26,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_jingdong_21",
+      "ok": true,
+      "status": 200,
+      "ms": 24.3,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_jingdong_22",
+      "ok": true,
+      "status": 200,
+      "ms": 6.07,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_jingdong_23",
+      "ok": true,
+      "status": 200,
+      "ms": 10.4,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_jingdong_24",
+      "ok": true,
+      "status": 200,
+      "ms": 24.03,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_jingdong_25",
+      "ok": true,
+      "status": 200,
+      "ms": 19.75,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_jingdong_26",
+      "ok": true,
+      "status": 200,
+      "ms": 7.27,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_jingdong_27",
+      "ok": true,
+      "status": 200,
+      "ms": 34.81,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_jingdong_28",
+      "ok": true,
+      "status": 200,
+      "ms": 28.16,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_jingdong_29",
+      "ok": true,
+      "status": 200,
+      "ms": 35.88,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_jingdong_30",
+      "ok": true,
+      "status": 200,
+      "ms": 36.23,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_jingdong_31",
+      "ok": true,
+      "status": 200,
+      "ms": 22.59,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_jingdong_32",
+      "ok": true,
+      "status": 200,
+      "ms": 20.12,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_jingdong_33",
+      "ok": true,
+      "status": 200,
+      "ms": 29.8,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_jingdong_34",
+      "ok": true,
+      "status": 200,
+      "ms": 26.33,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_jingdong_35",
+      "ok": true,
+      "status": 200,
+      "ms": 19.87,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_jingdong_36",
+      "ok": true,
+      "status": 200,
+      "ms": 36.66,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_jingdong_37",
+      "ok": true,
+      "status": 200,
+      "ms": 33.3,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_jingdong_38",
+      "ok": true,
+      "status": 200,
+      "ms": 35.01,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_jingdong_39",
+      "ok": true,
+      "status": 200,
+      "ms": 22.77,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_jingdong_40",
+      "ok": true,
+      "status": 200,
+      "ms": 32.83,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_jingdong_41",
+      "ok": true,
+      "status": 200,
+      "ms": 22.22,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_jingdong_42",
+      "ok": true,
+      "status": 200,
+      "ms": 22.29,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_jingdong_43",
+      "ok": true,
+      "status": 200,
+      "ms": 19.79,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_jingdong_44",
+      "ok": true,
+      "status": 200,
+      "ms": 21.96,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_jingdong_45",
+      "ok": true,
+      "status": 200,
+      "ms": 18.48,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_jingdong_46",
+      "ok": true,
+      "status": 200,
+      "ms": 10.4,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_jingdong_47",
+      "ok": true,
+      "status": 200,
+      "ms": 21.92,
+      "note": ""
+    },
+    {
+      "name": "crawl_products_jingdong",
+      "ok": true,
+      "status": 200,
+      "ms": 42.14,
+      "note": ""
+    },
+    {
+      "name": "crawl_create_suning",
+      "ok": true,
+      "status": 202,
+      "ms": 97.01,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_suning_0",
+      "ok": true,
+      "status": 200,
+      "ms": 25.67,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_suning_1",
+      "ok": true,
+      "status": 200,
+      "ms": 7.54,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_suning_2",
+      "ok": true,
+      "status": 200,
+      "ms": 17.87,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_suning_3",
+      "ok": true,
+      "status": 200,
+      "ms": 24.13,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_suning_4",
+      "ok": true,
+      "status": 200,
+      "ms": 27.63,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_suning_5",
+      "ok": true,
+      "status": 200,
+      "ms": 17.71,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_suning_6",
+      "ok": true,
+      "status": 200,
+      "ms": 10.78,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_suning_7",
+      "ok": true,
+      "status": 200,
+      "ms": 26.73,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_suning_8",
+      "ok": true,
+      "status": 200,
+      "ms": 32.02,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_suning_9",
+      "ok": true,
+      "status": 200,
+      "ms": 32.26,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_suning_10",
+      "ok": true,
+      "status": 200,
+      "ms": 33.92,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_suning_11",
+      "ok": true,
+      "status": 200,
+      "ms": 30.13,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_suning_12",
+      "ok": true,
+      "status": 200,
+      "ms": 27.8,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_suning_13",
+      "ok": true,
+      "status": 200,
+      "ms": 30.74,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_suning_14",
+      "ok": true,
+      "status": 200,
+      "ms": 9.94,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_suning_15",
+      "ok": true,
+      "status": 200,
+      "ms": 19.65,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_suning_16",
+      "ok": true,
+      "status": 200,
+      "ms": 32.85,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_suning_17",
+      "ok": true,
+      "status": 200,
+      "ms": 16.58,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_suning_18",
+      "ok": true,
+      "status": 200,
+      "ms": 25.48,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_suning_19",
+      "ok": true,
+      "status": 200,
+      "ms": 32.31,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_suning_20",
+      "ok": true,
+      "status": 200,
+      "ms": 19.45,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_suning_21",
+      "ok": true,
+      "status": 200,
+      "ms": 12.29,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_suning_22",
+      "ok": true,
+      "status": 200,
+      "ms": 13.81,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_suning_23",
+      "ok": true,
+      "status": 200,
+      "ms": 29.44,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_suning_24",
+      "ok": true,
+      "status": 200,
+      "ms": 29.92,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_suning_25",
+      "ok": true,
+      "status": 200,
+      "ms": 33.18,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_suning_26",
+      "ok": true,
+      "status": 200,
+      "ms": 20.34,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_suning_27",
+      "ok": true,
+      "status": 200,
+      "ms": 21.04,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_suning_28",
+      "ok": true,
+      "status": 200,
+      "ms": 18.56,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_suning_29",
+      "ok": true,
+      "status": 200,
+      "ms": 24.07,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_suning_30",
+      "ok": true,
+      "status": 200,
+      "ms": 28.67,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_suning_31",
+      "ok": true,
+      "status": 200,
+      "ms": 25.23,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_suning_32",
+      "ok": true,
+      "status": 200,
+      "ms": 10.35,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_suning_33",
+      "ok": true,
+      "status": 200,
+      "ms": 19.42,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_suning_34",
+      "ok": true,
+      "status": 200,
+      "ms": 8.44,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_suning_35",
+      "ok": true,
+      "status": 200,
+      "ms": 20.44,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_suning_36",
+      "ok": true,
+      "status": 200,
+      "ms": 9.32,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_suning_37",
+      "ok": true,
+      "status": 200,
+      "ms": 20.83,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_suning_38",
+      "ok": true,
+      "status": 200,
+      "ms": 9.17,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_suning_39",
+      "ok": true,
+      "status": 200,
+      "ms": 21.29,
+      "note": ""
+    },
+    {
+      "name": "crawl_products_suning",
+      "ok": true,
+      "status": 200,
+      "ms": 54.73,
+      "note": ""
+    },
+    {
+      "name": "crawl_create_pinduoduo",
+      "ok": true,
+      "status": 202,
+      "ms": 88.75,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_pinduoduo_0",
+      "ok": true,
+      "status": 200,
+      "ms": 30.21,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_pinduoduo_1",
+      "ok": true,
+      "status": 200,
+      "ms": 33.35,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_pinduoduo_2",
+      "ok": true,
+      "status": 200,
+      "ms": 21.66,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_pinduoduo_3",
+      "ok": true,
+      "status": 200,
+      "ms": 30.57,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_pinduoduo_4",
+      "ok": true,
+      "status": 200,
+      "ms": 7.66,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_pinduoduo_5",
+      "ok": true,
+      "status": 200,
+      "ms": 7.94,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_pinduoduo_6",
+      "ok": true,
+      "status": 200,
+      "ms": 24.81,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_pinduoduo_7",
+      "ok": true,
+      "status": 200,
+      "ms": 28.55,
+      "note": ""
+    },
+    {
+      "name": "crawl_products_pinduoduo",
+      "ok": true,
+      "status": 200,
+      "ms": 37.53,
+      "note": ""
+    },
+    {
+      "name": "crawl_create_taobao",
+      "ok": true,
+      "status": 202,
+      "ms": 62.03,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_0",
+      "ok": true,
+      "status": 200,
+      "ms": 6.49,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_1",
+      "ok": true,
+      "status": 200,
+      "ms": 7.67,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_2",
+      "ok": true,
+      "status": 200,
+      "ms": 8.91,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_3",
+      "ok": true,
+      "status": 200,
+      "ms": 22.36,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_4",
+      "ok": true,
+      "status": 200,
+      "ms": 24.57,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_5",
+      "ok": true,
+      "status": 200,
+      "ms": 25.29,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_6",
+      "ok": true,
+      "status": 200,
+      "ms": 21.26,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_7",
+      "ok": true,
+      "status": 200,
+      "ms": 18.84,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_8",
+      "ok": true,
+      "status": 200,
+      "ms": 27.47,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_9",
+      "ok": true,
+      "status": 200,
+      "ms": 17.23,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_10",
+      "ok": true,
+      "status": 200,
+      "ms": 26.08,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_11",
+      "ok": true,
+      "status": 200,
+      "ms": 6.03,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_12",
+      "ok": true,
+      "status": 200,
+      "ms": 23.08,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_13",
+      "ok": true,
+      "status": 200,
+      "ms": 30.85,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_14",
+      "ok": true,
+      "status": 200,
+      "ms": 7.67,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_15",
+      "ok": true,
+      "status": 200,
+      "ms": 22.78,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_16",
+      "ok": true,
+      "status": 200,
+      "ms": 9.7,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_17",
+      "ok": true,
+      "status": 200,
+      "ms": 21.56,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_18",
+      "ok": true,
+      "status": 200,
+      "ms": 29.78,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_19",
+      "ok": true,
+      "status": 200,
+      "ms": 26.99,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_20",
+      "ok": true,
+      "status": 200,
+      "ms": 27.54,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_21",
+      "ok": true,
+      "status": 200,
+      "ms": 30.61,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_22",
+      "ok": true,
+      "status": 200,
+      "ms": 5.89,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_23",
+      "ok": true,
+      "status": 200,
+      "ms": 20.3,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_24",
+      "ok": true,
+      "status": 200,
+      "ms": 10.06,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_25",
+      "ok": true,
+      "status": 200,
+      "ms": 9.11,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_26",
+      "ok": true,
+      "status": 200,
+      "ms": 19.99,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_27",
+      "ok": true,
+      "status": 200,
+      "ms": 18.83,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_28",
+      "ok": true,
+      "status": 200,
+      "ms": 9.73,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_29",
+      "ok": true,
+      "status": 200,
+      "ms": 24.5,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_30",
+      "ok": true,
+      "status": 200,
+      "ms": 35.48,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_31",
+      "ok": true,
+      "status": 200,
+      "ms": 30.82,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_32",
+      "ok": true,
+      "status": 200,
+      "ms": 9.11,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_33",
+      "ok": true,
+      "status": 200,
+      "ms": 22.11,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_34",
+      "ok": true,
+      "status": 200,
+      "ms": 32.82,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_35",
+      "ok": true,
+      "status": 200,
+      "ms": 25.12,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_36",
+      "ok": true,
+      "status": 200,
+      "ms": 24.47,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_37",
+      "ok": true,
+      "status": 200,
+      "ms": 24.22,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_38",
+      "ok": true,
+      "status": 200,
+      "ms": 9.73,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_39",
+      "ok": true,
+      "status": 200,
+      "ms": 30.27,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_40",
+      "ok": true,
+      "status": 200,
+      "ms": 18.77,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_41",
+      "ok": true,
+      "status": 200,
+      "ms": 20.76,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_42",
+      "ok": true,
+      "status": 200,
+      "ms": 33.17,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_43",
+      "ok": true,
+      "status": 200,
+      "ms": 7.04,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_44",
+      "ok": true,
+      "status": 200,
+      "ms": 28.84,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_45",
+      "ok": true,
+      "status": 200,
+      "ms": 32.15,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_46",
+      "ok": true,
+      "status": 200,
+      "ms": 19.36,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_47",
+      "ok": true,
+      "status": 200,
+      "ms": 6.3,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_48",
+      "ok": true,
+      "status": 200,
+      "ms": 22.61,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_49",
+      "ok": true,
+      "status": 200,
+      "ms": 23.99,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_50",
+      "ok": true,
+      "status": 200,
+      "ms": 18.39,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_51",
+      "ok": true,
+      "status": 200,
+      "ms": 26.04,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_52",
+      "ok": true,
+      "status": 200,
+      "ms": 25.1,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_53",
+      "ok": true,
+      "status": 200,
+      "ms": 18.99,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_54",
+      "ok": true,
+      "status": 200,
+      "ms": 30.31,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_55",
+      "ok": true,
+      "status": 200,
+      "ms": 30.96,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_56",
+      "ok": true,
+      "status": 200,
+      "ms": 7.49,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_57",
+      "ok": true,
+      "status": 200,
+      "ms": 26.95,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_58",
+      "ok": true,
+      "status": 200,
+      "ms": 19.91,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_59",
+      "ok": true,
+      "status": 200,
+      "ms": 19.97,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_60",
+      "ok": true,
+      "status": 200,
+      "ms": 8.82,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_61",
+      "ok": true,
+      "status": 200,
+      "ms": 9.74,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_62",
+      "ok": true,
+      "status": 200,
+      "ms": 20.82,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_63",
+      "ok": true,
+      "status": 200,
+      "ms": 17.0,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_64",
+      "ok": true,
+      "status": 200,
+      "ms": 12.13,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_65",
+      "ok": true,
+      "status": 200,
+      "ms": 9.55,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_66",
+      "ok": true,
+      "status": 200,
+      "ms": 60.75,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_67",
+      "ok": true,
+      "status": 200,
+      "ms": 29.18,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_68",
+      "ok": true,
+      "status": 200,
+      "ms": 24.51,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_69",
+      "ok": true,
+      "status": 200,
+      "ms": 23.39,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_70",
+      "ok": true,
+      "status": 200,
+      "ms": 18.0,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_71",
+      "ok": true,
+      "status": 200,
+      "ms": 8.89,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_72",
+      "ok": true,
+      "status": 200,
+      "ms": 25.28,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_73",
+      "ok": true,
+      "status": 200,
+      "ms": 32.46,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_74",
+      "ok": true,
+      "status": 200,
+      "ms": 23.0,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_75",
+      "ok": true,
+      "status": 200,
+      "ms": 30.14,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_76",
+      "ok": true,
+      "status": 200,
+      "ms": 9.21,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_77",
+      "ok": true,
+      "status": 200,
+      "ms": 11.03,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_78",
+      "ok": true,
+      "status": 200,
+      "ms": 31.34,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_79",
+      "ok": true,
+      "status": 200,
+      "ms": 29.38,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_80",
+      "ok": true,
+      "status": 200,
+      "ms": 22.67,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_81",
+      "ok": true,
+      "status": 200,
+      "ms": 18.66,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_82",
+      "ok": true,
+      "status": 200,
+      "ms": 22.32,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_83",
+      "ok": true,
+      "status": 200,
+      "ms": 8.42,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_84",
+      "ok": true,
+      "status": 200,
+      "ms": 10.18,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_85",
+      "ok": true,
+      "status": 200,
+      "ms": 5.78,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_86",
+      "ok": true,
+      "status": 200,
+      "ms": 9.75,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_87",
+      "ok": true,
+      "status": 200,
+      "ms": 21.09,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_88",
+      "ok": true,
+      "status": 200,
+      "ms": 26.05,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_89",
+      "ok": true,
+      "status": 200,
+      "ms": 6.66,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_90",
+      "ok": true,
+      "status": 200,
+      "ms": 19.24,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_91",
+      "ok": true,
+      "status": 200,
+      "ms": 26.17,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_92",
+      "ok": true,
+      "status": 200,
+      "ms": 19.73,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_93",
+      "ok": true,
+      "status": 200,
+      "ms": 6.5,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_94",
+      "ok": true,
+      "status": 200,
+      "ms": 9.02,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_95",
+      "ok": true,
+      "status": 200,
+      "ms": 8.4,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_96",
+      "ok": true,
+      "status": 200,
+      "ms": 23.7,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_97",
+      "ok": true,
+      "status": 200,
+      "ms": 33.87,
+      "note": ""
+    },
+    {
+      "name": "crawl_poll_taobao_98",
+      "ok": true,
+      "status": 200,
+      "ms": 30.59,
+      "note": ""
+    },
+    {
+      "name": "crawl_products_taobao",
+      "ok": true,
+      "status": 200,
+      "ms": 31.56,
+      "note": ""
+    }
+  ],
+  "compare_with": "test_results_real_2026-05-15.json",
+  "compare_benchmark_delta": [
+    {
+      "target": "home",
+      "old_avg_ms": 576.19,
+      "new_avg_ms": 652.54,
+      "delta_ms": 76.35,
+      "delta_pct": 13.3
+    },
+    {
+      "target": "search",
+      "old_avg_ms": 95.28,
+      "new_avg_ms": 189.24,
+      "delta_ms": 93.96,
+      "delta_pct": 98.6
+    },
+    {
+      "target": "analysis",
+      "old_avg_ms": 2231.34,
+      "new_avg_ms": 2433.2,
+      "delta_ms": 201.86,
+      "delta_pct": 9.0
+    },
+    {
+      "target": "tasks_list",
+      "old_avg_ms": 93.62,
+      "new_avg_ms": 82.91,
+      "delta_ms": -10.71,
+      "delta_pct": -11.4
+    },
+    {
+      "target": "detail",
+      "old_avg_ms": 376.17,
+      "new_avg_ms": 380.17,
+      "delta_ms": 4.0,
+      "delta_pct": 1.1
+    }
+  ]
+}

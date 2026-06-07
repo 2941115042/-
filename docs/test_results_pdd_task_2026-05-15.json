@@ -1,0 +1,1374 @@
+{
+  "task_id": 115,
+  "status": "success",
+  "elapsed_sec": 14.11,
+  "result_summary": {
+    "counts": {
+      "pinduoduo": 69
+    },
+    "discarded_count": 3,
+    "discarded_reasons": {
+      "价格高 ¥1.00": 3
+    },
+    "discarded_sample": [
+      {
+        "price": 29.9,
+        "reason": "价格高 ¥1.00",
+        "title": "狼蛛S3005机械手感键盘混光有线炫酷发光办公必备 笔记本台式通用"
+      },
+      {
+        "price": 29.9,
+        "reason": "价格高 ¥1.00",
+        "title": "狼蛛S3005机械手感键盘混光有线炫酷发光办公必备 笔记本台式通用"
+      },
+      {
+        "price": 29.9,
+        "reason": "价格高 ¥1.00",
+        "title": "狼蛛S3005机械手感键盘混光有线炫酷发光办公必备 笔记本台式通用"
+      }
+    ],
+    "ingested_by_platform": {
+      "pinduoduo": [
+        {
+          "id": 13416,
+          "main_image": "https://img.pddpic.com/mms-material-img/2025-02-14/77dfb3b1-9ab9-4365-bb8b-19aa9f83e104.jpeg.a.jpeg",
+          "platform": "pinduoduo",
+          "price": 28.9,
+          "product_url": "https://p.pinduoduo.com/IO43CZZ9?sc=EFAC",
+          "title": "狼蛛S3005机械手感键盘混光有线炫酷发光办公必备 笔记本台式通用"
+        },
+        {
+          "id": 13381,
+          "main_image": "https://img.pddpic.com/mms-material-img/2025-07-29/0864f664-a775-4913-99a4-c673b0f7fd38.jpeg",
+          "platform": "pinduoduo",
+          "price": 66.32,
+          "product_url": "https://p.pinduoduo.com/VJP37OUr?sc=EFAC",
+          "title": "AOC GK410机械键盘有线鼠标青轴茶轴红轴游戏办公电脑键鼠套装"
+        },
+        {
+          "id": 13382,
+          "main_image": "https://img.pddpic.com/mms-material-img/2024-12-16/5584d9ab-371a-4534-a19c-8b6149abb59b.png",
+          "platform": "pinduoduo",
+          "price": 59.0,
+          "product_url": "https://p.pinduoduo.com/vyF3NUwR?sc=EFAC",
+          "title": "锐蚁F61有线背光机械键盘便携小键盘电脑游戏办公外设混光茶红轴"
+        },
+        {
+          "id": 13383,
+          "main_image": "https://img.pddpic.com/mms-material-img/2023-02-26/e3667f60-42fe-429b-a653-d7cd10f7ff71.jpeg",
+          "platform": "pinduoduo",
+          "price": 35.9,
+          "product_url": "https://p.pinduoduo.com/SY13JMJp?sc=EFAC",
+          "title": "银雕 K500 键盘鼠标套装 轻音有线电脑游戏办公机械手感电竞外设"
+        },
+        {
+          "id": 13384,
+          "main_image": "https://img.pddpic.com/mms-goods-image/2026-04-14/513a1c56-b70b-4512-8313-5d62737ee6f2.jpeg.a.jpeg",
+          "platform": "pinduoduo",
+          "price": 39.0,
+          "product_url": "https://p.pinduoduo.com/6Lp3KztA?sc=EFAC",
+          "title": "复客狮61蝴蝶侧刻有线背光机械键盘便携电脑游戏办公外设混光红轴"
+        },
+        {
+          "id": 13385,
+          "main_image": "https://img.pddpic.com/mms-material-img/2025-06-24/4d14a4d9-a994-43ef-9d26-9a91ba6c9ff3.jpeg.a.jpeg",
+          "platform": "pinduoduo",
+          "price": 29.9,
+          "product_url": "https://p.pinduoduo.com/nbf3EZTf?sc=EFAC",
+          "title": "狼蛛S3005有线键鼠套装商务办公轻音键鼠游戏usb笔记本台式通用"
+        },
+        {
+          "id": 13386,
+          "main_image": "https://img.pddpic.com/mms-material-img/2025-12-24/cc55b84a-cdf7-46df-bb16-dfa8be3bc089.jpeg.a.jpeg",
+          "platform": "pinduoduo",
+          "price": 29.9,
+          "product_url": "https://p.pinduoduo.com/sKv3kI4j?sc=EFAC",
+          "title": "狼蛛机械手感键盘有线发光USB办公笔记本游戏台式通用键鼠套装"
+        },
+        {
+          "id": 13387,
+          "main_image": "https://img.pddpic.com/mms-goods-image/2026-04-22/5c9fff95-5a5d-4261-a2dd-6af3624acb48.jpeg",
+          "platform": "pinduoduo",
+          "price": 77.41,
+          "product_url": "https://p.pinduoduo.com/DzB3RKxe?sc=EFAC",
+          "title": "狼蛛S2022机械键盘鼠标耳机三件套有线发光游戏办公键鼠套装青轴"
+        },
+        {
+          "id": 13388,
+          "main_image": "https://img.pddpic.com/mms-material-img/2025-05-16/2afacb73-9f4d-4685-b4d0-c82cd71793bc.jpeg",
+          "platform": "pinduoduo",
+          "price": 138.9,
+          "product_url": "https://p.pinduoduo.com/djc3gyan?sc=EFAC",
+          "title": "狼蛛F2068pro等高线机械键盘有线热插拔侧刻渐变电竞游戏办公通用"
+        },
+        {
+          "id": 13389,
+          "main_image": "https://img.pddpic.com/mms-material-img/2025-10-23/f9269adb-b082-4aa0-a9b0-6b2dc6184c8f.png.a.jpeg",
+          "platform": "pinduoduo",
+          "price": 29.9,
+          "product_url": "https://p.pinduoduo.com/iSg3g6F5?sc=EFAC",
+          "title": "狼蛛机械手感键盘有线轻音键鼠套装炫酷发光USB笔记本台式通用"
+        },
+        {
+          "id": 13390,
+          "main_image": "https://img.pddpic.com/mms-material-img/2025-05-09/95cfd41a-9d88-4e19-891f-b28b89652433.jpeg.a.jpeg",
+          "platform": "pinduoduo",
+          "price": 24.0,
+          "product_url": "https://p.pinduoduo.com/iQH3BLLx?sc=EFAC",
+          "title": "机械手感游戏背光电竞办公US外设蓝白双拼白光有线键盘鼠标套装"
+        },
+        {
+          "id": 13391,
+          "main_image": "https://img.pddpic.com/mms-material-img/2025-04-21/e66a5c4c-4947-43f5-b6a4-bed330d36d70.jpeg",
+          "platform": "pinduoduo",
+          "price": 39.9,
+          "product_url": "https://p.pinduoduo.com/AAG3ZmhQ?sc=EFAC",
+          "title": "机械手感金属键盘鼠标耳机套装有线台式电脑电竞游戏办公专用外设"
+        },
+        {
+          "id": 13392,
+          "main_image": "https://img.pddpic.com/mms-goods-image/2026-04-16/0c2d0aea-9b4e-428b-a391-75e75cded6f0.jpeg.a.jpeg",
+          "platform": "pinduoduo",
+          "price": 59.0,
+          "product_url": "https://p.pinduoduo.com/Ao53JKyi?sc=EFAC",
+          "title": "C104青轴机械键盘有线红轴茶轴游戏办公财务台式笔记本电脑通用"
+        },
+        {
+          "id": 13393,
+          "main_image": "https://img.pddpic.com/mms-material-img/2025-01-04/84e02bf8-9fbe-43d4-b766-ba6db783bcdf.jpeg",
+          "platform": "pinduoduo",
+          "price": 32.83,
+          "product_url": "https://p.pinduoduo.com/oT13kVqj?sc=EFAC",
+          "title": "机械手感有线键盘鼠标耳机两件套电竞游戏笔记本电脑通用键鼠套装"
+        },
+        {
+          "id": 13394,
+          "main_image": "https://img.pddpic.com/mms-material-img/2025-09-05/42476464-d452-422b-9b39-eb9a81ce4826.jpeg",
+          "platform": "pinduoduo",
+          "price": 21.2,
+          "product_url": "https://p.pinduoduo.com/dR33ZN4J?sc=EFAC",
+          "title": "有线机械手感静音键盘鼠标套装电脑笔记本通用游戏电竞外设两件套"
+        },
+        {
+          "id": 13395,
+          "main_image": "https://img.pddpic.com/mms-goods-image/2025-09-09/d633e6d8-fb97-48b6-acbd-0030a83c6186.jpeg.a.jpeg",
+          "platform": "pinduoduo",
+          "price": 69.0,
+          "product_url": "https://p.pinduoduo.com/6dx3kbV4?sc=EFAC",
+          "title": "锐蚁F87机械键盘有线87键电竞办公游戏黑莓侧刻电脑键盘茶轴红轴"
+        },
+        {
+          "id": 13396,
+          "main_image": "https://img.pddpic.com/mms-goods-image/2026-04-11/7f4d559a-fa26-479e-8c40-e5878ff6f2dd.png.a.jpeg",
+          "platform": "pinduoduo",
+          "price": 53.74,
+          "product_url": "https://p.pinduoduo.com/DXV3LTg2?sc=EFAC",
+          "title": "全键热插拔68键机械键盘电竞游戏青红茶黄轴小型便携静音办公清仓"
+        },
+        {
+          "id": 13397,
+          "main_image": "https://img.pddpic.com/mms-material-img/2024-06-15/e4659252-7600-47f3-9bf4-68aec16a7f3b.jpeg",
+          "platform": "pinduoduo",
+          "price": 68.0,
+          "product_url": "https://p.pinduoduo.com/STv3k2TU?sc=EFAC",
+          "title": "狼途98键静音键盘鼠标套装有线机械手感女生办公游戏通用发光RGB"
+        },
+        {
+          "id": 13398,
+          "main_image": "https://img.pddpic.com/mms-material-img/2024-08-14/3eb9ac54-4582-446d-b9d9-4b8e390a7be3.jpeg.a.jpeg",
+          "platform": "pinduoduo",
+          "price": 58.0,
+          "product_url": "https://p.pinduoduo.com/AoJ3JKy9?sc=EFAC",
+          "title": "AOC GK168机械手感键盘有线静音背光电竞游戏办公鼠标电脑87键"
+        },
+        {
+          "id": 13399,
+          "main_image": "https://img.pddpic.com/mms-material-img/2026-03-09/3c2fd4d2-06ff-48ec-900e-5422197fa487.jpeg",
+          "platform": "pinduoduo",
+          "price": 25.1,
+          "product_url": "https://p.pinduoduo.com/DKf3htVe?sc=EFAC",
+          "title": "蝰蛇键盘KM100有线键盘鼠标套装键鼠机械手感USB办公电脑笔记本"
+        },
+        {
+          "id": 13400,
+          "main_image": "https://img.pddpic.com/mms-material-img/2021-07-23/d496a499-2030-4f0a-8c7f-f6c3e8340d76.jpeg.a.jpeg",
+          "platform": "pinduoduo",
+          "price": 56.98,
+          "product_url": "https://p.pinduoduo.com/SjR3L3ix?sc=EFAC",
+          "title": "狼途L1静音键盘鼠标套装有线发光电脑办公通用双色注塑不掉色键帽"
+        },
+        {
+          "id": 13401,
+          "main_image": "https://img.pddpic.com/mms-goods-image/2026-03-05/a89f394e-c2c6-4f9d-bb43-b7850096b41c.jpeg",
+          "platform": "pinduoduo",
+          "price": 28.96,
+          "product_url": "https://p.pinduoduo.com/2LO3zwvR?sc=EFAC",
+          "title": "AOC KM100高颜值键盘鼠标两件套有线耳机USB办公台式电脑键鼠套装"
+        },
+        {
+          "id": 13402,
+          "main_image": "https://img.pddpic.com/mms-material-img/2025-08-21/789ff8cf-bc5c-46b6-b856-e88ee5823092.jpeg.a.jpeg",
+          "platform": "pinduoduo",
+          "price": 14.86,
+          "product_url": "https://p.pinduoduo.com/fgT3NM8f?sc=EFAC",
+          "title": "朋克机械手感键盘鼠标套装有线电脑游戏电竞办公专用静音三件套"
+        },
+        {
+          "id": 13403,
+          "main_image": "https://img.pddpic.com/garner-api-open/f0674de4bf5c413ea2f94fbd00560a7a.jpg",
+          "platform": "pinduoduo",
+          "price": 47.8,
+          "product_url": "https://p.pinduoduo.com/dxU35NYF?sc=EFAC",
+          "title": "狼蛛F3061迷你机械手感小键盘61键有线电竞RGB台式笔记本电脑便携"
+        },
+        {
+          "id": 13404,
+          "main_image": "https://img.pddpic.com/mms-material-img/2026-03-27/09414031-cf32-4282-b165-95b98a776f35.jpeg.a.jpeg",
+          "platform": "pinduoduo",
+          "price": 39.0,
+          "product_url": "https://p.pinduoduo.com/QaW3RU1w?sc=EFAC",
+          "title": "复客狮F61闪电有线透光机械键盘电脑游戏办公外设60键青轴红轴"
+        },
+        {
+          "id": 13405,
+          "main_image": "https://img.pddpic.com/mms-material-img/2023-11-25/bd659e10-7fbc-46ab-9459-c6c83320cc77.jpeg",
+          "platform": "pinduoduo",
+          "price": 56.98,
+          "product_url": "https://p.pinduoduo.com/9ao3NVoC?sc=EFAC",
+          "title": "LT820键盘超静音机械手感有线发光电脑平板女生办公键鼠套装无线"
+        },
+        {
+          "id": 13406,
+          "main_image": "https://img.pddpic.com/mms-goods-image/2025-09-09/7335a343-afe1-4166-8164-b7463b26bafe.jpeg.a.jpeg",
+          "platform": "pinduoduo",
+          "price": 69.0,
+          "product_url": "https://p.pinduoduo.com/2rX3pK88?sc=EFAC",
+          "title": "锐蚁F87机械键盘有线87键电竞游戏办公侧刻电脑键盘茶轴红轴青轴"
+        },
+        {
+          "id": 13407,
+          "main_image": "https://img.pddpic.com/mms-material-img/2025-07-16/27e7ce28-eb2a-43ff-b4ea-f84d1856cbb0.jpeg",
+          "platform": "pinduoduo",
+          "price": 48.49,
+          "product_url": "https://p.pinduoduo.com/xqq3u7L9?sc=EFAC",
+          "title": "AOC KB122键盘有线USB电竞游戏办公机械手感台式电脑笔记本通用"
+        },
+        {
+          "id": 13408,
+          "main_image": "https://img.pddpic.com/garner-api-new/2b6cfe56bdc27e81fa45c6ecc65aa76d.jpeg",
+          "platform": "pinduoduo",
+          "price": 49.64,
+          "product_url": "https://p.pinduoduo.com/9nZ37WZ2?sc=EFAC",
+          "title": "清仓104键机械键盘青黄茶轴拼色USB台式电脑发光电竞游戏CF专用"
+        },
+        {
+          "id": 13409,
+          "main_image": "https://img.pddpic.com/mms-goods-image/2026-04-02/7d5f1252-8a29-486d-afd6-f882a25bdd6d.jpeg.a.jpeg",
+          "platform": "pinduoduo",
+          "price": 69.0,
+          "product_url": "https://p.pinduoduo.com/Sod3ZLU0?sc=EFAC",
+          "title": "前行者V102冰岛蓝蓝牙三模RGB键盘轻音设计电竞办公女生高颜值"
+        },
+        {
+          "id": 13410,
+          "main_image": "https://img.pddpic.com/mms-goods-image/2025-10-30/3e7286e2-0ca4-4338-bba9-a733dbb74e67.png",
+          "platform": "pinduoduo",
+          "price": 78.09,
+          "product_url": "https://p.pinduoduo.com/iwj3pZsG?sc=EFAC",
+          "title": "前行者V102黑莓三模无线键盘机械手感电竞游戏办公静音女生高颜值"
+        },
+        {
+          "id": 13411,
+          "main_image": "https://img.pddpic.com/mms-material-img/2024-05-23/29cf692d-58e9-464d-8d53-0f6511412a54.jpeg",
+          "platform": "pinduoduo",
+          "price": 84.0,
+          "product_url": "https://p.pinduoduo.com/sXS3KZX4?sc=EFAC",
+          "title": "达尔优EK815机械键盘108键真机械合金版黑青红茶轴电竞游戏专用"
+        },
+        {
+          "id": 13412,
+          "main_image": "https://img.pddpic.com/mms-goods-image/2026-05-08/8ecea1d4-12d9-432e-b1f7-fae81fa1f1c8.jpeg",
+          "platform": "pinduoduo",
+          "price": 94.0,
+          "product_url": "https://p.pinduoduo.com/XnN3p9Cm?sc=EFAC",
+          "title": "狼蛛S99pro无线键盘蓝牙三模显示屏电竞游戏办公打字520送礼优选"
+        },
+        {
+          "id": 13413,
+          "main_image": "https://img.pddpic.com/mms-material-img/2025-06-12/267e5638-f308-4571-9b8e-27e830dc973d.jpeg",
+          "platform": "pinduoduo",
+          "price": 24.6,
+          "product_url": "https://p.pinduoduo.com/Igx3CycB?sc=EFAC",
+          "title": "机械手感键盘鼠标套装笔记本有线台式办公静音电竞游戏USB通用"
+        },
+        {
+          "id": 13414,
+          "main_image": "https://img.pddpic.com/mms-material-img/2026-03-27/27d39076-91e4-4acc-9773-5f3ab8790a62.jpeg.a.jpeg",
+          "platform": "pinduoduo",
+          "price": 19.9,
+          "product_url": "https://p.pinduoduo.com/HT13hmhk?sc=EFAC",
+          "title": "有线键盘鼠标套装双拼色高颜值商务办公电脑笔记本USB接口通用"
+        },
+        {
+          "id": 13415,
+          "main_image": "https://img.pddpic.com/mms-goods-image/2025-10-07/207d63c6-a427-4704-841e-e61ca8b959cf.jpeg.a.jpeg",
+          "platform": "pinduoduo",
+          "price": 19.9,
+          "product_url": "https://p.pinduoduo.com/VJN37OUF?sc=EFAC",
+          "title": "有线键盘鼠标办公套装电脑笔记本通用USB静音家用商务三件套批发"
+        },
+        {
+          "id": 13417,
+          "main_image": "https://img.pddpic.com/mms-material-img/2025-04-21/b454798e-3ce4-49f4-870a-2437b0b81c7f.jpeg",
+          "platform": "pinduoduo",
+          "price": 14.6,
+          "product_url": "https://p.pinduoduo.com/m0X3zVeV?sc=EFAC",
+          "title": "等高线4.0键帽侧刻原厂透光适配磁轴/机械键盘61、68、75、87配列"
+        },
+        {
+          "id": 13418,
+          "main_image": "https://img.pddpic.com/mms-material-img/2024-03-23/9d1eb7d6-fdb7-4132-94ee-61108c87f0dd.jpeg",
+          "platform": "pinduoduo",
+          "price": 118.08,
+          "product_url": "https://p.pinduoduo.com/xb83UVwE?sc=EFAC",
+          "title": "狼蛛S98无线机械键盘蓝牙有线三模热插拔全键无冲客制化游戏办公"
+        },
+        {
+          "id": 13419,
+          "main_image": "https://img.pddpic.com/open-gw/2025-11-06/84f5d9aa-dab7-4290-a849-557eae4433d3.jpeg",
+          "platform": "pinduoduo",
+          "price": 27.93,
+          "product_url": "https://p.pinduoduo.com/Hbb378Un?sc=EFAC",
+          "title": "键盘台式电脑通用键鼠外设有线机械键盘usb键盘电脑鼠标键盘套装"
+        },
+        {
+          "id": 13420,
+          "main_image": "https://img.pddpic.com/mms-goods-image/2026-02-25/9d5171e7-0378-46f4-9b70-f1e0e85f20e2.png.a.jpeg",
+          "platform": "pinduoduo",
+          "price": 185.99,
+          "product_url": "https://p.pinduoduo.com/DR533BnQ?sc=EFAC",
+          "title": "前行者x87麻将音客制化机械键盘鼠标有线无线三模游戏鼠标"
+        },
+        {
+          "id": 13421,
+          "main_image": "https://img.pddpic.com/mms-material-img/2025-12-16/72ca61e7-3b5f-4882-8b06-440645508b27.jpeg.a.jpeg",
+          "platform": "pinduoduo",
+          "price": 97.02,
+          "product_url": "https://p.pinduoduo.com/2Aq3GqgP?sc=EFAC",
+          "title": "前行者87键机械键盘鼠标套装游戏有线电脑青轴女生办公电竞键鼠"
+        },
+        {
+          "id": 13422,
+          "main_image": "https://img.pddpic.com/mms-material-img/2025-06-26/5505060a-a0d0-4742-b3b5-36da1dd28809.jpeg",
+          "platform": "pinduoduo",
+          "price": 104.65,
+          "product_url": "https://p.pinduoduo.com/vgN3qb6X?sc=EFAC",
+          "title": "狼蛛F2068Pro机械键盘青轴红轴茶轴高颜值有线电竞游戏办公通用"
+        },
+        {
+          "id": 13423,
+          "main_image": "https://img.pddpic.com/mms-material-img/2025-08-21/4a3fe461-2ade-4a38-8829-8245dffc111b.jpeg.a.jpeg",
+          "platform": "pinduoduo",
+          "price": 129.0,
+          "product_url": "https://p.pinduoduo.com/DRu33Bn9?sc=EFAC",
+          "title": "狼蛛F3087小拽猫机械键盘鼠标两件套金属面板电竞游戏办公"
+        },
+        {
+          "id": 13424,
+          "main_image": "https://img.pddpic.com/mms-material-img/2023-08-09/5036cfe4-d95e-4b66-b4e0-a90d36678de7.jpeg",
+          "platform": "pinduoduo",
+          "price": 111.9,
+          "product_url": "https://p.pinduoduo.com/vkF3u8oz?sc=EFAC",
+          "title": "Acer宏碁OKR130无线蓝牙机械键盘68键三模游戏办公打字笔记本电脑"
+        },
+        {
+          "id": 13425,
+          "main_image": "https://img.pddpic.com/open-gw/2025-10-13/417f4232-ebe0-4f48-8d1f-6e290a053d5c.jpeg",
+          "platform": "pinduoduo",
+          "price": 31.04,
+          "product_url": "https://p.pinduoduo.com/2AM3Gqg5?sc=EFAC",
+          "title": "高颜值紫白游戏键盘鼠标套装笔记本台式电脑女生可爱有线"
+        },
+        {
+          "id": 13426,
+          "main_image": "https://img.pddpic.com/mms-goods-image/2026-04-13/d2699dfa-8b2e-4a0b-8662-d12d8d43ed1d.jpeg.a.jpeg",
+          "platform": "pinduoduo",
+          "price": 39.0,
+          "product_url": "https://p.pinduoduo.com/DvU3NLKt?sc=EFAC",
+          "title": "F61有线混光机械键盘电竞游戏便携小型办公背光红轴青轴网吧外设"
+        },
+        {
+          "id": 13427,
+          "main_image": "https://img.pddpic.com/mms-material-img/2025-08-21/4a3fe461-2ade-4a38-8829-8245dffc111b.jpeg.a.jpeg",
+          "platform": "pinduoduo",
+          "price": 99.0,
+          "product_url": "https://p.pinduoduo.com/O3L3PJDt?sc=EFAC",
+          "title": "狼蛛F3087小拽猫机械键盘鼠标耳机三件套金属面板电竞游戏办公"
+        },
+        {
+          "id": 13428,
+          "main_image": "https://img.pddpic.com/mms-material-img/2024-06-17/e46bd9f9-d566-43d5-ad58-990dfe459b92.jpeg",
+          "platform": "pinduoduo",
+          "price": 39.1,
+          "product_url": "https://p.pinduoduo.com/ypa3YwRY?sc=EFAC",
+          "title": "银雕 K600 朋克键盘鼠标套装 有线电脑游戏办公机械手感键鼠耳机"
+        },
+        {
+          "id": 13429,
+          "main_image": "https://img.pddpic.com/mms-material-img/2024-12-25/69d54d91-a23d-4800-9059-65b374960c5c.jpeg.a.jpeg",
+          "platform": "pinduoduo",
+          "price": 149.0,
+          "product_url": "https://p.pinduoduo.com/6tH3GhPX?sc=EFAC",
+          "title": "狼蛛S98无线机械键盘有线无线蓝牙2.4g三模机械电竞游戏办公电脑"
+        },
+        {
+          "id": 13430,
+          "main_image": "https://img.pddpic.com/mms-material-img/2025-04-10/61c33f34-f241-4fd9-8b17-92ed3f2c69ad.jpeg",
+          "platform": "pinduoduo",
+          "price": 129.9,
+          "product_url": "https://p.pinduoduo.com/rpV3K5jf?sc=EFAC",
+          "title": "ikbcZ108深空灰机械键盘办公游戏电竞有线红轴108键无线键盘"
+        },
+        {
+          "id": 13431,
+          "main_image": "https://img.pddpic.com/mms-material-img/2024-03-12/db5cf235-aa37-4299-981f-ae47b22cc04a.jpeg",
+          "platform": "pinduoduo",
+          "price": 27.16,
+          "product_url": "https://p.pinduoduo.com/Tpi3kmHd?sc=EFAC",
+          "title": "网吧键盘机械键盘盲盒福袋大礼包青轴红轴黑轴光轴游戏办公键盘"
+        },
+        {
+          "id": 13432,
+          "main_image": "https://img.pddpic.com/mms-material-img/2025-08-03/c37c976e-7345-4e89-88ce-657d8fa99ea2.jpeg",
+          "platform": "pinduoduo",
+          "price": 26.86,
+          "product_url": "https://p.pinduoduo.com/HbT378U2?sc=EFAC",
+          "title": "网吧键盘机械键盘青轴红轴白轴黑轴茶轴光轴机械键盘游戏电脑USB"
+        },
+        {
+          "id": 13433,
+          "main_image": "https://img.pddpic.com/mms-material-img/2024-05-11/8b8a1f62-d9e6-454f-ab13-8d59c3333d27.jpeg",
+          "platform": "pinduoduo",
+          "price": 109.0,
+          "product_url": "https://p.pinduoduo.com/bax3LsXR?sc=EFAC",
+          "title": "雷柏V500PRO机械键盘黑青茶红轴104键游戏电竞lol台式笔记本电脑"
+        },
+        {
+          "id": 13434,
+          "main_image": "https://img.pddpic.com/open-gw/2024-11-14/a3c7711e-8f3c-4011-aef6-39f5338ca2a9.jpeg",
+          "platform": "pinduoduo",
+          "price": 59.0,
+          "product_url": "https://p.pinduoduo.com/rDi3p3i6?sc=EFAC",
+          "title": "99/95新狼蛛F2068Pro机械键盘高颜值青轴红轴茶轴有线电竞游戏"
+        },
+        {
+          "id": 13435,
+          "main_image": "https://img.pddpic.com/mms-material-img/2026-03-23/8b734311-0de0-4574-b679-ecfb61de19f7.jpeg.a.jpeg",
+          "platform": "pinduoduo",
+          "price": 78.19,
+          "product_url": "https://p.pinduoduo.com/QVy3LlcW?sc=EFAC",
+          "title": "前行者V102Ultra等高线无线键盘机械手感三模有线静音游戏套装"
+        },
+        {
+          "id": 13436,
+          "main_image": "https://img.pddpic.com/mms-material-img/2025-05-06/afebdc12-a6c8-4b67-a31a-f9dc942210c7.png",
+          "platform": "pinduoduo",
+          "price": 64.3,
+          "product_url": "https://p.pinduoduo.com/6tH3GhPr?sc=EFAC",
+          "title": "键盘女生高颜值机械手感键盘鼠标套装有线静音电竞游戏键鼠电脑"
+        },
+        {
+          "id": 13437,
+          "main_image": "https://img.pddpic.com/mms-material-img/2025-07-23/82b86c4e-d60c-4620-9cfe-0722e4a164b3.jpeg.a.jpeg",
+          "platform": "pinduoduo",
+          "price": 125.0,
+          "product_url": "https://p.pinduoduo.com/DRK33Bnv?sc=EFAC",
+          "title": "狼蛛朋克机械键盘女生办公茶轴复古有线鼠标游戏套装电镀圆形按键"
+        },
+        {
+          "id": 13438,
+          "main_image": "https://img.pddpic.com/mms-material-img/2025-07-21/40930924-f103-4aaa-af61-5a2cb51f2c27.png.a.jpeg",
+          "platform": "pinduoduo",
+          "price": 118.98,
+          "product_url": "https://p.pinduoduo.com/mDF3JXPn?sc=EFAC",
+          "title": "前行者TK930双拼104机械键盘鼠标套装有线电脑女生办公三件套耳机"
+        },
+        {
+          "id": 13440,
+          "main_image": "https://img.pddpic.com/mms-goods-image/2025-11-17/943f9432-cd90-4032-b03d-4c22ce12af4c.jpeg.a.jpeg",
+          "platform": "pinduoduo",
+          "price": 34.98,
+          "product_url": "https://p.pinduoduo.com/6gQ3zDDN?sc=EFAC",
+          "title": "机械手感有线键盘鼠标套装耳机游戏办公台式笔记本电脑键鼠三件套"
+        },
+        {
+          "id": 13441,
+          "main_image": "https://img.pddpic.com/mms-material-img/2025-06-14/e3341211-440d-42ec-93c5-e11be2a1645a.jpeg.a.jpeg",
+          "platform": "pinduoduo",
+          "price": 9.9,
+          "product_url": "https://p.pinduoduo.com/IOy3CZZc?sc=EFAC",
+          "title": "新盟正刻键帽高颜值三拼PBT材质注塑机械键盘适配61/87/104等配列"
+        },
+        {
+          "id": 13442,
+          "main_image": "https://img.pddpic.com/mms-material-img/2024-07-05/5cfa50fb-0c2e-4186-80e3-5b7015bfbcfa.jpeg",
+          "platform": "pinduoduo",
+          "price": 119.98,
+          "product_url": "https://p.pinduoduo.com/osN374Zw?sc=EFAC",
+          "title": "PGPN S104有线机械键盘热插拔全键无冲外接笔记本电脑电竞茶轴"
+        },
+        {
+          "id": 13443,
+          "main_image": "https://img.pddpic.com/mms-goods-image/2025-09-02/44b45b2a-776b-43ec-8fa1-e6df071e86c1.jpeg.a.jpeg",
+          "platform": "pinduoduo",
+          "price": 136.17,
+          "product_url": "https://p.pinduoduo.com/Vjb3KsGI?sc=EFAC",
+          "title": "前行者白色等高线键盘无线三模机械键盘87键白光宿舍女生办公电竞"
+        },
+        {
+          "id": 13445,
+          "main_image": "https://img.pddpic.com/mms-goods-image/2025-11-18/84f6ed51-5c22-4f75-b563-5847993a224b.jpeg.a.jpeg",
+          "platform": "pinduoduo",
+          "price": 46.71,
+          "product_url": "https://p.pinduoduo.com/bgz3BHQe?sc=EFAC",
+          "title": "F61有线背光机械键盘便携小键盘电脑游戏办公笔记本外设青轴"
+        },
+        {
+          "id": 13446,
+          "main_image": "https://img.pddpic.com/mms-goods-image/2026-01-29/e227f156-157f-46b6-868f-5e66b9434573.png",
+          "platform": "pinduoduo",
+          "price": 99.0,
+          "product_url": "https://p.pinduoduo.com/OKfqR4me?sc=EFAC",
+          "title": "前行者V80黑莓无线三模键盘机械手感静音办公有线游戏鼠标套装"
+        },
+        {
+          "id": 13447,
+          "main_image": "https://img.pddpic.com/garner-api-new/e8c67d986d11b52c31ca4776becf6d84.jpeg",
+          "platform": "pinduoduo",
+          "price": 138.95,
+          "product_url": "https://p.pinduoduo.com/dF33ZMYx?sc=EFAC",
+          "title": "狼蛛S98无线三模客制化机械键盘奶油风可爱键盘有线电竞游戏神器"
+        },
+        {
+          "id": 13448,
+          "main_image": "https://img.pddpic.com/mms-goods-image/2026-01-28/98e305ad-257b-4045-a23b-b3544d6f5825.jpeg.a.jpeg",
+          "platform": "pinduoduo",
+          "price": 99.9,
+          "product_url": "https://p.pinduoduo.com/1Tp3NkEq?sc=EFAC",
+          "title": "狼途T98机械键盘有线无线蓝牙三模电脑办公游戏通用屏幕青轴红轴"
+        },
+        {
+          "id": 13449,
+          "main_image": "https://img.pddpic.com/mms-goods-image/2026-02-03/562b7206-0ae3-4e85-bc47-8bbdd8fa238e.jpeg.a.jpeg",
+          "platform": "pinduoduo",
+          "price": 77.5,
+          "product_url": "https://p.pinduoduo.com/yaF3UDOY?sc=EFAC",
+          "title": "银雕ZK4真机械键盘青轴黑轴茶有线游戏电脑电竞朋克鼠标耳机套装"
+        },
+        {
+          "id": 13450,
+          "main_image": "https://img.pddpic.com/mms-material-img/2023-11-17/fef84993-5952-4e75-aa03-e0104b830548.jpeg",
+          "platform": "pinduoduo",
+          "price": 64.2,
+          "product_url": "https://p.pinduoduo.com/XwH3uorn?sc=EFAC",
+          "title": "X104机械键盘青轴黑轴茶轴红轴台式笔记本电脑办公打字有线外设"
+        },
+        {
+          "id": 13451,
+          "main_image": "https://img.pddpic.com/mms-material-img/2025-07-19/b828bb83-df5c-4d2e-b158-938c3c59f29f.jpeg.a.jpeg",
+          "platform": "pinduoduo",
+          "price": 120.9,
+          "product_url": "https://p.pinduoduo.com/aIi3CcWK?sc=EFAC",
+          "title": "AOCGK410Pro云朵汪汪机械键盘女生高颜值有线104键游戏办公热插拔"
+        }
+      ]
+    },
+    "product_comparisons": {
+      "13381": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13382": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13383": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13384": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13385": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13386": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13387": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13388": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13389": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13390": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13391": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13392": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13393": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13394": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13395": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13396": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13397": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13398": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13399": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13400": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13401": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13402": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13403": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13404": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13405": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13406": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13407": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13408": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13409": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13410": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13411": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13412": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13413": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13414": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13415": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13416": {
+        "beaten_by": [
+          {
+            "price": 29.9,
+            "reason": "价格高 ¥1.00",
+            "title": "狼蛛S3005机械手感键盘混光有线炫酷发光办公必备 笔记本台式通用"
+          },
+          {
+            "price": 29.9,
+            "reason": "价格高 ¥1.00",
+            "title": "狼蛛S3005机械手感键盘混光有线炫酷发光办公必备 笔记本台式通用"
+          },
+          {
+            "price": 29.9,
+            "reason": "价格高 ¥1.00",
+            "title": "狼蛛S3005机械手感键盘混光有线炫酷发光办公必备 笔记本台式通用"
+          }
+        ],
+        "kept_reason": "价格最低"
+      },
+      "13417": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13418": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13419": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13420": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13421": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13422": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13423": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13424": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13425": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13426": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13427": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13428": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13429": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13430": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13431": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13432": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13433": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13434": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13435": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13436": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13437": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13438": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13440": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13441": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13442": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13443": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13445": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13446": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13447": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13448": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13449": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13450": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13451": {
+        "beaten_by": [],
+        "kept_reason": ""
+      }
+    },
+    "product_ids": [
+      13416,
+      13381,
+      13382,
+      13383,
+      13384,
+      13385,
+      13386,
+      13387,
+      13388,
+      13389,
+      13390,
+      13391,
+      13392,
+      13393,
+      13394,
+      13395,
+      13396,
+      13397,
+      13398,
+      13399,
+      13400,
+      13401,
+      13402,
+      13403,
+      13404,
+      13405,
+      13406,
+      13407,
+      13408,
+      13409,
+      13410,
+      13411,
+      13412,
+      13413,
+      13414,
+      13415,
+      13417,
+      13418,
+      13419,
+      13420,
+      13421,
+      13422,
+      13423,
+      13424,
+      13425,
+      13426,
+      13427,
+      13428,
+      13429,
+      13430,
+      13431,
+      13432,
+      13433,
+      13434,
+      13435,
+      13436,
+      13437,
+      13438,
+      13440,
+      13441,
+      13442,
+      13443,
+      13445,
+      13446,
+      13447,
+      13448,
+      13449,
+      13450,
+      13451
+    ],
+    "raw_counts": {
+      "pinduoduo": 72
+    },
+    "samples": {
+      "pinduoduo": [
+        {
+          "platform": "pinduoduo",
+          "price": 28.9,
+          "title": "狼蛛S3005机械手感键盘混光有线炫酷发光办公必备 笔记本台式通用",
+          "url": "https://p.pinduoduo.com/IO43CZZ9?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 66.32,
+          "title": "AOC GK410机械键盘有线鼠标青轴茶轴红轴游戏办公电脑键鼠套装",
+          "url": "https://p.pinduoduo.com/VJP37OUr?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 59.0,
+          "title": "锐蚁F61有线背光机械键盘便携小键盘电脑游戏办公外设混光茶红轴",
+          "url": "https://p.pinduoduo.com/vyF3NUwR?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 35.9,
+          "title": "银雕 K500 键盘鼠标套装 轻音有线电脑游戏办公机械手感电竞外设",
+          "url": "https://p.pinduoduo.com/SY13JMJp?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 39.0,
+          "title": "复客狮61蝴蝶侧刻有线背光机械键盘便携电脑游戏办公外设混光红轴",
+          "url": "https://p.pinduoduo.com/6Lp3KztA?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 29.9,
+          "title": "狼蛛S3005有线键鼠套装商务办公轻音键鼠游戏usb笔记本台式通用",
+          "url": "https://p.pinduoduo.com/nbf3EZTf?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 29.9,
+          "title": "狼蛛机械手感键盘有线发光USB办公笔记本游戏台式通用键鼠套装",
+          "url": "https://p.pinduoduo.com/sKv3kI4j?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 77.41,
+          "title": "狼蛛S2022机械键盘鼠标耳机三件套有线发光游戏办公键鼠套装青轴",
+          "url": "https://p.pinduoduo.com/DzB3RKxe?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 138.9,
+          "title": "狼蛛F2068pro等高线机械键盘有线热插拔侧刻渐变电竞游戏办公通用",
+          "url": "https://p.pinduoduo.com/djc3gyan?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 29.9,
+          "title": "狼蛛机械手感键盘有线轻音键鼠套装炫酷发光USB笔记本台式通用",
+          "url": "https://p.pinduoduo.com/iSg3g6F5?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 24.0,
+          "title": "机械手感游戏背光电竞办公US外设蓝白双拼白光有线键盘鼠标套装",
+          "url": "https://p.pinduoduo.com/iQH3BLLx?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 39.9,
+          "title": "机械手感金属键盘鼠标耳机套装有线台式电脑电竞游戏办公专用外设",
+          "url": "https://p.pinduoduo.com/AAG3ZmhQ?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 59.0,
+          "title": "C104青轴机械键盘有线红轴茶轴游戏办公财务台式笔记本电脑通用",
+          "url": "https://p.pinduoduo.com/Ao53JKyi?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 32.83,
+          "title": "机械手感有线键盘鼠标耳机两件套电竞游戏笔记本电脑通用键鼠套装",
+          "url": "https://p.pinduoduo.com/oT13kVqj?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 21.2,
+          "title": "有线机械手感静音键盘鼠标套装电脑笔记本通用游戏电竞外设两件套",
+          "url": "https://p.pinduoduo.com/dR33ZN4J?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 69.0,
+          "title": "锐蚁F87机械键盘有线87键电竞办公游戏黑莓侧刻电脑键盘茶轴红轴",
+          "url": "https://p.pinduoduo.com/6dx3kbV4?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 53.74,
+          "title": "全键热插拔68键机械键盘电竞游戏青红茶黄轴小型便携静音办公清仓",
+          "url": "https://p.pinduoduo.com/DXV3LTg2?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 68.0,
+          "title": "狼途98键静音键盘鼠标套装有线机械手感女生办公游戏通用发光RGB",
+          "url": "https://p.pinduoduo.com/STv3k2TU?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 58.0,
+          "title": "AOC GK168机械手感键盘有线静音背光电竞游戏办公鼠标电脑87键",
+          "url": "https://p.pinduoduo.com/AoJ3JKy9?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 25.1,
+          "title": "蝰蛇键盘KM100有线键盘鼠标套装键鼠机械手感USB办公电脑笔记本",
+          "url": "https://p.pinduoduo.com/DKf3htVe?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 56.98,
+          "title": "狼途L1静音键盘鼠标套装有线发光电脑办公通用双色注塑不掉色键帽",
+          "url": "https://p.pinduoduo.com/SjR3L3ix?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 28.96,
+          "title": "AOC KM100高颜值键盘鼠标两件套有线耳机USB办公台式电脑键鼠套装",
+          "url": "https://p.pinduoduo.com/2LO3zwvR?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 14.86,
+          "title": "朋克机械手感键盘鼠标套装有线电脑游戏电竞办公专用静音三件套",
+          "url": "https://p.pinduoduo.com/fgT3NM8f?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 47.8,
+          "title": "狼蛛F3061迷你机械手感小键盘61键有线电竞RGB台式笔记本电脑便携",
+          "url": "https://p.pinduoduo.com/dxU35NYF?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 39.0,
+          "title": "复客狮F61闪电有线透光机械键盘电脑游戏办公外设60键青轴红轴",
+          "url": "https://p.pinduoduo.com/QaW3RU1w?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 56.98,
+          "title": "LT820键盘超静音机械手感有线发光电脑平板女生办公键鼠套装无线",
+          "url": "https://p.pinduoduo.com/9ao3NVoC?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 69.0,
+          "title": "锐蚁F87机械键盘有线87键电竞游戏办公侧刻电脑键盘茶轴红轴青轴",
+          "url": "https://p.pinduoduo.com/2rX3pK88?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 48.49,
+          "title": "AOC KB122键盘有线USB电竞游戏办公机械手感台式电脑笔记本通用",
+          "url": "https://p.pinduoduo.com/xqq3u7L9?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 49.64,
+          "title": "清仓104键机械键盘青黄茶轴拼色USB台式电脑发光电竞游戏CF专用",
+          "url": "https://p.pinduoduo.com/9nZ37WZ2?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 69.0,
+          "title": "前行者V102冰岛蓝蓝牙三模RGB键盘轻音设计电竞办公女生高颜值",
+          "url": "https://p.pinduoduo.com/Sod3ZLU0?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 78.09,
+          "title": "前行者V102黑莓三模无线键盘机械手感电竞游戏办公静音女生高颜值",
+          "url": "https://p.pinduoduo.com/iwj3pZsG?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 84.0,
+          "title": "达尔优EK815机械键盘108键真机械合金版黑青红茶轴电竞游戏专用",
+          "url": "https://p.pinduoduo.com/sXS3KZX4?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 94.0,
+          "title": "狼蛛S99pro无线键盘蓝牙三模显示屏电竞游戏办公打字520送礼优选",
+          "url": "https://p.pinduoduo.com/XnN3p9Cm?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 24.6,
+          "title": "机械手感键盘鼠标套装笔记本有线台式办公静音电竞游戏USB通用",
+          "url": "https://p.pinduoduo.com/Igx3CycB?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 19.9,
+          "title": "有线键盘鼠标套装双拼色高颜值商务办公电脑笔记本USB接口通用",
+          "url": "https://p.pinduoduo.com/HT13hmhk?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 19.9,
+          "title": "有线键盘鼠标办公套装电脑笔记本通用USB静音家用商务三件套批发",
+          "url": "https://p.pinduoduo.com/VJN37OUF?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 14.6,
+          "title": "等高线4.0键帽侧刻原厂透光适配磁轴/机械键盘61、68、75、87配列",
+          "url": "https://p.pinduoduo.com/m0X3zVeV?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 118.08,
+          "title": "狼蛛S98无线机械键盘蓝牙有线三模热插拔全键无冲客制化游戏办公",
+          "url": "https://p.pinduoduo.com/xb83UVwE?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 27.93,
+          "title": "键盘台式电脑通用键鼠外设有线机械键盘usb键盘电脑鼠标键盘套装",
+          "url": "https://p.pinduoduo.com/Hbb378Un?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 185.99,
+          "title": "前行者x87麻将音客制化机械键盘鼠标有线无线三模游戏鼠标",
+          "url": "https://p.pinduoduo.com/DR533BnQ?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 97.02,
+          "title": "前行者87键机械键盘鼠标套装游戏有线电脑青轴女生办公电竞键鼠",
+          "url": "https://p.pinduoduo.com/2Aq3GqgP?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 104.65,
+          "title": "狼蛛F2068Pro机械键盘青轴红轴茶轴高颜值有线电竞游戏办公通用",
+          "url": "https://p.pinduoduo.com/vgN3qb6X?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 129.0,
+          "title": "狼蛛F3087小拽猫机械键盘鼠标两件套金属面板电竞游戏办公",
+          "url": "https://p.pinduoduo.com/DRu33Bn9?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 111.9,
+          "title": "Acer宏碁OKR130无线蓝牙机械键盘68键三模游戏办公打字笔记本电脑",
+          "url": "https://p.pinduoduo.com/vkF3u8oz?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 31.04,
+          "title": "高颜值紫白游戏键盘鼠标套装笔记本台式电脑女生可爱有线",
+          "url": "https://p.pinduoduo.com/2AM3Gqg5?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 39.0,
+          "title": "F61有线混光机械键盘电竞游戏便携小型办公背光红轴青轴网吧外设",
+          "url": "https://p.pinduoduo.com/DvU3NLKt?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 99.0,
+          "title": "狼蛛F3087小拽猫机械键盘鼠标耳机三件套金属面板电竞游戏办公",
+          "url": "https://p.pinduoduo.com/O3L3PJDt?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 39.1,
+          "title": "银雕 K600 朋克键盘鼠标套装 有线电脑游戏办公机械手感键鼠耳机",
+          "url": "https://p.pinduoduo.com/ypa3YwRY?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 149.0,
+          "title": "狼蛛S98无线机械键盘有线无线蓝牙2.4g三模机械电竞游戏办公电脑",
+          "url": "https://p.pinduoduo.com/6tH3GhPX?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 129.9,
+          "title": "ikbcZ108深空灰机械键盘办公游戏电竞有线红轴108键无线键盘",
+          "url": "https://p.pinduoduo.com/rpV3K5jf?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 27.16,
+          "title": "网吧键盘机械键盘盲盒福袋大礼包青轴红轴黑轴光轴游戏办公键盘",
+          "url": "https://p.pinduoduo.com/Tpi3kmHd?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 26.86,
+          "title": "网吧键盘机械键盘青轴红轴白轴黑轴茶轴光轴机械键盘游戏电脑USB",
+          "url": "https://p.pinduoduo.com/HbT378U2?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 109.0,
+          "title": "雷柏V500PRO机械键盘黑青茶红轴104键游戏电竞lol台式笔记本电脑",
+          "url": "https://p.pinduoduo.com/bax3LsXR?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 59.0,
+          "title": "99/95新狼蛛F2068Pro机械键盘高颜值青轴红轴茶轴有线电竞游戏",
+          "url": "https://p.pinduoduo.com/rDi3p3i6?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 78.19,
+          "title": "前行者V102Ultra等高线无线键盘机械手感三模有线静音游戏套装",
+          "url": "https://p.pinduoduo.com/QVy3LlcW?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 64.3,
+          "title": "键盘女生高颜值机械手感键盘鼠标套装有线静音电竞游戏键鼠电脑",
+          "url": "https://p.pinduoduo.com/6tH3GhPr?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 125.0,
+          "title": "狼蛛朋克机械键盘女生办公茶轴复古有线鼠标游戏套装电镀圆形按键",
+          "url": "https://p.pinduoduo.com/DRK33Bnv?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 118.98,
+          "title": "前行者TK930双拼104机械键盘鼠标套装有线电脑女生办公三件套耳机",
+          "url": "https://p.pinduoduo.com/mDF3JXPn?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 34.98,
+          "title": "机械手感有线键盘鼠标套装耳机游戏办公台式笔记本电脑键鼠三件套",
+          "url": "https://p.pinduoduo.com/6gQ3zDDN?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 9.9,
+          "title": "新盟正刻键帽高颜值三拼PBT材质注塑机械键盘适配61/87/104等配列",
+          "url": "https://p.pinduoduo.com/IOy3CZZc?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 119.98,
+          "title": "PGPN S104有线机械键盘热插拔全键无冲外接笔记本电脑电竞茶轴",
+          "url": "https://p.pinduoduo.com/osN374Zw?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 136.17,
+          "title": "前行者白色等高线键盘无线三模机械键盘87键白光宿舍女生办公电竞",
+          "url": "https://p.pinduoduo.com/Vjb3KsGI?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 46.71,
+          "title": "F61有线背光机械键盘便携小键盘电脑游戏办公笔记本外设青轴",
+          "url": "https://p.pinduoduo.com/bgz3BHQe?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 99.0,
+          "title": "前行者V80黑莓无线三模键盘机械手感静音办公有线游戏鼠标套装",
+          "url": "https://p.pinduoduo.com/OKfqR4me?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 138.95,
+          "title": "狼蛛S98无线三模客制化机械键盘奶油风可爱键盘有线电竞游戏神器",
+          "url": "https://p.pinduoduo.com/dF33ZMYx?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 99.9,
+          "title": "狼途T98机械键盘有线无线蓝牙三模电脑办公游戏通用屏幕青轴红轴",
+          "url": "https://p.pinduoduo.com/1Tp3NkEq?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 77.5,
+          "title": "银雕ZK4真机械键盘青轴黑轴茶有线游戏电脑电竞朋克鼠标耳机套装",
+          "url": "https://p.pinduoduo.com/yaF3UDOY?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 64.2,
+          "title": "X104机械键盘青轴黑轴茶轴红轴台式笔记本电脑办公打字有线外设",
+          "url": "https://p.pinduoduo.com/XwH3uorn?sc=EFAC"
+        },
+        {
+          "platform": "pinduoduo",
+          "price": 120.9,
+          "title": "AOCGK410Pro云朵汪汪机械键盘女生高颜值有线104键游戏办公热插拔",
+          "url": "https://p.pinduoduo.com/aIi3CcWK?sc=EFAC"
+        }
+      ]
+    }
+  },
+  "products_total": 69
+}

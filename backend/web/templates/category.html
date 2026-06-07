@@ -1,0 +1,82 @@
+{% extends "base.html" %}
+{% from '_product_images.html' import product_image_src %}
+{% block title %}
+{% for b in breadcrumbs %}{{ b.name }}{% if not loop.last %} › {% endif %}{% endfor %} · 智比购
+{% endblock %}
+{% block content %}
+<div class="page-wrap">
+    <nav class="breadcrumb-nav" aria-label="面包屑">
+        <a href="{{ url_for('web.index') }}">首页</a>
+        {% for b in breadcrumbs %}
+        <span class="bc-sep">›</span>
+        {% if loop.last %}
+        <span class="bc-current">{{ b.name }}</span>
+        {% else %}
+        <a href="{{ url_for('web.category_list', category_id=b.id) }}">{{ b.name }}</a>
+        {% endif %}
+        {% endfor %}
+    </nav>
+
+    <header class="page-head">
+        <h1>{{ breadcrumbs[-1].name if breadcrumbs else '分类' }}</h1>
+    </header>
+
+    <form class="category-filters glass-card" method="get" action="{{ url_for('web.category_list', category_id=category_id) }}">
+        <label>品牌关键词 <input type="text" name="brand" value="{{ brand or '' }}" placeholder="如 华为" class="input-md"></label>
+        <label>平台
+            <select name="platform" class="select-inline">
+                <option value="" {% if not platform %}selected{% endif %}>全部</option>
+                <option value="jingdong" {% if platform == 'jingdong' %}selected{% endif %}>京东</option>
+                <option value="taobao" {% if platform == 'taobao' %}selected{% endif %}>淘宝</option>
+                <option value="pinduoduo" {% if platform == 'pinduoduo' %}selected{% endif %}>拼多多</option>
+                <option value="suning" {% if platform == 'suning' %}selected{% endif %}>苏宁</option>
+            </select>
+        </label>
+        <label>最低价 <input type="number" name="pmin" value="{{ pmin or '' }}" step="0.01" class="input-md" style="width:100px"></label>
+        <label>最高价 <input type="number" name="pmax" value="{{ pmax or '' }}" step="0.01" class="input-md" style="width:100px"></label>
+        <label>排序
+            <select name="sort" class="select-inline">
+                <option value="price_asc" {% if sort == 'price_asc' %}selected{% endif %}>价格升序</option>
+                <option value="price_desc" {% if sort == 'price_desc' %}selected{% endif %}>价格降序</option>
+                <option value="date_desc" {% if sort == 'date_desc' %}selected{% endif %}>最新记录</option>
+            </select>
+        </label>
+        <button type="submit" class="btn-primary sm">筛选</button>
+    </form>
+
+    {% if products %}
+    <div class="home-products-grid category-grid">
+        {% for p in products %}
+        <a href="{{ url_for('web.product_detail', product_id=p.id, keyword=p.title[:24]) }}" class="home-prod-card">
+            <div class="home-prod-img">
+                {% set imgsrc = product_image_src(p) %}
+                {% if imgsrc %}
+                <img class="home-prod-thumb" src="{{ imgsrc }}" alt="" loading="lazy" referrerpolicy="no-referrer"
+                     onerror="this.style.display='none';var n=this.nextElementSibling;if(n&&n.hasAttribute('data-img-fallback')){n.hidden=false;}">
+                <div class="home-prod-placeholder" data-img-fallback hidden>暂无图片</div>
+                {% else %}
+                <div class="home-prod-placeholder">暂无图片</div>
+                {% endif %}
+                <span class="plat-pill" style="--pc:{{ platform_colors.get(p.platform, '#666') }}">{{ platform_names.get(p.platform, p.platform) }}</span>
+            </div>
+            <div class="home-prod-info">
+                <h4 class="home-prod-title">{{ p.title[:48] }}{% if p.title|length > 48 %}…{% endif %}</h4>
+                <div class="home-prod-bottom">
+                    {% if p.price is not none and p.price > 0 %}
+                    <span class="home-prod-price">&yen;{{ "%.2f"|format(p.price) }}</span>
+                    {% else %}
+                    <span class="home-prod-price home-prod-price-muted">暂无报价</span>
+                    {% endif %}
+                </div>
+            </div>
+        </a>
+        {% endfor %}
+    </div>
+    {% else %}
+    <div class="empty-state glass-card">
+        <p>该分类下暂无商品（需先采集数据并完成自动分类）。</p>
+        <a href="{{ url_for('web.crawler_manage') }}" class="btn-primary">爬虫中心</a>
+    </div>
+    {% endif %}
+</div>
+{% endblock %}

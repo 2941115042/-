@@ -1,0 +1,68 @@
+{% extends "base.html" %}
+{% block title %}我的订阅 · 智比购{% endblock %}
+{% block content %}
+<div class="page-wrap">
+    <header class="page-head">
+        <h1>我的订阅</h1>
+        <p class="page-sub">每次<strong>登录</strong>会按数据库中最新快照比对上次记录，标记涨跌。可设置<strong>目标价</strong>，达到后可在本页查看状态。打开本页会将价格变动提醒标为已读。</p>
+    </header>
+    <div class="sub-table-wrap">
+        {% if not subscriptions %}
+        <p class="empty-hint">暂无订阅，在商品详情页（需带搜索关键词）可加入。</p>
+        {% else %}
+        <table class="data-table subscriptions-table">
+            <thead>
+                <tr>
+                    <th>商品</th>
+                    <th>关键词</th>
+                    <th>当前参考价</th>
+                    <th>历史最低</th>
+                    <th>目标价</th>
+                    <th>涨跌</th>
+                    <th>检查时间</th>
+                    <th>操作</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for s in subscriptions %}
+                {% set hmin = hist_mins.get(s.product_id) %}
+                {% set lp = s.last_price %}
+                {% set tp = s.target_price %}
+                <tr class="{% if tp and lp and lp <= tp %}sub-at-target{% endif %}">
+                    <td><a href="{{ url_for('web.product_detail', product_id=s.product_id, keyword=s.keyword) }}">{{ (s.product.title or '')[:40] }}{% if s.product.title and s.product.title|length > 40 %}…{% endif %}</a></td>
+                    <td>{{ s.keyword }}</td>
+                    <td>{% if lp %}&yen;{{ "%.2f"|format(lp) }}{% else %}—{% endif %}</td>
+                    <td>{% if hmin is not none %}&yen;{{ "%.2f"|format(hmin) }}{% else %}—{% endif %}</td>
+                    <td>
+                        <form method="post" action="{{ url_for('web.subscription_update_target', sub_id=s.id) }}" class="sub-target-form">
+                            <input type="number" name="target_price" value="{% if tp is not none %}{{ '%.2f'|format(tp) }}{% endif %}" step="0.01" min="0" class="input-xs sub-target-input" placeholder="可选" aria-label="目标价">
+                            <label class="sub-notify-label"><input type="checkbox" name="notify_on_target" value="1" {% if s.notify_on_target %}checked{% endif %}> 提醒</label>
+                            <button type="submit" class="btn-ghost sm">保存</button>
+                        </form>
+                        {% if tp and lp %}
+                        <div class="sub-gap-hint muted sm">
+                            {% set gap = (lp - tp) %}
+                            {% if gap > 0 %}距离目标还差 &yen;{{ "%.2f"|format(gap) }}{% elif gap <= 0 %}<span class="tag-down">已达目标价</span>{% endif %}
+                        </div>
+                        {% endif %}
+                    </td>
+                    <td>
+                        {% if s.last_direction == 'down' %}<span class="tag-down">↓ 降价</span>
+                        {% elif s.last_direction == 'up' %}<span class="tag-up">↑ 涨价</span>
+                        {% elif s.last_direction == 'same' %}<span class="tag-same">→ 持平</span>
+                        {% else %}<span class="tag-same">—</span>{% endif %}
+                    </td>
+                    <td>{{ s.last_check_at or '—' }}</td>
+                    <td>
+                        <form method="post" action="{{ url_for('web.subscription_queue_crawl', sub_id=s.id) }}" style="display:inline">
+                            <button type="submit" class="btn-ghost sm">调度采集</button>
+                        </form>
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+        {% endif %}
+    </div>
+</div>
+{% endblock %}

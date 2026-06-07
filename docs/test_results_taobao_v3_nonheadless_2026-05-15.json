@@ -1,0 +1,25 @@
+{
+  "task_id": 119,
+  "status": "success",
+  "elapsed_sec": 8.09,
+  "result_summary": {
+    "counts": {
+      "taobao": 0
+    },
+    "discarded_count": 0,
+    "discarded_reasons": {},
+    "discarded_sample": [],
+    "ingested_by_platform": {
+      "taobao": []
+    },
+    "product_comparisons": {},
+    "product_ids": [],
+    "raw_counts": {
+      "taobao": 0
+    },
+    "samples": {
+      "taobao": []
+    }
+  },
+  "products_total": 0
+}

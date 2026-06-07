@@ -1,0 +1,3711 @@
+{
+  "meta": {
+    "generated_at_utc": "2026-05-09T11:08:12.748828+00:00",
+    "database": "ecommerce_price_comparison",
+    "host": "localhost",
+    "port": 3306,
+    "readonly": true,
+    "purpose": "人工确认后，在后续会话执行 next_session_actions；本次未改库"
+  },
+  "summary": {
+    "level3_category_count": 182,
+    "total_product_category_links": 28891,
+    "categories_with_any_link": 95
+  },
+  "categories": [
+    {
+      "category_id": 3,
+      "leaf_name": "保健心理类书籍",
+      "level": 3,
+      "path": "图书 游戏 文娱 > 图书 > 保健心理类书籍",
+      "linked_product_count": 426,
+      "sample_titles": [
+        {
+          "product_id": 546,
+          "title": "虛心竹樂湛文兵考级笛子专业竹笛初学者入门精制演奏级调儿童横笛男女乐器 F调+笛包 整节"
+        },
+        {
+          "product_id": 549,
+          "title": "千百度（C.BANNER）包包女包托特大包大容量斜挎单肩子母包生日母亲节礼物实用送妈妈"
+        },
+        {
+          "product_id": 1505,
+          "title": "漫步者(EDIFIER) K3000 USB耳机英语听力听说考试耳机中考人机对话自动化考试专用耳机"
+        },
+        {
+          "product_id": 2539,
+          "title": "莫森(MOSEN)BD-665 61键多功能电子琴 初学者成年儿童入门钢琴键 儿童教学专用 支持pad"
+        },
+        {
+          "product_id": 2561,
+          "title": "YAMAHA雅马哈P45 电钢琴 88键重锤键盘 便携式成人儿童智能数码电子钢琴+配件"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 4,
+      "leaf_name": "法律",
+      "level": 3,
+      "path": "图书 游戏 文娱 > 图书 > 法律",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 5,
+      "leaf_name": "字帖",
+      "level": 3,
+      "path": "图书 游戏 文娱 > 图书 > 字帖",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 6,
+      "leaf_name": "历史",
+      "level": 3,
+      "path": "图书 游戏 文娱 > 图书 > 历史",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 7,
+      "leaf_name": "管理",
+      "level": 3,
+      "path": "图书 游戏 文娱 > 图书 > 管理",
+      "linked_product_count": 27,
+      "sample_titles": [
+        {
+          "product_id": 2651,
+          "title": "2024天勤408计算机考研24天勤高分笔记数据结构历年真题习题模拟卷计算机网络计算机基础综合复习指导用书2023王道"
+        },
+        {
+          "product_id": 2660,
+          "title": "[正版]理想树 清华大学 草稿本/信纸/便签 刷题伴侣 文具 b5 多功能笔记本 康奈尔笔记法 初中/高中/大学/考研"
+        },
+        {
+          "product_id": 2692,
+          "title": "抖音同款]正版 决胜大学学习篇 你的大学该如何度过名师张雪峰大学规划宝典 一览大学阶段所有重点赛点 转专业考研信息竞赛证"
+        },
+        {
+          "product_id": 2699,
+          "title": "审计实务教学案例(“十三五”普通高等教育应用型规划教材·会计与财务系列)"
+        },
+        {
+          "product_id": 4525,
+          "title": "三年二班 笔记本可平摊高颜值a5加厚笔记本初中生开学必备文具大号b5考研专用ins风记事本180平摊横线本子"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 8,
+      "leaf_name": "文学",
+      "level": 3,
+      "path": "图书 游戏 文娱 > 图书 > 文学",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 9,
+      "leaf_name": "经济",
+      "level": 3,
+      "path": "图书 游戏 文娱 > 图书 > 经济",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 12,
+      "leaf_name": "苹果",
+      "level": 3,
+      "path": "生鲜 酒水 粮油 > 水果 > 苹果",
+      "linked_product_count": 157,
+      "sample_titles": [
+        {
+          "product_id": 155,
+          "title": "vivo iQOO 45W充电宝 适配苹果"
+        },
+        {
+          "product_id": 202,
+          "title": "国行补贴苹果17 256GB Apple手机"
+        },
+        {
+          "product_id": 205,
+          "title": "Apple17Promax【同款底价】苹果17pro 双卡双待5G 新款旗舰手机 苹果17Pro 星宇橙色 6.3英寸 256G【全网通+赠品大礼包】"
+        },
+        {
+          "product_id": 210,
+          "title": "【国行补贴】苹果17"
+        },
+        {
+          "product_id": 280,
+          "title": "【超值低价】苹果13ProMax"
+        }
+      ],
+      "checks": {
+        "fruit_apple_leaf": {
+          "title_looks_digital_gadget_count": 36,
+          "row_should_hide_in_category_count": 36,
+          "sample_digital_gadget": [
+            {
+              "product_id": 155,
+              "title": "vivo iQOO 45W充电宝 适配苹果"
+            },
+            {
+              "product_id": 202,
+              "title": "国行补贴苹果17 256GB Apple手机"
+            },
+            {
+              "product_id": 205,
+              "title": "Apple17Promax【同款底价】苹果17pro 双卡双待5G 新款旗舰手机 苹果17Pro 星宇橙色 6.3英寸 256G【全网通+赠品大礼包】"
+            },
+            {
+              "product_id": 210,
+              "title": "【国行补贴】苹果17"
+            },
+            {
+              "product_id": 286,
+              "title": "Apple资源机苹果13Pro未激活未使用6.1英寸海外版无锁单卡全网通5G 远峰蓝 256G  系列号未激活"
+            },
+            {
+              "product_id": 292,
+              "title": "Apple资源机苹果13Pro未激活未使用6.1英寸海外版无锁单卡全网通5G 石墨色 512G  系列号未激活"
+            },
+            {
+              "product_id": 482,
+              "title": "[手机]OPPO Reno15 星光蝴蝶结 16GB+256GB 5G数字移动电话 全网通手机"
+            },
+            {
+              "product_id": 2910,
+              "title": "苹果 17 Pro 256GB 银色"
+            },
+            {
+              "product_id": 3359,
+              "title": "苹果 Air 256GB 云白色"
+            },
+            {
+              "product_id": 3364,
+              "title": "苹果 17 Pro Max 256GB 星宇橙色"
+            },
+            {
+              "product_id": 3380,
+              "title": "苹果 17 Pro 256GB 星宇橙色"
+            },
+            {
+              "product_id": 3382,
+              "title": "苹果 16 Pro 128GB 白色"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "category_id": 15,
+      "leaf_name": "摄像头",
+      "level": 3,
+      "path": "手机 电脑 办公 > 智能设备 > 摄像头",
+      "linked_product_count": 2708,
+      "sample_titles": [
+        {
+          "product_id": 29,
+          "title": "男士袜子棉夏季薄款透气中筒简约夏天ins黑白网眼袜"
+        },
+        {
+          "product_id": 31,
+          "title": "苏泊尔(SUPOR)电饭煲 0涂层电饭锅4L不锈钢内胆2-6人 家用智能多功能无涂层电饭煲新款SF40FC9001"
+        },
+        {
+          "product_id": 32,
+          "title": "苏泊尔(SUPOR)电饭煲3L/升家用小容量1-6人 智能预约不粘内胆 全自动多功能迷你电饭锅新品SF30FC0187"
+        },
+        {
+          "product_id": 34,
+          "title": "苏泊尔(SUPOR)电饭煲3升大容量 家用2-3人智能多功能 电饭锅煮饭锅蓝钻厚釜内胆 炫彩触控屏 SF30FC0187"
+        },
+        {
+          "product_id": 36,
+          "title": "苏泊尔(SUPOR)电饭煲4L大容量家用电饭锅蓝钻厚釜内胆24H智能预约可拆洗上盖快煮香弹饭1-8人 SF40FC871"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 17,
+      "leaf_name": "手机",
+      "level": 3,
+      "path": "手机 电脑 办公 > 手机通讯 > 手机",
+      "linked_product_count": 1610,
+      "sample_titles": [
+        {
+          "product_id": 83,
+          "title": "伈蓝【苹果笔记本专用】无线鼠标MacBook苹果ipad平板台式电脑专用轻音三模便携蓝牙无线鼠标Typec接口 苹果银【三模金属轮】"
+        },
+        {
+          "product_id": 90,
+          "title": "航向者英特尔i5酷睿i7升54核芯RTX5060/3060/4060台式电脑主机DIY组装电脑全套整机商务办公电竞直播游戏 电脑主机【可开13%专票】 十一：i9级54芯5060独显/32+512G机"
+        },
+        {
+          "product_id": 91,
+          "title": "华硕（asus）【14代酷睿i7】台式电脑主机独显商务办公家用游戏设计渲染企业补贴组装diy电脑整机全套 c：酷睿i7/16g/1tb/4g超清独显 华硕主机+24寸显示..."
+        },
+        {
+          "product_id": 92,
+          "title": "华硕（ASUS）【14代酷睿i7】台式电脑主机台式独显商务组装电脑办公企业采购大额补贴家用设计渲染全套 热销：酷睿i7丨16G丨1TB丨4G旗舰独显 华硕（ASUS）主机+24吋显示屏【高清蓝光护眼】"
+        },
+        {
+          "product_id": 94,
+          "title": "航向者英特尔i5酷睿i7升54核芯RTX5060/3060/4060台式电脑主机DIY组装电脑全套整机商务办公电竞直播游戏 电脑主机【可开13%专票】 八：i9级36芯4050独显/32+512特效全"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 19,
+      "leaf_name": "华为",
+      "level": 3,
+      "path": "手机 电脑 办公 > 热门品牌 > 华为",
+      "linked_product_count": 2541,
+      "sample_titles": [
+        {
+          "product_id": 71,
+          "title": "联想（Lenovo）无线鼠标无线静音蓝牙鼠标可充电轻薄便携笔记本电脑ipad平板安卓苹果手机通用无线商务办公鼠标 银色-双模版【左右静音按键】 无线蓝牙鼠标【Type-c充电/配充电线】"
+        },
+        {
+          "product_id": 78,
+          "title": "惠普（HP）G100鼠标有线办公人体工学 笔记本电脑台式机通用USB适用 黑色静音"
+        },
+        {
+          "product_id": 90,
+          "title": "航向者英特尔i5酷睿i7升54核芯RTX5060/3060/4060台式电脑主机DIY组装电脑全套整机商务办公电竞直播游戏 电脑主机【可开13%专票】 十一：i9级54芯5060独显/32+512G机"
+        },
+        {
+          "product_id": 91,
+          "title": "华硕（asus）【14代酷睿i7】台式电脑主机独显商务办公家用游戏设计渲染企业补贴组装diy电脑整机全套 c：酷睿i7/16g/1tb/4g超清独显 华硕主机+24寸显示..."
+        },
+        {
+          "product_id": 92,
+          "title": "华硕（ASUS）【14代酷睿i7】台式电脑主机台式独显商务组装电脑办公企业采购大额补贴家用设计渲染全套 热销：酷睿i7丨16G丨1TB丨4G旗舰独显 华硕（ASUS）主机+24吋显示屏【高清蓝光护眼】"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 20,
+      "leaf_name": "小米",
+      "level": 3,
+      "path": "手机 电脑 办公 > 热门品牌 > 小米",
+      "linked_product_count": 874,
+      "sample_titles": [
+        {
+          "product_id": 33,
+          "title": "美的(Midea)电饭煲电饭锅IH加热家用4L 升大容量电饭锅多功能智能预约精铁釜蒸米饭锅煮饭锅MB-FB40S701"
+        },
+        {
+          "product_id": 35,
+          "title": "美的(Midea)电饭煲 家用电饭锅 智能预约多功能煲汤煮米饭杂粮粥4升/L2-6人大容量前置大面板电煮锅RE429"
+        },
+        {
+          "product_id": 38,
+          "title": "美的(Midea)电饭煲电饭锅1-2人小型家用煮米饭1.2L/升不粘内胆多功能小电饭煲MB-FB12X1-213A"
+        },
+        {
+          "product_id": 39,
+          "title": "美的(Midea)电饭煲电饭锅家用5L/升大容量电饭锅黑瓷圆釜内胆多功能智能预约蒸米饭柴火饭锅煮MB-AFB5027R"
+        },
+        {
+          "product_id": 41,
+          "title": "美的(Midea)电饭煲电饭锅5升/L家用3-8人多功能耐磨抗菌内胆智能预约电饭锅柴火饭快速饭热饭蒸煮煲汤MB-5E65"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 21,
+      "leaf_name": "荣耀",
+      "level": 3,
+      "path": "手机 电脑 办公 > 热门品牌 > 荣耀",
+      "linked_product_count": 166,
+      "sample_titles": [
+        {
+          "product_id": 93,
+          "title": "华硕（ASUS）【14代酷睿i7】台式电脑主机台式机独显商用办公家用游戏设计渲染企业补贴电脑整机全套 C：酷睿i5丨16G丨756G丨4G超清独显 华硕单主机(五年质保+国行带票)+送礼品"
+        },
+        {
+          "product_id": 99,
+          "title": "26款华硕品牌机丨40系独显台式电脑游戏电竞设计全套"
+        },
+        {
+          "product_id": 405,
+          "title": "OPPO Find X9 Ultra 16GB+512GB 大地苔原 10倍光变天眼长焦 双2亿超大底镜头 5G新品 拍照 旗舰手机"
+        },
+        {
+          "product_id": 411,
+          "title": "荣耀x70 新品5G手机 手机荣耀 国家补贴 竹韵青 8GB+128GB全网通 官方标配"
+        },
+        {
+          "product_id": 416,
+          "title": "荣耀Magic8 Pro 2亿超夜神长焦 第五代骁龙8至尊版 谢霆锋同款  新品5G手机  荣耀Magic7 Pro升级版 绒黑色 16GB+1TB【2年碎屏险+3年质保】 官方标配【6期免息】"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 22,
+      "leaf_name": "oppo",
+      "level": 3,
+      "path": "手机 电脑 办公 > 热门品牌 > oppo",
+      "linked_product_count": 26,
+      "sample_titles": [
+        {
+          "product_id": 500,
+          "title": "全新适用于 oppor15x屏幕总成原装r15梦境版r9 r9s内外r11 r11s plus kt r17 r17pro k1手机k3触 R11SPlus屏幕(元屏)带框备注颜色 屏幕"
+        },
+        {
+          "product_id": 501,
+          "title": "全新适用于 oppor15x屏幕总成原装r15梦境版r9 r9s内外r11 r11s plus kt r17 r17pro k1手机k3触 R9/R9M屏幕(元屏)带框白色 屏幕"
+        },
+        {
+          "product_id": 506,
+          "title": "全新屏幕适用于原装oppo R11s屏幕总成OPPO R17/R15/R15x内外一体高清显示屏原配带框一体显示屏 oppoR17屏幕总成不支持指纹/无框"
+        },
+        {
+          "product_id": 509,
+          "title": "适用oppo R11 R11S 卡托卡槽oppor11 r11plus R11Splus T M A卡座 OPPO R11卡托(黑色)"
+        },
+        {
+          "product_id": 515,
+          "title": "姚膜 适用于OPPOR11S手机壳透明软壳oppo R11SPlus保护套微磨砂黑色全包防摔男女潮壳 R11S-透明壳【零感清透】"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 24,
+      "leaf_name": "蓝牙耳机",
+      "level": 3,
+      "path": "手机 电脑 办公 > 时尚影音 > 蓝牙耳机",
+      "linked_product_count": 384,
+      "sample_titles": [
+        {
+          "product_id": 425,
+          "title": "华为手机智选80pro新品5G旗舰 红外遥控 昆仑玻璃 海量双存 鸿蒙守护五星级防水抗摔巨量电池+极速快充 星空黑12+512GB 蓝牙耳机套装版|180天只换不修+3年保修+碎屏险"
+        },
+        {
+          "product_id": 508,
+          "title": "华为nova Flip小折叠 【24期免息】华为新品旗舰手机 轻薄可靠 鸿蒙AI趣玩后置5000万悬停自拍智能手机 零度白【晒单送智能手表】 256GB 官方标配【蓝牙耳机+2年质保】"
+        },
+        {
+          "product_id": 801,
+          "title": "小米米家(MIJIA)智能音频眼镜墨镜款 蓝牙耳机无线 [智能音频眼镜]飞行员款"
+        },
+        {
+          "product_id": 815,
+          "title": "小米米家(MIJIA)智能音频眼镜墨镜款 蓝牙耳机无线[智能音频眼镜]方形全框款"
+        },
+        {
+          "product_id": 825,
+          "title": "小米米家(MIJIA)智能音频眼镜墨镜款 蓝牙耳机无线 [智能音频眼镜]方形半框款"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 25,
+      "leaf_name": "有线耳机",
+      "level": 3,
+      "path": "手机 电脑 办公 > 时尚影音 > 有线耳机",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 26,
+      "leaf_name": "麦克风",
+      "level": 3,
+      "path": "手机 电脑 办公 > 时尚影音 > 麦克风",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 27,
+      "leaf_name": "vivo",
+      "level": 3,
+      "path": "手机 电脑 办公 > 热门品牌 > vivo",
+      "linked_product_count": 636,
+      "sample_titles": [
+        {
+          "product_id": 91,
+          "title": "华硕（asus）【14代酷睿i7】台式电脑主机独显商务办公家用游戏设计渲染企业补贴组装diy电脑整机全套 c：酷睿i7/16g/1tb/4g超清独显 华硕主机+24寸显示..."
+        },
+        {
+          "product_id": 99,
+          "title": "26款华硕品牌机丨40系独显台式电脑游戏电竞设计全套"
+        },
+        {
+          "product_id": 109,
+          "title": "三星W26折叠屏手机 丹曦红"
+        },
+        {
+          "product_id": 111,
+          "title": "OPPO Find N3 Flip5G折叠屏手机旗舰智能超光影三摄通轻巧 月光缪斯 12GB+256GB 下单请咨询客服"
+        },
+        {
+          "product_id": 114,
+          "title": "三星（SAMSUNG）Galaxy Z TriFold 新款 三折叠手机智能手机海外版国际版原生安卓 时空黑（10英寸）国版 16GB+512GB"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 29,
+      "leaf_name": "平板电脑",
+      "level": 3,
+      "path": "手机 电脑 办公 > 电脑整机 > 平板电脑",
+      "linked_product_count": 19,
+      "sample_titles": [
+        {
+          "product_id": 151,
+          "title": "iQOO Pad5 Pro 12GB+256GB 银翼 国家补贴 13英寸游戏电竞大屏 蓝晶×天玑9400+ 平板电脑 vivo"
+        },
+        {
+          "product_id": 2864,
+          "title": "新款ipad pro耳机有线适用苹果typec接口air4平板电脑2021/2020/2018原装正品air5第九代ipad9专用8通用mini6"
+        },
+        {
+          "product_id": 2871,
+          "title": "高音质适用华为mate60pro/200/90gt/x50小米平板有线耳机tpyec"
+        },
+        {
+          "product_id": 2996,
+          "title": "华为HUAWEI MatePad SE 2024 平板电脑 11英寸高刷护眼全面屏 教育中心 沉浸影音 学生学习平板 8GB+256GB WIFI 星云灰"
+        },
+        {
+          "product_id": 2997,
+          "title": "华为 MatePad 11.5 S 灵动款 12GB+256GB WIFI 冰霜银"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 30,
+      "leaf_name": "智能眼镜",
+      "level": 3,
+      "path": "手机 电脑 办公 > 智能设备 > 智能眼镜",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 32,
+      "leaf_name": "笔记本电脑",
+      "level": 3,
+      "path": "手机 电脑 办公 > 笔记本电脑 > 笔记本电脑",
+      "linked_product_count": 393,
+      "sample_titles": [
+        {
+          "product_id": 71,
+          "title": "联想（Lenovo）无线鼠标无线静音蓝牙鼠标可充电轻薄便携笔记本电脑ipad平板安卓苹果手机通用无线商务办公鼠标 银色-双模版【左右静音按键】 无线蓝牙鼠标【Type-c充电/配充电线】"
+        },
+        {
+          "product_id": 78,
+          "title": "惠普（HP）G100鼠标有线办公人体工学 笔记本电脑台式机通用USB适用 黑色静音"
+        },
+        {
+          "product_id": 83,
+          "title": "伈蓝【苹果笔记本专用】无线鼠标MacBook苹果ipad平板台式电脑专用轻音三模便携蓝牙无线鼠标Typec接口 苹果银【三模金属轮】"
+        },
+        {
+          "product_id": 89,
+          "title": "KINGXIAOJING德国2026新款静音有线鼠标游戏电竞办公台式电脑笔记本机械专用 经典黑【6键升级版】 官方标配"
+        },
+        {
+          "product_id": 90,
+          "title": "航向者英特尔i5酷睿i7升54核芯RTX5060/3060/4060台式电脑主机DIY组装电脑全套整机商务办公电竞直播游戏 电脑主机【可开13%专票】 十一：i9级54芯5060独显/32+512G机"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 35,
+      "leaf_name": "剃须刀",
+      "level": 3,
+      "path": "大家电 生活电器 > 个人护理 > 剃须刀",
+      "linked_product_count": 4,
+      "sample_titles": [
+        {
+          "product_id": 567,
+          "title": "海尔电热水器小蓝瓶净滤美肤洗 3300W变频 一级能效 镁棒免换热水器 7倍增容大水量 以旧换新补贴 80L 3300W 净滤小蓝瓶+富锶矿泉浴"
+        },
+        {
+          "product_id": 9122,
+          "title": "美的（Midea）铁锅炒锅健康无涂层精铁炒菜锅家用明火燃气灶凹面电磁炉专用32cm"
+        },
+        {
+          "product_id": 9132,
+          "title": "美的（Midea）炒锅不粘锅炒菜锅家用炒菜不锈钢锅平底煎蛋锅电磁炉燃气灶炒锅"
+        },
+        {
+          "product_id": 9183,
+          "title": "美的(Midea)304不锈钢炒锅煎锅平底不粘32cm电磁炉燃气灶通用炒锅CG32Z02S"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 36,
+      "leaf_name": "智能手表",
+      "level": 3,
+      "path": "手机 电脑 办公 > 智能设备 > 智能手表",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 38,
+      "leaf_name": "饮料",
+      "level": 3,
+      "path": "生鲜 酒水 粮油 > 水饮 > 饮料",
+      "linked_product_count": 73,
+      "sample_titles": [
+        {
+          "product_id": 550,
+          "title": "范佳乐（Franziskaner）德国原装进口啤酒教士白啤酒500*20瓶小麦精酿啤酒特价网红爆款 教士瓶 到10月 500mL 20瓶 整箱装"
+        },
+        {
+          "product_id": 1050,
+          "title": "元气森林气泡水480ml*9瓶爆汁白桃冰柠可乐维C橙夏黑葡萄"
+        },
+        {
+          "product_id": 1051,
+          "title": "元气森林气泡水480ml无糖维C橙白桃味汽水碳酸饮料整箱批发特价"
+        },
+        {
+          "product_id": 1052,
+          "title": "临期-元气森林气泡水爆汁葡萄白桃维C橙大瓶2L大瓶装无糖聚餐饮料"
+        },
+        {
+          "product_id": 1053,
+          "title": "元气森林气泡水480ml*9瓶  新日期 混合味白桃葡萄维C橙青柠可乐"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 40,
+      "leaf_name": "三只松鼠",
+      "level": 3,
+      "path": "生鲜 酒水 粮油 > 热门品牌 > 三只松鼠",
+      "linked_product_count": 1270,
+      "sample_titles": [
+        {
+          "product_id": 210,
+          "title": "【国行补贴】苹果17"
+        },
+        {
+          "product_id": 243,
+          "title": "【苹果官网40W同款】酷态科苹果17顶配快充氮化镓"
+        },
+        {
+          "product_id": 251,
+          "title": "柳木菜板整木和面板实心实木家用整块菜板厨房擀面板砧板切菜案板 精选黄河旱柳【整块独板】 长方形 【整木】50*35*2.5厘米"
+        },
+        {
+          "product_id": 264,
+          "title": "张熙哲全实木地台床1.8米x2米双人床1.5x2米悬浮床无床头榻榻米排骨架床 【桐木宽铺板】原木色悬浮【床高40CM】单床 1500mm*1900mm"
+        },
+        {
+          "product_id": 280,
+          "title": "【超值低价】苹果13ProMax"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 41,
+      "leaf_name": "百香果",
+      "level": 3,
+      "path": "生鲜 酒水 粮油 > 水果 > 百香果",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 44,
+      "leaf_name": "口红",
+      "level": 3,
+      "path": "美妆个护 > 魅力彩妆 > 口红",
+      "linked_product_count": 197,
+      "sample_titles": [
+        {
+          "product_id": 583,
+          "title": "helas赫拉Akoya海水车花珍珠耳钉18K金耳环女珍珠耳饰送女生节日礼物 【7-7.5mm】车花珍珠耳钉/18K金【45%客户选择】"
+        },
+        {
+          "product_id": 800,
+          "title": "铁青无框变色偏光眼镜PG21 个"
+        },
+        {
+          "product_id": 816,
+          "title": "铁青防蓝光眼镜E65 副"
+        },
+        {
+          "product_id": 821,
+          "title": "铁青防蓝光眼镜E64 副"
+        },
+        {
+          "product_id": 903,
+          "title": "瑾诚超轻斯文半框黑色眼镜近视男士专业可配度数大脸显瘦方框眼睛架女 黑金色C1 0度防蓝光/无度数试戴选项"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 46,
+      "leaf_name": "茉莉花茶",
+      "level": 3,
+      "path": "生鲜 酒水 粮油 > 茗茶 > 茉莉花茶",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 48,
+      "leaf_name": "葡萄酒",
+      "level": 3,
+      "path": "生鲜 酒水 粮油 > 中外酒水 > 葡萄酒",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 49,
+      "leaf_name": "台式机电脑",
+      "level": 3,
+      "path": "手机 电脑 办公 > 电脑整机 > 台式机电脑",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 51,
+      "leaf_name": "硬盘",
+      "level": 3,
+      "path": "手机 电脑 办公 > 电脑组件 > 硬盘",
+      "linked_product_count": 3,
+      "sample_titles": [
+        {
+          "product_id": 1466,
+          "title": "iphone扩容苹果手机内存扩容苹果硬盘升级修手机维修手机上门取件 iPhoneX 升级到256G硬盘"
+        },
+        {
+          "product_id": 2282,
+          "title": "机械革命imini E300高性能释放迷你主机商务台式机电脑(R7-7445H 16G 512G SSD) 支持小龙虾"
+        },
+        {
+          "product_id": 11405,
+          "title": "CASSDAN适用苹果15promax手机iPhone16连接SO8四代五代6代声卡直播OTG数据线华为三星手机连接声卡音频线 type-c转苹果接口OTG声卡线 1米"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 52,
+      "leaf_name": "显示器",
+      "level": 3,
+      "path": "手机 电脑 办公 > 电脑组件 > 显示器",
+      "linked_product_count": 303,
+      "sample_titles": [
+        {
+          "product_id": 96,
+          "title": "易知股道九方AI股票机 炒股专用平板电脑 资讯解读直播课程学习投资 炒股软件股票书籍缠论 YZGD08"
+        },
+        {
+          "product_id": 133,
+          "title": "vivo iQOO Z11 Turbo第五代骁龙8 自研电竞芯片Q2 144Hz护眼电竞屏 2亿大底超级主摄 国家补贴游戏手机 天光白 12GB  256GB 官方标配"
+        },
+        {
+          "product_id": 147,
+          "title": "vivo iQOO Z11 国家补贴 9020mAh超薄蓝海电池 天玑8500满血版 165Hz护眼电竞屏 90W闪充 游戏手机 天光白 12GB  256GB 官方标配"
+        },
+        {
+          "product_id": 505,
+          "title": "原装屏幕可用于Oppo R11屏幕组装框架R11T触摸屏Oppor11显示Op R11/R11T屏幕总成带前框LCD白色"
+        },
+        {
+          "product_id": 589,
+          "title": "联想（Lenovo）拯救者Y700五代AI游戏平板电脑8.8英寸Pad 第5代骁龙8至尊3K电竞高刷12+256G白国家补贴教育优惠"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 53,
+      "leaf_name": "联想",
+      "level": 3,
+      "path": "手机 电脑 办公 > 热门品牌 > 联想",
+      "linked_product_count": 2,
+      "sample_titles": [
+        {
+          "product_id": 619,
+          "title": "联想生态品牌异能者 有线鼠标家用商务办公 台式/小新/拯救者适用 USB接口即插即用 鼠标有线 黑色M300"
+        },
+        {
+          "product_id": 4713,
+          "title": "适用拯救者无线蓝牙鼠标联想r9000p笔记本y9000p电竞r7000/y7000p"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 54,
+      "leaf_name": "显卡",
+      "level": 3,
+      "path": "手机 电脑 办公 > 电脑组件 > 显卡",
+      "linked_product_count": 13,
+      "sample_titles": [
+        {
+          "product_id": 2190,
+          "title": "蓝魔快本 2025新款迷你主机英特尔酷睿i3台式机高性能游戏电竞电脑Mini整机独立显卡"
+        },
+        {
+          "product_id": 2193,
+          "title": "蓝魔快本 2025新款迷你主机英特尔酷睿i3台式机高性能游戏电竞电脑Mini整机独立显卡"
+        },
+        {
+          "product_id": 2194,
+          "title": "蓝魔快本 2025新款迷你主机英特尔酷睿i3台式机高性能游戏电竞电脑Mini整机独立显卡"
+        },
+        {
+          "product_id": 2195,
+          "title": "蓝魔快本 2025新款迷你主机英特尔酷睿i3台式机高性能游戏电竞电脑Mini整机独立显卡"
+        },
+        {
+          "product_id": 2196,
+          "title": "蓝魔快本 2025新款迷你主机英特尔酷睿i3台式机高性能游戏电竞电脑Mini整机独立显卡"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 55,
+      "leaf_name": "惠普",
+      "level": 3,
+      "path": "手机 电脑 办公 > 热门品牌 > 惠普",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 57,
+      "leaf_name": "休闲零食",
+      "level": 3,
+      "path": "生鲜 酒水 粮油 > 休闲食品 > 休闲零食",
+      "linked_product_count": 676,
+      "sample_titles": [
+        {
+          "product_id": 552,
+          "title": "JCZS德国早餐杯豆浆牛奶燕麦杯便携粥杯喝酸奶上班外带豆浆杯带盖带勺 白色600ml+折叠汤勺 316不锈钢内胆"
+        },
+        {
+          "product_id": 1884,
+          "title": "双汇王中王270g袋装优级火腿肠休闲零食小吃泡面搭档即食香肠"
+        },
+        {
+          "product_id": 1887,
+          "title": "双汇王中王270g袋装优级火腿肠休闲零食小吃泡面搭档即食香肠"
+        },
+        {
+          "product_id": 1890,
+          "title": "双汇火腿肠整箱汇福来28g煎炸烧烤淀粉蒸煮香肠油炸批发"
+        },
+        {
+          "product_id": 1891,
+          "title": "双汇辣吗?辣藤椒泡椒风味香肠35g即食香辣泡面搭档火腿肠零食"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 59,
+      "leaf_name": "牛肉",
+      "level": 3,
+      "path": "生鲜 酒水 粮油 > 禽蛋肉类 > 牛肉",
+      "linked_product_count": 264,
+      "sample_titles": [
+        {
+          "product_id": 1885,
+          "title": "双汇王中王火腿肠玉米肠鸡肉肠泡面搭档香肠零食多种口味混装整箱"
+        },
+        {
+          "product_id": 1886,
+          "title": "新货双汇鸡肉火腿肠70g即食58g鸡肉肠整箱批发香肠零食烧烤淀粉肠"
+        },
+        {
+          "product_id": 1888,
+          "title": "双汇王中王火腿肠玉米肠鸡肉肠泡面搭档香肠零食多种口味混装整箱"
+        },
+        {
+          "product_id": 1889,
+          "title": "双汇鸡肉肠30g即食鸡肉香肠熏煮香肠整箱火腿肠批发零食"
+        },
+        {
+          "product_id": 1892,
+          "title": "双汇王中王火腿肠鸡肉肠玉米肠泡面拍档润口香甜王整箱混装小零食"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 61,
+      "leaf_name": "杂粮",
+      "level": 3,
+      "path": "生鲜 酒水 粮油 > 粮油副食 > 杂粮",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 62,
+      "leaf_name": "百草味",
+      "level": 3,
+      "path": "生鲜 酒水 粮油 > 热门品牌 > 百草味",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 63,
+      "leaf_name": "食用油",
+      "level": 3,
+      "path": "生鲜 酒水 粮油 > 粮油副食 > 食用油",
+      "linked_product_count": 56,
+      "sample_titles": [
+        {
+          "product_id": 551,
+          "title": "榆树钱30白酒壹号年份系列 浓香型纯粮酒吉林名酒 礼盒装过节送礼 41.8度 500mL 4瓶 整箱带礼袋"
+        },
+        {
+          "product_id": 3222,
+          "title": "香飚王[国标一级]有机纯亚麻籽油进口原料冷榨一级家用2.7L食用油正品 2700ml"
+        },
+        {
+          "product_id": 3223,
+          "title": "鲁花浓香大豆油2L非转基因健康炒菜小桶装食用油豆油(新老包装随机)"
+        },
+        {
+          "product_id": 3224,
+          "title": "鲁花浓香大豆油4L非转基因家用小瓶食用油工厂发货日期新"
+        },
+        {
+          "product_id": 3225,
+          "title": "[店长推荐]金龙鱼优选一级大豆油1.8L/桶炒菜家用烹饪食用油25年3月生产"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 64,
+      "leaf_name": "金龙鱼",
+      "level": 3,
+      "path": "生鲜 酒水 粮油 > 热门品牌 > 金龙鱼",
+      "linked_product_count": 63,
+      "sample_titles": [
+        {
+          "product_id": 551,
+          "title": "榆树钱30白酒壹号年份系列 浓香型纯粮酒吉林名酒 礼盒装过节送礼 41.8度 500mL 4瓶 整箱带礼袋"
+        },
+        {
+          "product_id": 3222,
+          "title": "香飚王[国标一级]有机纯亚麻籽油进口原料冷榨一级家用2.7L食用油正品 2700ml"
+        },
+        {
+          "product_id": 3223,
+          "title": "鲁花浓香大豆油2L非转基因健康炒菜小桶装食用油豆油(新老包装随机)"
+        },
+        {
+          "product_id": 3224,
+          "title": "鲁花浓香大豆油4L非转基因家用小瓶食用油工厂发货日期新"
+        },
+        {
+          "product_id": 3225,
+          "title": "[店长推荐]金龙鱼优选一级大豆油1.8L/桶炒菜家用烹饪食用油25年3月生产"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 67,
+      "leaf_name": "耐克",
+      "level": 3,
+      "path": "服饰 鞋包 运动 > 热门品牌 > 耐克",
+      "linked_product_count": 1121,
+      "sample_titles": [
+        {
+          "product_id": 1,
+          "title": "7双装浪莎男士袜子男纯棉春秋弹力舒适透气休闲运动中长筒袜潮流篮球袜四季款"
+        },
+        {
+          "product_id": 2,
+          "title": "6双浪莎男士袜子男中筒休闲棉袜春秋冬季运动吸汗透气四季纯色商务篮球袜"
+        },
+        {
+          "product_id": 3,
+          "title": "浪莎袜子男夏季薄款透气防臭中筒全棉袜白色网眼运动夏天纯棉男袜"
+        },
+        {
+          "product_id": 4,
+          "title": "浪莎袜子女夏季薄款纯棉防臭防脚气白色堆堆袜2024新款中筒袜"
+        },
+        {
+          "product_id": 5,
+          "title": "浪莎男士袜子男夏季短袜棉质薄款中筒运动袜黑色吸汗透气休闲商务袜"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 68,
+      "leaf_name": "京鲜生",
+      "level": 3,
+      "path": "生鲜 酒水 粮油 > 热门品牌 > 京鲜生",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 69,
+      "leaf_name": "电源",
+      "level": 3,
+      "path": "手机 电脑 办公 > 电脑组件 > 电源",
+      "linked_product_count": 50,
+      "sample_titles": [
+        {
+          "product_id": 3456,
+          "title": "嘉柏兰【国家3C认证丨20000毫安丨可上飞机】顶配版超级快充迷你大容量充电宝移动电源 20000毫安顶配版"
+        },
+        {
+          "product_id": 3457,
+          "title": "小米（MI）【3C认证】充电宝移动电源10000 自带线双向快充口袋版灰蓝色可上飞机/火车户外储能电源"
+        },
+        {
+          "product_id": 3463,
+          "title": "HKEF120W【官直营丨50000M大容量】适用充电宝20000毫安3C认证可上飞机超级快充小巧便携移动电源 黛黑+20000M+顶配版-优质电芯 120W+新3C认证+超级快充+可上..."
+        },
+        {
+          "product_id": 3475,
+          "title": "小米（MI）【3C认证】小米充电宝移动电源 10000 自带线双向快充口袋版  浅咖色 可上飞机/火车户外储能电源"
+        },
+        {
+          "product_id": 3483,
+          "title": "充电宝20000毫安超薄小巧迷你自带四线移动电源便携苹果华为通用 蓝色【智能数显+自带线+LED灯】 5000毫安"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 70,
+      "leaf_name": "得力",
+      "level": 3,
+      "path": "手机 电脑 办公 > 热门品牌 > 得力",
+      "linked_product_count": 501,
+      "sample_titles": [
+        {
+          "product_id": 2644,
+          "title": "]2026王道408[4册] [正版]2026王道考研408全套4本数据结构操作系统计算机网络组成原理计算机专业基础综合"
+        },
+        {
+          "product_id": 2645,
+          "title": "2025冲刺模拟卷(计算机)王道 [正版]二刷三刷2025考研英语历年真题试卷一二考研数学三政治计算机408王道法硕非法"
+        },
+        {
+          "product_id": 2646,
+          "title": "[历年真题+冲刺模拟]赠答题卡/PDF版思维导图 [正版]2024王道考研408历年真题 计算机考研冲刺模拟题 09~2"
+        },
+        {
+          "product_id": 2647,
+          "title": "1 [正版]先发2026王道考研408计算机考研数据结构操作系统计算机组成原理计算机网络计算机专业基础综合考试冲刺模"
+        },
+        {
+          "product_id": 2648,
+          "title": "2025计算机学科专业基础考试大纲解析 [正版]高教版2025考研计算机学科专业基础考试配套习题 25王道论坛408计算"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 72,
+      "leaf_name": "手机电池",
+      "level": 3,
+      "path": "手机 电脑 办公 > 手机配件 > 手机电池",
+      "linked_product_count": 275,
+      "sample_titles": [
+        {
+          "product_id": 126,
+          "title": "vivo Y600Pro 10200mAh耐超低温蓝海电池 耐久抗摔防水 寰宇增强通信3.0AI手机"
+        },
+        {
+          "product_id": 127,
+          "title": "vivo iQOO Z11x 国家补贴 天玑7400 7200mAh超薄蓝海电池 LCD莱茵护眼屏 5000万像素超清主摄 学生手机 夜影黑 8GB  256GB 官方标配"
+        },
+        {
+          "product_id": 146,
+          "title": "vivo iQOO15 国家补贴 第五代骁龙8至尊版 2K三星珠峰屏 电竞芯片Q3 7000mAh蓝海大电池 旗舰电竞手机 凌云 12GB  256GB 官方标配"
+        },
+        {
+          "product_id": 150,
+          "title": "vivo iQOO Neo11 国家补贴 骁龙8至尊版 自研电竞芯片Q2 2K144Hz珠峰屏 7500mAh超薄蓝海电池 游戏手机 驰光白 12GB  256GB 官方标配"
+        },
+        {
+          "product_id": 154,
+          "title": "vivo iQOO Z10 Turbo 12GB+256GB 云海白 天玑8400满血版 7620mAh超薄蓝海电池  手机 国家补贴"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 75,
+      "leaf_name": "京东京造",
+      "level": 3,
+      "path": "生活 家纺 家装 > 热门品牌 > 京东京造",
+      "linked_product_count": 3,
+      "sample_titles": [
+        {
+          "product_id": 8459,
+          "title": "拉夏贝尔（La Chapelle）床上四件套100%纯棉床单被罩A类小清新风全棉被套宿舍床品三件套 薰衣草 床单款 1.8m床四件套-被套180*220 cm"
+        },
+        {
+          "product_id": 8528,
+          "title": "2026新款冰丝夏凉被四件套可机洗水洗夏被空调被夏季薄款被子被芯"
+        },
+        {
+          "product_id": 8744,
+          "title": "【超大容量 65L巨能装】布艺行李箱整理被子衣服百纳箱爆款家用 【团长推荐】1个装-米白色65L-加厚牛津布/加粗钢架"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 77,
+      "leaf_name": "LED灯",
+      "level": 3,
+      "path": "生活 家纺 家装 > 灯具 > LED灯",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 79,
+      "leaf_name": "行李箱",
+      "level": 3,
+      "path": "服饰 鞋包 运动 > 功能箱包 > 行李箱",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 80,
+      "leaf_name": "爱国者",
+      "level": 3,
+      "path": "手机 电脑 办公 > 热门品牌 > 爱国者",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 83,
+      "leaf_name": "车载冰箱",
+      "level": 3,
+      "path": "旅游 汽车 > 车载电器 > 车载冰箱",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 85,
+      "leaf_name": "巴黎欧莱雅",
+      "level": 3,
+      "path": "美妆个护 > 热门品牌 > 巴黎欧莱雅",
+      "linked_product_count": 722,
+      "sample_titles": [
+        {
+          "product_id": 259,
+          "title": "IVORPO【德国】双孔面盆水龙头洗脸盆冷热二合一卫生间洗手盆旋转水龙头"
+        },
+        {
+          "product_id": 557,
+          "title": "雷鸟【DC官方授权 典藏好礼】Air4 Pro蝙蝠侠联名正义版 智能AR眼镜 智能眼镜 高清巨幕观影眼镜"
+        },
+        {
+          "product_id": 585,
+          "title": "法恩莎铜冷热面盆水龙头洗脸盆洗手盆多用龙头卫生间龙头8606CP"
+        },
+        {
+          "product_id": 796,
+          "title": "铁青防紫外线偏光眼镜PG1 个"
+        },
+        {
+          "product_id": 798,
+          "title": "铁青司机眼镜Y40 副 黑框黑灰片"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 87,
+      "leaf_name": "电话机",
+      "level": 3,
+      "path": "大家电 生活电器 > 生活家电 > 电话机",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 88,
+      "leaf_name": "手机贴膜",
+      "level": 3,
+      "path": "手机 电脑 办公 > 手机配件 > 手机贴膜",
+      "linked_product_count": 201,
+      "sample_titles": [
+        {
+          "product_id": 238,
+          "title": "艾派客2026马年适用苹果17promax手机壳新款祥云浮雕小马iphone16皮纹镜头全包围防摔小众保护套情侣男女 【星宇橙】祥云小马浮雕皮纹-相机键全包+钢化膜 iPhone17Promax"
+        },
+        {
+          "product_id": 1439,
+          "title": "迈朗诗 适用苹果x钢化膜ihonex手机膜高清护眼全屏覆盖防爆玻璃手机贴膜 苹果x钢化膜【高清全透明】2片装"
+        },
+        {
+          "product_id": 1468,
+          "title": "施奈登【水凝2片装】适用华为HUAWEI手机防窥膜水凝软膜曲面屏全覆盖非钢化无黑边全胶保护膜  华为nova7 隐形全胶防窥水凝膜|2片装"
+        },
+        {
+          "product_id": 1473,
+          "title": "朗客适用华为PuraX/典藏版防窥手机膜HUAWEI阔型屏内屏保护膜隐形全胶水凝膜防刮防偷看自修复手机贴膜"
+        },
+        {
+          "product_id": 1475,
+          "title": "ALittleFlower【全网热销500W+防窥膜】适用iPhone17防窥钢化膜苹果17手机防偷窥膜苹果防摔抗指纹超薄高清全屏"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 90,
+      "leaf_name": "键盘",
+      "level": 3,
+      "path": "手机 电脑 办公 > 外设产品 > 键盘",
+      "linked_product_count": 660,
+      "sample_titles": [
+        {
+          "product_id": 72,
+          "title": "雷蛇（Razer）毒蝰v4pro专业版 无线电竞游戏鼠标 8K轻量化人体工程学设计 宏键鼠lol三角洲CS2吃鸡打瓦鼠标 毒蝰V4专业版 黑色【50K DPI 轻约49克】"
+        },
+        {
+          "product_id": 73,
+          "title": "惠普（HP）M241无线鼠标 办公鼠标 家用/商务办公/笔记本/台式机USB接口即插即用 轻音鼠标无线 黑色"
+        },
+        {
+          "product_id": 74,
+          "title": "西伯利亚EX 无线电竞游戏鼠标 轻量化旗舰2.4G有线双模办公 PAW3950传感器人体工学双8K长续航FPS抓握神鼠 EX玄空蓝【抓握神鼠】双8K-PAW3950"
+        },
+        {
+          "product_id": 75,
+          "title": "前行者机械手3代静音电竞游戏有线鼠标台式电脑笔记本外接网吧家用宏编程机械鼠标办公绝地求生cf外设 G3科技黑鼠标【宏编程静音升级版】"
+        },
+        {
+          "product_id": 76,
+          "title": "【TOP榜第1名】无线静音鼠标"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 91,
+      "leaf_name": "鼠标",
+      "level": 3,
+      "path": "手机 电脑 办公 > 外设产品 > 鼠标",
+      "linked_product_count": 727,
+      "sample_titles": [
+        {
+          "product_id": 72,
+          "title": "雷蛇（Razer）毒蝰v4pro专业版 无线电竞游戏鼠标 8K轻量化人体工程学设计 宏键鼠lol三角洲CS2吃鸡打瓦鼠标 毒蝰V4专业版 黑色【50K DPI 轻约49克】"
+        },
+        {
+          "product_id": 73,
+          "title": "惠普（HP）M241无线鼠标 办公鼠标 家用/商务办公/笔记本/台式机USB接口即插即用 轻音鼠标无线 黑色"
+        },
+        {
+          "product_id": 74,
+          "title": "西伯利亚EX 无线电竞游戏鼠标 轻量化旗舰2.4G有线双模办公 PAW3950传感器人体工学双8K长续航FPS抓握神鼠 EX玄空蓝【抓握神鼠】双8K-PAW3950"
+        },
+        {
+          "product_id": 75,
+          "title": "前行者机械手3代静音电竞游戏有线鼠标台式电脑笔记本外接网吧家用宏编程机械鼠标办公绝地求生cf外设 G3科技黑鼠标【宏编程静音升级版】"
+        },
+        {
+          "product_id": 76,
+          "title": "【TOP榜第1名】无线静音鼠标"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 92,
+      "leaf_name": "键鼠套装",
+      "level": 3,
+      "path": "手机 电脑 办公 > 外设产品 > 键鼠套装",
+      "linked_product_count": 7,
+      "sample_titles": [
+        {
+          "product_id": 1041,
+          "title": "全新升级】有线鼠标商务办公通用笔记本台式USB电脑鼠标家用游戏"
+        },
+        {
+          "product_id": 1782,
+          "title": "大号专用电竞鼠标垫加厚游戏简约网吧复古家用办公黑色精密锁边"
+        },
+        {
+          "product_id": 1806,
+          "title": "精密锁边雷蛇鼠标垫大号加厚小号耐用游戏电竞家用专用网吧办公【5月12日发完】"
+        },
+        {
+          "product_id": 1807,
+          "title": "赛飞燕 翼系列 电竞鼠标垫FPS无畏契约CSGO防水细面操控游戏专用"
+        },
+        {
+          "product_id": 4208,
+          "title": "牧马机械感键盘鼠标套装耳机三件套电脑电竞游戏专用有线无线外设"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 93,
+      "leaf_name": "巧克力",
+      "level": 3,
+      "path": "生鲜 酒水 粮油 > 休闲食品 > 巧克力",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 94,
+      "leaf_name": "罗技",
+      "level": 3,
+      "path": "手机 电脑 办公 > 热门品牌 > 罗技",
+      "linked_product_count": 686,
+      "sample_titles": [
+        {
+          "product_id": 72,
+          "title": "雷蛇（Razer）毒蝰v4pro专业版 无线电竞游戏鼠标 8K轻量化人体工程学设计 宏键鼠lol三角洲CS2吃鸡打瓦鼠标 毒蝰V4专业版 黑色【50K DPI 轻约49克】"
+        },
+        {
+          "product_id": 73,
+          "title": "惠普（HP）M241无线鼠标 办公鼠标 家用/商务办公/笔记本/台式机USB接口即插即用 轻音鼠标无线 黑色"
+        },
+        {
+          "product_id": 74,
+          "title": "西伯利亚EX 无线电竞游戏鼠标 轻量化旗舰2.4G有线双模办公 PAW3950传感器人体工学双8K长续航FPS抓握神鼠 EX玄空蓝【抓握神鼠】双8K-PAW3950"
+        },
+        {
+          "product_id": 75,
+          "title": "前行者机械手3代静音电竞游戏有线鼠标台式电脑笔记本外接网吧家用宏编程机械鼠标办公绝地求生cf外设 G3科技黑鼠标【宏编程静音升级版】"
+        },
+        {
+          "product_id": 76,
+          "title": "【TOP榜第1名】无线静音鼠标"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 96,
+      "leaf_name": "办公文具",
+      "level": 3,
+      "path": "手机 电脑 办公 > 文具 > 办公文具",
+      "linked_product_count": 66,
+      "sample_titles": [
+        {
+          "product_id": 615,
+          "title": "联想（Lenovo）初高中大学生书包旅行背包男女出差运动旅行通勤笔记本电脑包双肩包黑色16英寸【升级防水面料】"
+        },
+        {
+          "product_id": 646,
+          "title": "联想拯救者Y9000P 2026年补贴15% AI元启旗舰电竞游戏笔记本电脑r RTX5090可选 全新标压酷睿24核 Ultra9 32G(单根) 1TB 满血RTX5060 黑｜国补 16英寸OLED屏 2.5K超清｜240Hz高刷"
+        },
+        {
+          "product_id": 1199,
+          "title": "小米便携双模键盘 米白色 无线2.4G蓝牙双模家用办公mac笔记本台式机"
+        },
+        {
+          "product_id": 1202,
+          "title": "小米便携双模键盘 蓝色 无线2.4G蓝牙双模家用办公mac笔记本台式机"
+        },
+        {
+          "product_id": 2640,
+          "title": "前行者（EWEADN）Muse M98粉底液无线机械键盘有线蓝牙三模gasket客制化高颜值静音电竞游戏女生办公电脑笔记本通用 粉底液静音轴【RGB/三模/1万毫安】超静音"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 97,
+      "leaf_name": "励志",
+      "level": 3,
+      "path": "图书 游戏 文娱 > 图书 > 励志",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 98,
+      "leaf_name": "鼠标垫",
+      "level": 3,
+      "path": "手机 电脑 办公 > 外设产品 > 鼠标垫",
+      "linked_product_count": 7,
+      "sample_titles": [
+        {
+          "product_id": 9515,
+          "title": "拓栢 爱路护路路外宣传鼠标垫文具套装可定制 260*210mm*3mm 张"
+        },
+        {
+          "product_id": 9516,
+          "title": "拓栢 爱路护路路外宣传鼠标垫文具套装可定制 300*250mm*3mm 张"
+        },
+        {
+          "product_id": 9517,
+          "title": "拓栢 爱路护路路外宣传鼠标垫文具套装可定制 700*300mm*4mm 张"
+        },
+        {
+          "product_id": 9518,
+          "title": "拓栢 爱路护路路外宣传鼠标垫文具套装可定制 260*210mm*4mm 张"
+        },
+        {
+          "product_id": 9519,
+          "title": "拓栢 爱路护路路外宣传鼠标垫文具套装可定制 300*250mm*4mm 张"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 100,
+      "leaf_name": "中央空调",
+      "level": 3,
+      "path": "大家电 生活电器 > 大家电 > 中央空调",
+      "linked_product_count": 267,
+      "sample_titles": [
+        {
+          "product_id": 538,
+          "title": "浪莎（LangSha）鲨鱼裤女夏季超薄外穿冰皮防晒面膜空调裤紧身弹力打底瑜伽裤 摩卡（超薄无穿感） 1条 M  (超薄款尺码)80-130斤"
+        },
+        {
+          "product_id": 567,
+          "title": "海尔电热水器小蓝瓶净滤美肤洗 3300W变频 一级能效 镁棒免换热水器 7倍增容大水量 以旧换新补贴 80L 3300W 净滤小蓝瓶+富锶矿泉浴"
+        },
+        {
+          "product_id": 2544,
+          "title": "小米米家7号碱性电池环保干电池七号40粒装彩虹电池电子秤键盘鼠标计算器玩具闹钟手电家用空调电视遥控器门锁"
+        },
+        {
+          "product_id": 4861,
+          "title": "大金地暖中央空调一拖四一拖五6匹室外机 多联机变频一级能效"
+        },
+        {
+          "product_id": 4862,
+          "title": "奥克斯空调挂机大1.5匹一级三级变频大1匹家用卧室冷暖官旗正品"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 101,
+      "leaf_name": "空调",
+      "level": 3,
+      "path": "大家电 生活电器 > 大家电 > 空调",
+      "linked_product_count": 8,
+      "sample_titles": [
+        {
+          "product_id": 560,
+          "title": "卡萨帝（Casarte）燃气热水器16升家用天然气增压水伺服母婴级恒温一级静音以旧换新可嵌入式免费上门安装 16L 【恒温升级】小体积CP3"
+        },
+        {
+          "product_id": 5053,
+          "title": "节能省电荣事达小冰柜家用小型全冷冻箱冷藏两用迷你无霜商用冷柜"
+        },
+        {
+          "product_id": 8683,
+          "title": "带密码锁收纳箱家用箱子收纳盒零食玩具衣服收纳整理箱上锁储物箱"
+        },
+        {
+          "product_id": 8693,
+          "title": "特大号塑料收纳箱家用整理箱超大容量衣物被子储物箱后备箱收纳盒"
+        },
+        {
+          "product_id": 8849,
+          "title": "猎豹收纳箱整理箱储物箱收纳盒Q18/个"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 102,
+      "leaf_name": "空调扇",
+      "level": 3,
+      "path": "大家电 生活电器 > 生活家电 > 空调扇",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 103,
+      "leaf_name": "冰箱",
+      "level": 3,
+      "path": "大家电 生活电器 > 大家电 > 冰箱",
+      "linked_product_count": 270,
+      "sample_titles": [
+        {
+          "product_id": 560,
+          "title": "卡萨帝（Casarte）燃气热水器16升家用天然气增压水伺服母婴级恒温一级静音以旧换新可嵌入式免费上门安装 16L 【恒温升级】小体积CP3"
+        },
+        {
+          "product_id": 1079,
+          "title": "新日期元气森林冰茶900ml整箱12瓶装"
+        },
+        {
+          "product_id": 2077,
+          "title": "七彩虹RTX5060Ti 8G战斧豪华3风扇i5 14400F游戏组装电脑DIY主机"
+        },
+        {
+          "product_id": 2257,
+          "title": "契程AMD EPYC第四代霄龙 9554/9654/9754 DDR5  GPU液冷工作站科研 量化仿真计算基因测序并行算力主机 单路9554 64核128线程 3.1G 64G内存丨1TB固态丨4090 24G*1"
+        },
+        {
+          "product_id": 3550,
+          "title": "纽曼(Newsmy) 车载移动电源220v便携蓄电池大容量600W大功率快充停电应急自驾露营无人机车载冰箱储能电站 灰色"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 104,
+      "leaf_name": "扫地机器人",
+      "level": 3,
+      "path": "大家电 生活电器 > 生活家电 > 扫地机器人",
+      "linked_product_count": 2,
+      "sample_titles": [
+        {
+          "product_id": 246,
+          "title": "除尘神器室内除尘器超强吸附灰尘全自动除尘挂件捕捉粉尘清洁空气 一盒【范围小不推荐】"
+        },
+        {
+          "product_id": 537,
+          "title": "千居惠【6瓶液+2器】电蚊香液无味防叮咬孕婴可用家用驱蚊液长效灭蚊子"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 105,
+      "leaf_name": "吸尘器",
+      "level": 3,
+      "path": "大家电 生活电器 > 生活家电 > 吸尘器",
+      "linked_product_count": 187,
+      "sample_titles": [
+        {
+          "product_id": 246,
+          "title": "除尘神器室内除尘器超强吸附灰尘全自动除尘挂件捕捉粉尘清洁空气 一盒【范围小不推荐】"
+        },
+        {
+          "product_id": 2543,
+          "title": "Deli 得力18880 强吸力桌面清洁器/吸尘器 键盘除尘/迷你便携 白色"
+        },
+        {
+          "product_id": 5245,
+          "title": "【补贴15%】科沃斯T80S/T80/T50PRO滚筒洗地扫地机器人拖地一体机"
+        },
+        {
+          "product_id": 5246,
+          "title": "科沃斯滚筒洗地扫地机器人T90PRO扫吸拖一体机自动清洗官方旗舰店"
+        },
+        {
+          "product_id": 5247,
+          "title": "【爆款】MOVA扫地机器人V30Pro扫拖吸一体清洗全自动三合一官翻机"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 107,
+      "leaf_name": "电饭煲",
+      "level": 3,
+      "path": "大家电 生活电器 > 厨卫小电 > 电饭煲",
+      "linked_product_count": 310,
+      "sample_titles": [
+        {
+          "product_id": 31,
+          "title": "苏泊尔(SUPOR)电饭煲 0涂层电饭锅4L不锈钢内胆2-6人 家用智能多功能无涂层电饭煲新款SF40FC9001"
+        },
+        {
+          "product_id": 32,
+          "title": "苏泊尔(SUPOR)电饭煲3L/升家用小容量1-6人 智能预约不粘内胆 全自动多功能迷你电饭锅新品SF30FC0187"
+        },
+        {
+          "product_id": 33,
+          "title": "美的(Midea)电饭煲电饭锅IH加热家用4L 升大容量电饭锅多功能智能预约精铁釜蒸米饭锅煮饭锅MB-FB40S701"
+        },
+        {
+          "product_id": 34,
+          "title": "苏泊尔(SUPOR)电饭煲3升大容量 家用2-3人智能多功能 电饭锅煮饭锅蓝钻厚釜内胆 炫彩触控屏 SF30FC0187"
+        },
+        {
+          "product_id": 35,
+          "title": "美的(Midea)电饭煲 家用电饭锅 智能预约多功能煲汤煮米饭杂粮粥4升/L2-6人大容量前置大面板电煮锅RE429"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 108,
+      "leaf_name": "电压力锅",
+      "level": 3,
+      "path": "大家电 生活电器 > 厨卫小电 > 电压力锅",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 110,
+      "leaf_name": "蓝牙音箱",
+      "level": 3,
+      "path": "大家电 生活电器 > 视听影音 > 蓝牙音箱",
+      "linked_product_count": 144,
+      "sample_titles": [
+        {
+          "product_id": 1498,
+          "title": "EDIFIER/漫步者 K550电脑耳机头戴式游戏吃鸡电脑耳麦带麦克风话筒重低音有线通用"
+        },
+        {
+          "product_id": 1500,
+          "title": "EDIFIER/漫步者 K550电脑耳机头戴式游戏吃鸡电脑耳麦带麦克风话筒重低音有线通用"
+        },
+        {
+          "product_id": 1502,
+          "title": "EDIFIER/漫步者 K550电脑耳机头戴式游戏吃鸡电脑耳麦带麦克风话筒重低音有线通用"
+        },
+        {
+          "product_id": 1524,
+          "title": "EDIFIER/漫步者G30S雷霆版头戴式耳机电竞游戏耳麦吃鸡听声辩位蓝牙电脑带麦无线 银白色"
+        },
+        {
+          "product_id": 1533,
+          "title": "EDIFIER/漫步者G15竞技版头戴式耳机游戏电竞专用USB电脑耳机有线带麦克风新款"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 111,
+      "leaf_name": "台灯",
+      "level": 3,
+      "path": "生活 家纺 家装 > 灯具 > 台灯",
+      "linked_product_count": 360,
+      "sample_titles": [
+        {
+          "product_id": 536,
+          "title": "法恩莎面盆水龙头冷热双控出水浴室卫生间水龙头洗手盆龙头103SS"
+        },
+        {
+          "product_id": 546,
+          "title": "虛心竹樂湛文兵考级笛子专业竹笛初学者入门精制演奏级调儿童横笛男女乐器 F调+笛包 整节"
+        },
+        {
+          "product_id": 587,
+          "title": "泊恩尼（BOONEN）面盆水龙头冷热水二合一带水管洗脸盆卫生间台盆洗漱台全铜龙头 【冷热款】飞翔单孔+80cm管"
+        },
+        {
+          "product_id": 650,
+          "title": "[品牌补贴15%]欧普照明OPPLE LED台灯学生宿舍led台灯护眼学习书桌寝室阅读床头护眼台灯 【蜂窝防眩光】-米格2代升级-AAA级/休息提醒-延时关机"
+        },
+        {
+          "product_id": 651,
+          "title": "雷士照明L7系列全光谱大路灯学习阅读专用儿童护眼台灯落地灯 110瓦-普瑞全光谱-阅读模式-上下漫反射全域光"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 112,
+      "leaf_name": "音乐",
+      "level": 3,
+      "path": "图书 游戏 文娱 > 图书 > 音乐",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 113,
+      "leaf_name": "智能音箱",
+      "level": 3,
+      "path": "手机 电脑 办公 > 智能设备 > 智能音箱",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 114,
+      "leaf_name": "一体机电脑",
+      "level": 3,
+      "path": "手机 电脑 办公 > 电脑整机 > 一体机电脑",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 115,
+      "leaf_name": "家庭影院",
+      "level": 3,
+      "path": "大家电 生活电器 > 视听影音 > 家庭影院",
+      "linked_product_count": 111,
+      "sample_titles": [
+        {
+          "product_id": 5580,
+          "title": "蓝牙音箱无线音响高音质2026新款户外便捷式德国柏林之声重低音炮"
+        },
+        {
+          "product_id": 5582,
+          "title": "枕下音响枕头蓝牙音箱2026新款枕上白噪音睡眠神器枕边音碟音质好"
+        },
+        {
+          "product_id": 5583,
+          "title": "来酷骨传导睡眠蓝牙音箱睡觉神器高音质降噪哄睡白噪音枕下助眠"
+        },
+        {
+          "product_id": 5584,
+          "title": "蓝牙音箱小型高音质超重低音超长户外续航低音炮无线音响RGB"
+        },
+        {
+          "product_id": 5586,
+          "title": "蓝牙音箱低音炮车载音响无线收款小型桌面高音质迷你家用户外k歌"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 117,
+      "leaf_name": "数码相机",
+      "level": 3,
+      "path": "手机 电脑 办公 > 摄影摄像 > 数码相机",
+      "linked_product_count": 125,
+      "sample_titles": [
+        {
+          "product_id": 5764,
+          "title": "【送赠品】神牛it20 it22闪光灯单反胶片相机适用佳能富士xt5尼康z30索尼zve10热靴机顶灯TTL测光专业补光灯"
+        },
+        {
+          "product_id": 5765,
+          "title": "爱国者D9Pro美拍版数码相机微单款翻转屏入门vlog新手学生专用ccd"
+        },
+        {
+          "product_id": 5766,
+          "title": "微单数码照相机自拍ccd高清旅游学生党校园随身入门款女生拍立得"
+        },
+        {
+          "product_id": 5767,
+          "title": "松典（数码） DC403高清学生党旅游随身小型校园女生CCD风格相机"
+        },
+        {
+          "product_id": 5768,
+          "title": "爱国者D9Pro美拍版数码相机ccd风格学生专用女生新手入门高清旅游"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 118,
+      "leaf_name": "单反相机",
+      "level": 3,
+      "path": "手机 电脑 办公 > 摄影摄像 > 单反相机",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 120,
+      "leaf_name": "摩托车",
+      "level": 3,
+      "path": "旅游 汽车 > 整车装备 > 摩托车",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 122,
+      "leaf_name": "存储卡",
+      "level": 3,
+      "path": "手机 电脑 办公 > 数码配件 > 存储卡",
+      "linked_product_count": 23,
+      "sample_titles": [
+        {
+          "product_id": 2556,
+          "title": "品胜(PISEN)TYPE-C手机连接线 OTG功能 适用华为mate20 P20 小米9 三星 等可接U盘 键盘鼠标"
+        },
+        {
+          "product_id": 4570,
+          "title": "新款商务高档笔记本本子定制可印logo签字笔u盘礼盒定制签字笔刻字加厚学习办公记事本皮面本企业礼品定做"
+        },
+        {
+          "product_id": 5589,
+          "title": "德国蓝牙音箱迷你可携式插卡小音响外放可插U盘无线 线手机低音炮"
+        },
+        {
+          "product_id": 5606,
+          "title": "无线蓝牙音箱可插U盘插卡低音炮手机电脑迷你便携式小型音响家用"
+        },
+        {
+          "product_id": 5647,
+          "title": "纽曼（Newmine）K97无线蓝牙音箱广场舞音响户外大音量便携式低音炮家用K歌带麦克风插U盘音乐播放器微信收款喇叭"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 124,
+      "leaf_name": "游戏手柄",
+      "level": 3,
+      "path": "手机 电脑 办公 > 游戏设备 > 游戏手柄",
+      "linked_product_count": 145,
+      "sample_titles": [
+        {
+          "product_id": 2079,
+          "title": "AMD 锐龙 5700G/5600GT核显电竞游戏直播电脑主机台式机DIY组装机"
+        },
+        {
+          "product_id": 2110,
+          "title": "lol/cf/瓦游戏组装台式电脑主机全套商务办公家用便宜"
+        },
+        {
+          "product_id": 2123,
+          "title": "Intel/至强E52686v4双路多开电脑主机游戏台式服务器72线程模拟器"
+        },
+        {
+          "product_id": 2133,
+          "title": "至强E5 2686v4 2696v4主机工作室虚拟机模拟器多开游戏办公台式机"
+        },
+        {
+          "product_id": 2249,
+          "title": "36核32G内存4060游戏电脑台式机台式电脑"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 125,
+      "leaf_name": "电视",
+      "level": 3,
+      "path": "大家电 生活电器 > 大家电 > 电视",
+      "linked_product_count": 144,
+      "sample_titles": [
+        {
+          "product_id": 181,
+          "title": "ROG夜魔 机械键盘 无线/蓝牙三模游戏键盘 RGB热插拔客制化Gasket结构OLED屏键盘 暗夜黑 雪武白轴【政府补贴10%】"
+        },
+        {
+          "product_id": 435,
+          "title": "焰驰达适用小米10pro/11Ultra/12pro青春版/米9/CC9pro手机屏幕总成内外屏 小米11 Ultra屏幕总成【纯原OLED材质】"
+        },
+        {
+          "product_id": 437,
+          "title": "焰驰达适用IQOOneo5/neo3/5se/活力/neo8屏幕总成/手机维修/内外玻璃显示触摸一体液晶屏 iqooneo5屏幕总成【纯原OLED带指纹】"
+        },
+        {
+          "product_id": 556,
+          "title": "米柔 新中式山水壁纸客厅电视背景墙纸沙发影视墙壁布意境水墨画墙布 3D【无缝】无纺宣绒布/平方"
+        },
+        {
+          "product_id": 608,
+          "title": "联想拯救者Y9000P 2026年补贴15% 旗舰电竞游戏笔记本电脑 AI元启大学生办公手提本 酷睿Ultra9 32G 1T 满血5060 黑丨国家补贴 16英寸OLED专业电竞屏｜2.5K超清｜2"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 126,
+      "leaf_name": "头戴式耳机",
+      "level": 3,
+      "path": "手机 电脑 办公 > 外设产品 > 头戴式耳机",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 128,
+      "leaf_name": "铂金",
+      "level": 3,
+      "path": "服饰 鞋包 运动 > 投资金银 > 铂金",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 130,
+      "leaf_name": "奢侈品",
+      "level": 3,
+      "path": "服饰 鞋包 运动 > 时尚饰品 > 奢侈品",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 131,
+      "leaf_name": "石榴",
+      "level": 3,
+      "path": "生鲜 酒水 粮油 > 水果 > 石榴",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 134,
+      "leaf_name": "儿童裙子",
+      "level": 3,
+      "path": "母婴 奶粉 尿裤 > 童装 > 儿童裙子",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 135,
+      "leaf_name": "回力",
+      "level": 3,
+      "path": "服饰 鞋包 运动 > 热门品牌 > 回力",
+      "linked_product_count": 629,
+      "sample_titles": [
+        {
+          "product_id": 1,
+          "title": "7双装浪莎男士袜子男纯棉春秋弹力舒适透气休闲运动中长筒袜潮流篮球袜四季款"
+        },
+        {
+          "product_id": 2,
+          "title": "6双浪莎男士袜子男中筒休闲棉袜春秋冬季运动吸汗透气四季纯色商务篮球袜"
+        },
+        {
+          "product_id": 3,
+          "title": "浪莎袜子男夏季薄款透气防臭中筒全棉袜白色网眼运动夏天纯棉男袜"
+        },
+        {
+          "product_id": 4,
+          "title": "浪莎袜子女夏季薄款纯棉防臭防脚气白色堆堆袜2024新款中筒袜"
+        },
+        {
+          "product_id": 5,
+          "title": "浪莎男士袜子男夏季短袜棉质薄款中筒运动袜黑色吸汗透气休闲商务袜"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 136,
+      "leaf_name": "安踏",
+      "level": 3,
+      "path": "服饰 鞋包 运动 > 热门品牌 > 安踏",
+      "linked_product_count": 444,
+      "sample_titles": [
+        {
+          "product_id": 5,
+          "title": "浪莎男士袜子男夏季短袜棉质薄款中筒运动袜黑色吸汗透气休闲商务袜"
+        },
+        {
+          "product_id": 8,
+          "title": "浪莎女士袜子女长筒袜纯棉条纹中高筒袜春秋冬季休闲运动搭配鲨鱼裤"
+        },
+        {
+          "product_id": 10,
+          "title": "浪莎袜子男短袜夏款纯棉防臭吸汗短筒薄款全棉袜夏季男士船袜"
+        },
+        {
+          "product_id": 12,
+          "title": "浪莎丝袜男士袜子夏季薄款款透气冰丝黑色商务休闲纯色中筒袜"
+        },
+        {
+          "product_id": 13,
+          "title": "浪莎丝袜男春夏季薄款透气中筒夏天短袜丝光超薄黑色男士袜子冰丝"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 137,
+      "leaf_name": "海澜之家",
+      "level": 3,
+      "path": "服饰 鞋包 运动 > 热门品牌 > 海澜之家",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 138,
+      "leaf_name": "阿迪达斯",
+      "level": 3,
+      "path": "服饰 鞋包 运动 > 热门品牌 > 阿迪达斯",
+      "linked_product_count": 313,
+      "sample_titles": [
+        {
+          "product_id": 1,
+          "title": "7双装浪莎男士袜子男纯棉春秋弹力舒适透气休闲运动中长筒袜潮流篮球袜四季款"
+        },
+        {
+          "product_id": 2,
+          "title": "6双浪莎男士袜子男中筒休闲棉袜春秋冬季运动吸汗透气四季纯色商务篮球袜"
+        },
+        {
+          "product_id": 3,
+          "title": "浪莎袜子男夏季薄款透气防臭中筒全棉袜白色网眼运动夏天纯棉男袜"
+        },
+        {
+          "product_id": 4,
+          "title": "浪莎袜子女夏季薄款纯棉防臭防脚气白色堆堆袜2024新款中筒袜"
+        },
+        {
+          "product_id": 6,
+          "title": "浪莎男士袜子男纯棉中筒秋冬季加厚保暖毛圈袜吸汗舒适不冻脚毛巾袜 加厚黑色5双 均码"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 140,
+      "leaf_name": "皮鞋",
+      "level": 3,
+      "path": "母婴 奶粉 尿裤 > 童鞋 > 皮鞋",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 141,
+      "leaf_name": "双肩包",
+      "level": 3,
+      "path": "服饰 鞋包 运动 > 功能箱包 > 双肩包",
+      "linked_product_count": 191,
+      "sample_titles": [
+        {
+          "product_id": 446,
+          "title": "鄂尔多斯高端特级羊绒线100%山羊绒26/2细羊绒毛线手编围巾机织 嫣红（买一两送一两） 100%山羊绒"
+        },
+        {
+          "product_id": 543,
+          "title": "【二手99新】浪琴Longines男表制表传统名匠系列 八针月相 自动机械腕表 奢侈品手表 白盘钢带【表径42mm】 原装正品假一赔三"
+        },
+        {
+          "product_id": 549,
+          "title": "千百度（C.BANNER）包包女包托特大包大容量斜挎单肩子母包生日母亲节礼物实用送妈妈"
+        },
+        {
+          "product_id": 562,
+          "title": "煦赟黑色宽包带配件  斜跨单买百搭带子宽肩带斜挎替换带背包带宽肩带 2.5厘米哑光黑鹰嘴扣"
+        },
+        {
+          "product_id": 615,
+          "title": "联想（Lenovo）初高中大学生书包旅行背包男女出差运动旅行通勤笔记本电脑包双肩包黑色16英寸【升级防水面料】"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 142,
+      "leaf_name": "旅行包",
+      "level": 3,
+      "path": "服饰 鞋包 运动 > 功能箱包 > 旅行包",
+      "linked_product_count": 44,
+      "sample_titles": [
+        {
+          "product_id": 543,
+          "title": "【二手99新】浪琴Longines男表制表传统名匠系列 八针月相 自动机械腕表 奢侈品手表 白盘钢带【表径42mm】 原装正品假一赔三"
+        },
+        {
+          "product_id": 549,
+          "title": "千百度（C.BANNER）包包女包托特大包大容量斜挎单肩子母包生日母亲节礼物实用送妈妈"
+        },
+        {
+          "product_id": 1653,
+          "title": "正品NIKE耐克跑步单肩包休闲健身腰包男女运动胸包斜挎包DB0490"
+        },
+        {
+          "product_id": 6587,
+          "title": "YOUMAI中国旅行包大容量男2025出差旅游双肩包手提行李包健身包"
+        },
+        {
+          "product_id": 6590,
+          "title": "双肩包休闲旅行男大学生通勤大容量电脑书包女初中高中生2026新款"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 143,
+      "leaf_name": "拉杆箱",
+      "level": 3,
+      "path": "服饰 鞋包 运动 > 功能箱包 > 拉杆箱",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 144,
+      "leaf_name": "真维斯",
+      "level": 3,
+      "path": "服饰 鞋包 运动 > 热门品牌 > 真维斯",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 145,
+      "leaf_name": "黄金",
+      "level": 3,
+      "path": "服饰 鞋包 运动 > 投资金银 > 黄金",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 146,
+      "leaf_name": "珀莱雅",
+      "level": 3,
+      "path": "美妆个护 > 热门品牌 > 珀莱雅",
+      "linked_product_count": 235,
+      "sample_titles": [
+        {
+          "product_id": 3564,
+          "title": "敬平网红led化妆镜带灯桌面台式梳妆镜补光便携随身充电式美妆镜子女 圆形三色光1200mA便携式用镜"
+        },
+        {
+          "product_id": 3565,
+          "title": "敬平网红led化妆镜带灯桌面台式梳妆镜补光便携随身充电式美妆镜子女 椭圆单色光1200mA+放大镜便携式用镜"
+        },
+        {
+          "product_id": 3566,
+          "title": "敬平网红led化妆镜带灯桌面台式梳妆镜补光便携随身充电式美妆镜子女 无灯款圆形便携式用镜"
+        },
+        {
+          "product_id": 3567,
+          "title": "敬平网红led化妆镜带灯桌面台式梳妆镜补光便携随身充电式美妆镜子女 圆形三色光1200mA+放大镜便携式用镜"
+        },
+        {
+          "product_id": 3568,
+          "title": "敬平网红led化妆镜带灯桌面台式梳妆镜补光便携随身充电式美妆镜子女 圆形单色光1200mA便携式用镜"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 147,
+      "leaf_name": "雅诗兰黛",
+      "level": 3,
+      "path": "美妆个护 > 热门品牌 > 雅诗兰黛",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 148,
+      "leaf_name": "资生堂",
+      "level": 3,
+      "path": "美妆个护 > 热门品牌 > 资生堂",
+      "linked_product_count": 114,
+      "sample_titles": [
+        {
+          "product_id": 7038,
+          "title": "日本资生堂UNO吾诺男士洗面奶磨砂清洁控油保湿清爽 洁面乳130g 蓝色-深层清洁"
+        },
+        {
+          "product_id": 7042,
+          "title": "VidiVici女神洗面奶 韩国氨基酸洁面乳温和深清洁 120ml 一支装"
+        },
+        {
+          "product_id": 7046,
+          "title": "UNO吾诺男士洗面奶控油清爽去角质去黑头洁面乳130g 三支装 蓝色+黑色+绿色（3支装）"
+        },
+        {
+          "product_id": 7050,
+          "title": "VidiVici女神洗面奶 韩国氨基酸洁面乳温和深清洁 120ml 两支装"
+        },
+        {
+          "product_id": 7054,
+          "title": "日本资生堂UNO吾诺男士洗面奶 活炭深层清洁洁面乳130g 黑色-清爽控油"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 150,
+      "leaf_name": "洁面乳",
+      "level": 3,
+      "path": "美妆个护 > 面部护理 > 洁面乳",
+      "linked_product_count": 570,
+      "sample_titles": [
+        {
+          "product_id": 1051,
+          "title": "元气森林气泡水480ml无糖维C橙白桃味汽水碳酸饮料整箱批发特价"
+        },
+        {
+          "product_id": 1057,
+          "title": "元气森林气泡水白桃夏黑橙味青柠味饮料480ml*9瓶0糖0脂0卡多口味【5月11日发完】"
+        },
+        {
+          "product_id": 1059,
+          "title": "元气森林气泡水饮料280ml*24瓶便携小瓶装清爽夏季解渴饮品混合装"
+        },
+        {
+          "product_id": 1063,
+          "title": "元气森林多口味气泡水480ml0糖0脂0卡蜜桃葡萄无糖汽水饮料整箱"
+        },
+        {
+          "product_id": 1068,
+          "title": "元气森林气泡水280ml*6瓶白桃夏黑葡萄维c味气泡水0糖0脂0卡饮料"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 151,
+      "leaf_name": "面膜面贴",
+      "level": 3,
+      "path": "美妆个护 > 面部护理 > 面膜面贴",
+      "linked_product_count": 9,
+      "sample_titles": [
+        {
+          "product_id": 538,
+          "title": "浪莎（LangSha）鲨鱼裤女夏季超薄外穿冰皮防晒面膜空调裤紧身弹力打底瑜伽裤 摩卡（超薄无穿感） 1条 M  (超薄款尺码)80-130斤"
+        },
+        {
+          "product_id": 5061,
+          "title": "歌岚化妆护肤品美妆小冰箱收纳美容面膜加热恒温专业保鲜专用"
+        },
+        {
+          "product_id": 7049,
+          "title": "(PECHOIN)百雀羚面膜面贴膜 8杯水保湿水嫩面膜20片 保湿补水"
+        },
+        {
+          "product_id": 7051,
+          "title": "(CHANDO)自然堂面膜 面贴膜 保湿补水 烟酰胺细致提亮面膜 5片"
+        },
+        {
+          "product_id": 7052,
+          "title": "(OSM)欧诗漫面膜 面贴膜 新老款随机发 美白淡斑面膜"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 152,
+      "leaf_name": "红茶",
+      "level": 3,
+      "path": "生鲜 酒水 粮油 > 茗茶 > 红茶",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 153,
+      "leaf_name": "润唇膏",
+      "level": 3,
+      "path": "美妆个护 > 魅力彩妆 > 润唇膏",
+      "linked_product_count": 80,
+      "sample_titles": [
+        {
+          "product_id": 2964,
+          "title": "莱欧葡萄品1847零度澳洲原瓶进口红酒脱醇无醇无酒精葡萄汁ZERO宴请聚餐挡酒 【1847·精品脱醇|双支礼盒】"
+        },
+        {
+          "product_id": 7104,
+          "title": "李佳琪直播间2026新款大牌正品口红不掉色沾杯豆沙哑光官方旗舰店"
+        },
+        {
+          "product_id": 7106,
+          "title": "CHANEL/香奈儿coco flash炫光金管银管口红滋润152 90 112 144"
+        },
+        {
+          "product_id": 7110,
+          "title": "【圣诞礼物】Gucci古驰经典倾色口红干花礼盒系列套装"
+        },
+        {
+          "product_id": 7111,
+          "title": "卡姿兰口红唇釉不掉色不沾杯2026裸色系口红礼盒素颜显白官方正品"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 154,
+      "leaf_name": "兰蔻",
+      "level": 3,
+      "path": "美妆个护 > 热门品牌 > 兰蔻",
+      "linked_product_count": 10,
+      "sample_titles": [
+        {
+          "product_id": 2964,
+          "title": "莱欧葡萄品1847零度澳洲原瓶进口红酒脱醇无醇无酒精葡萄汁ZERO宴请聚餐挡酒 【1847·精品脱醇|双支礼盒】"
+        },
+        {
+          "product_id": 7131,
+          "title": "爆闪预警！水光镜面唇釉珠光细闪唇蜜玻璃嘟嘟唇自然持妆口红唇彩"
+        },
+        {
+          "product_id": 7132,
+          "title": "【母亲节礼物】YSL圣罗兰黑管爱心唇釉 镜面口红610冰乌龙生日女"
+        },
+        {
+          "product_id": 7134,
+          "title": "【自营】下拉详情领优惠YSL/圣罗兰黑管唇釉&爱心限定款镜面口红"
+        },
+        {
+          "product_id": 7135,
+          "title": "YSL圣罗兰黑管唇釉610 416 440  620镜面爱心口红新色442 622 443"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 155,
+      "leaf_name": "芭乐",
+      "level": 3,
+      "path": "生鲜 酒水 粮油 > 水果 > 芭乐",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 156,
+      "leaf_name": "卸妆",
+      "level": 3,
+      "path": "美妆个护 > 魅力彩妆 > 卸妆",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 157,
+      "leaf_name": "防晒霜",
+      "level": 3,
+      "path": "美妆个护 > 面部护理 > 防晒霜",
+      "linked_product_count": 246,
+      "sample_titles": [
+        {
+          "product_id": 1884,
+          "title": "双汇王中王270g袋装优级火腿肠休闲零食小吃泡面搭档即食香肠"
+        },
+        {
+          "product_id": 1887,
+          "title": "双汇王中王270g袋装优级火腿肠休闲零食小吃泡面搭档即食香肠"
+        },
+        {
+          "product_id": 1896,
+          "title": "新货】双汇润口香甜王玉米肠休闲零食火腿肠小吃解馋方便速食240g"
+        },
+        {
+          "product_id": 1904,
+          "title": "香辣香脆肠玉米热狗肠 多味即食 休闲零食 泡沫搭档 整箱批发包邮"
+        },
+        {
+          "product_id": 1910,
+          "title": "双汇肉花肠70g即食香肠火腿肠批发休闲零食小吃泡面搭档方便速食"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 158,
+      "leaf_name": "防晒隔离",
+      "level": 3,
+      "path": "美妆个护 > 面部护理 > 防晒隔离",
+      "linked_product_count": 3,
+      "sample_titles": [
+        {
+          "product_id": 7568,
+          "title": "毛戈平妆前防晒隔离乳30ml防晒霜SPF50+母亲节520礼物"
+        },
+        {
+          "product_id": 7627,
+          "title": "(PECHOIN)百雀羚防晒霜 水嫩精纯防晒隔离乳40g SPF50+ PA+++ 防晒隔离 新老款随机发"
+        },
+        {
+          "product_id": 7630,
+          "title": "Cosme Decorte黛珂 多重防晒乳霜 隔离乳 防晒霜 60gAG白肌隔离液保湿SPF50+ AG白肌多重防晒乳"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 159,
+      "leaf_name": "粉底/遮瑕",
+      "level": 3,
+      "path": "美妆个护 > 魅力彩妆 > 粉底/遮瑕",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 160,
+      "leaf_name": "猪肉",
+      "level": 3,
+      "path": "生鲜 酒水 粮油 > 禽蛋肉类 > 猪肉",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 161,
+      "leaf_name": "鸡肉",
+      "level": 3,
+      "path": "生鲜 酒水 粮油 > 禽蛋肉类 > 鸡肉",
+      "linked_product_count": 352,
+      "sample_titles": [
+        {
+          "product_id": 1885,
+          "title": "双汇王中王火腿肠玉米肠鸡肉肠泡面搭档香肠零食多种口味混装整箱"
+        },
+        {
+          "product_id": 1886,
+          "title": "新货双汇鸡肉火腿肠70g即食58g鸡肉肠整箱批发香肠零食烧烤淀粉肠"
+        },
+        {
+          "product_id": 1888,
+          "title": "双汇王中王火腿肠玉米肠鸡肉肠泡面搭档香肠零食多种口味混装整箱"
+        },
+        {
+          "product_id": 1889,
+          "title": "双汇鸡肉肠30g即食鸡肉香肠熏煮香肠整箱火腿肠批发零食"
+        },
+        {
+          "product_id": 1892,
+          "title": "双汇王中王火腿肠鸡肉肠玉米肠泡面拍档润口香甜王整箱混装小零食"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 164,
+      "leaf_name": "狗零食",
+      "level": 3,
+      "path": "绿植农宠 > 宠物生活 > 狗零食",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 165,
+      "leaf_name": "草莓",
+      "level": 3,
+      "path": "生鲜 酒水 粮油 > 水果 > 草莓",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 166,
+      "leaf_name": "香蕉",
+      "level": 3,
+      "path": "生鲜 酒水 粮油 > 水果 > 香蕉",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 167,
+      "leaf_name": "龙井",
+      "level": 3,
+      "path": "生鲜 酒水 粮油 > 茗茶 > 龙井",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 170,
+      "leaf_name": "瑞幸",
+      "level": 3,
+      "path": "卡券生活 > 热门品牌 > 瑞幸",
+      "linked_product_count": 37,
+      "sample_titles": [
+        {
+          "product_id": 7811,
+          "title": "瑞幸浓缩咖啡液15ml*15便捷袋装0糖0脂美式无糖黑咖速溶生椰拿铁"
+        },
+        {
+          "product_id": 7812,
+          "title": "瑞幸咖啡浓缩咖啡液无糖脂速溶冰美式无糖黑咖啡生椰拿铁15杯条装"
+        },
+        {
+          "product_id": 7814,
+          "title": "【下拉领优惠】瑞幸咖啡浓缩咖啡液速溶冰美式无糖黑咖啡拿铁32杯"
+        },
+        {
+          "product_id": 7817,
+          "title": "瑞幸挂耳咖啡吸猫挂耳咖啡暖心小布偶甜蜜小英短黑咖啡美式咖啡"
+        },
+        {
+          "product_id": 7818,
+          "title": "瑞幸浓缩咖啡液0蔗糖速溶冰美式意式黑咖啡生椰拿铁即享32杯盒装"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 171,
+      "leaf_name": "铁观音",
+      "level": 3,
+      "path": "生鲜 酒水 粮油 > 茗茶 > 铁观音",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 172,
+      "leaf_name": "牛油果",
+      "level": 3,
+      "path": "生鲜 酒水 粮油 > 水果 > 牛油果",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 173,
+      "leaf_name": "雀巢",
+      "level": 3,
+      "path": "生鲜 酒水 粮油 > 热门品牌 > 雀巢",
+      "linked_product_count": 199,
+      "sample_titles": [
+        {
+          "product_id": 552,
+          "title": "JCZS德国早餐杯豆浆牛奶燕麦杯便携粥杯喝酸奶上班外带豆浆杯带盖带勺 白色600ml+折叠汤勺 316不锈钢内胆"
+        },
+        {
+          "product_id": 582,
+          "title": "JCZS德国品牌不锈钢泡面碗折叠带盖碗宿舍用学生碗筷套装方便面碗个人 加厚加大款【尊贵黑】可泡2包面"
+        },
+        {
+          "product_id": 1891,
+          "title": "双汇辣吗?辣藤椒泡椒风味香肠35g即食香辣泡面搭档火腿肠零食"
+        },
+        {
+          "product_id": 1907,
+          "title": "双汇35g辣吗辣藤椒风味香肠出游零食辣味火腿肠学生即食泡面搭档"
+        },
+        {
+          "product_id": 1944,
+          "title": "双汇辣吗辣藤椒肠320g辣香肠出游必备零食火腿肠煎炸川味辣肠"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 174,
+      "leaf_name": "荔枝",
+      "level": 3,
+      "path": "生鲜 酒水 粮油 > 水果 > 荔枝",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 175,
+      "leaf_name": "咖啡机",
+      "level": 3,
+      "path": "大家电 生活电器 > 厨卫小电 > 咖啡机",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 177,
+      "leaf_name": "添加剂",
+      "level": 3,
+      "path": "旅游 汽车 > 系统养护 > 添加剂",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 179,
+      "leaf_name": "投影机",
+      "level": 3,
+      "path": "手机 电脑 办公 > 办公设备 > 投影机",
+      "linked_product_count": 16,
+      "sample_titles": [
+        {
+          "product_id": 5959,
+          "title": "【2025全新升级款】游戏机家用连电视投影仪4K高清街机双人手柄摇杆经典FC红白机礼物送老公男友"
+        },
+        {
+          "product_id": 8121,
+          "title": "坚果投影(JMGO)P5S投影仪 便携家庭影院 一体式隐藏云台投影"
+        },
+        {
+          "product_id": 8122,
+          "title": "坚果投影(JMGO)X3 Air 超亮版投影仪三色激光家用护眼超高清投影仪可连手机投屏卧室无线投屏家庭影院"
+        },
+        {
+          "product_id": 8137,
+          "title": "坚果投影(JMGO)N5 Ultra Max 4K超高清三色激光云台投影仪 变焦自动移轴家用智能高清家庭影院投影机 N5"
+        },
+        {
+          "product_id": 8145,
+          "title": "坚果(JMGO)N5 Ultra Max 4K超新品高清三色激光云台投影仪 变焦自动移轴家用智能高清家庭影院投影机"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 180,
+      "leaf_name": "蒙牛",
+      "level": 3,
+      "path": "生鲜 酒水 粮油 > 热门品牌 > 蒙牛",
+      "linked_product_count": 220,
+      "sample_titles": [
+        {
+          "product_id": 78,
+          "title": "惠普（HP）G100鼠标有线办公人体工学 笔记本电脑台式机通用USB适用 黑色静音"
+        },
+        {
+          "product_id": 98,
+          "title": "七彩虹（Colorful）七彩虹E14轻薄AI笔记本电脑锐龙R7-7735HS超清屏 高性能商务办公学生游戏手提电脑 超薄  【高配轻薄全能本】锐龙R7-独家Ai助手 16G内存+512G超速固态硬盘【热销爆款】"
+        },
+        {
+          "product_id": 104,
+          "title": "联想笔记本电脑 2026补贴15％锐龙版高性能轻薄本 扬天V商务办公网课AI学生游戏手提本 新款标压锐龙7-170 16G内存 512G高速固态 V15 游戏级显卡 IPS全高清屏 精装升级  WiFi6"
+        },
+        {
+          "product_id": 105,
+          "title": "HUIWEI笔记本电脑2026新品上市【官方补贴30%】酷睿i7娱乐商务办公电竞游戏学生网课手提金属轻薄本 【高配】英伟达独显【抗蓝光+高刷屏+指纹锁】 32G运行+1TB超速固态"
+        },
+        {
+          "product_id": 106,
+          "title": "HUIWEI国行【官方补贴30%】新款笔记本电脑酷睿i7高性能网课学习办公 游戏学生手提金属轻薄本 【高配】酷睿i7独显6G【抗蓝光+高刷屏+指纹锁】 32G运行+1T超速硬盘"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 181,
+      "leaf_name": "伊利",
+      "level": 3,
+      "path": "生鲜 酒水 粮油 > 热门品牌 > 伊利",
+      "linked_product_count": 113,
+      "sample_titles": [
+        {
+          "product_id": 924,
+          "title": "BOLON暴龙眼镜近视眼镜框轻商务眉架光学镜男女款可配依视路片BJ6105 B16-银色/透灰 单镜框"
+        },
+        {
+          "product_id": 950,
+          "title": "小红书半框近视眼镜理工男痞帅高颜值防蓝光通勤平光镜女学生韩潮"
+        },
+        {
+          "product_id": 953,
+          "title": "日常出行通用款纯欲半框近视眼镜学院风可配有度数散光定制防蓝光"
+        },
+        {
+          "product_id": 961,
+          "title": "小红书黑框近视眼镜女有度数学生男大框显瘦防蓝光辐射素颜神器潮"
+        },
+        {
+          "product_id": 967,
+          "title": "日常出行通用款纯欲半框近视眼镜学院风可配有度数散光定制防蓝光"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 183,
+      "leaf_name": "低温奶",
+      "level": 3,
+      "path": "生鲜 酒水 粮油 > 牛奶乳品 > 低温奶",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 184,
+      "leaf_name": "晨光",
+      "level": 3,
+      "path": "手机 电脑 办公 > 热门品牌 > 晨光",
+      "linked_product_count": 2,
+      "sample_titles": [
+        {
+          "product_id": 11175,
+          "title": "白雪FP10大容量直液式钢笔书写流畅免换墨囊一次性速干钢笔小学生"
+        },
+        {
+          "product_id": 11242,
+          "title": "派克（PARKER）钢笔墨水笔高端轻奢绣球花礼盒IM花艺系列礼盒男士送女士创意颜值文具钢笔马卡龙毕业纪念上岸礼物 IM粉色幻想金夹墨水笔+绣球花艺礼盒"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 185,
+      "leaf_name": "公牛",
+      "level": 3,
+      "path": "生活 家纺 家装 > 热门品牌 > 公牛",
+      "linked_product_count": 1267,
+      "sample_titles": [
+        {
+          "product_id": 245,
+          "title": "TOVOO免安装家用浴缸亚克力浴缸一体独立式四裙边酒店民宿网红成人浴缸 一体浴缸 空缸 1.65m"
+        },
+        {
+          "product_id": 247,
+          "title": "骆驼（CAMEL）户外露营帐篷天幕二合一便携式防晒加厚黑胶野营帐173BA6B110"
+        },
+        {
+          "product_id": 248,
+          "title": "富俪姿大豆纤维被子母双胎二合一春秋冬被芯收纳袋单人学生宿舍四季通用 浅灰【10%大豆纤维】 150x200cm【春秋被】4斤"
+        },
+        {
+          "product_id": 249,
+          "title": "骆驼（CAMEL）帐篷户外便携式折叠加厚涂银防雨防晒全自动露营用品 5017奶酪色"
+        },
+        {
+          "product_id": 251,
+          "title": "柳木菜板整木和面板实心实木家用整块菜板厨房擀面板砧板切菜案板 精选黄河旱柳【整块独板】 长方形 【整木】50*35*2.5厘米"
+        }
+      ],
+      "checks": {
+        "brand_profile": {
+          "profiled": true,
+          "implausible_count": 1197,
+          "implausible_ratio": 0.944751,
+          "sample_implausible": [
+            {
+              "product_id": 245,
+              "title": "TOVOO免安装家用浴缸亚克力浴缸一体独立式四裙边酒店民宿网红成人浴缸 一体浴缸 空缸 1.65m"
+            },
+            {
+              "product_id": 247,
+              "title": "骆驼（CAMEL）户外露营帐篷天幕二合一便携式防晒加厚黑胶野营帐173BA6B110"
+            },
+            {
+              "product_id": 248,
+              "title": "富俪姿大豆纤维被子母双胎二合一春秋冬被芯收纳袋单人学生宿舍四季通用 浅灰【10%大豆纤维】 150x200cm【春秋被】4斤"
+            },
+            {
+              "product_id": 249,
+              "title": "骆驼（CAMEL）帐篷户外便携式折叠加厚涂银防雨防晒全自动露营用品 5017奶酪色"
+            },
+            {
+              "product_id": 252,
+              "title": "博洋（BEYOND）博洋家纺可水洗被子春秋被芯被褥棉被加厚单人新疆棉花全棉冬被 【全棉针织面料+A类+升级棉花+可水洗】鸢尾 150cm*210cm 冬被"
+            },
+            {
+              "product_id": 254,
+              "title": "IVORPO【德国】台上盆加高面盆水龙头洗手洗脸盆冷热水二合一卫生间龙头"
+            },
+            {
+              "product_id": 257,
+              "title": "TOVOO亚克力薄边浴缸保温浴缸家用独立式欧式浴缸贵妃浴缸椭圆形 空缸带下水 1.7m"
+            },
+            {
+              "product_id": 260,
+              "title": "海澜之家（HLA）被子夏凉被春秋被抗菌大豆纤维被棉被秋冬被学生宿舍单双人被芯 升级7A抗菌-承德灰【大豆纤维被】 180*220cm约6斤【冬被】"
+            },
+            {
+              "product_id": 262,
+              "title": "美家生活毛巾布拖把 杆长125cm一拖净 珊瑚绒超吸水传统老式扁头拖布墩布"
+            },
+            {
+              "product_id": 264,
+              "title": "张熙哲全实木地台床1.8米x2米双人床1.5x2米悬浮床无床头榻榻米排骨架床 【桐木宽铺板】原木色悬浮【床高40CM】单床 1500mm*1900mm"
+            },
+            {
+              "product_id": 266,
+              "title": "LAISSION【德国】恒温家用冲浪按摩浴缸亚克力单人小户型加热独立式泡泡浴 空缸 1.5m"
+            },
+            {
+              "product_id": 268,
+              "title": "七星尊纱窗网工具压纱窗铝合金压条胶条钩子起钩器 升级款【压条钩子】"
+            },
+            {
+              "product_id": 304,
+              "title": "LAISSION【德国】亚克力家用一体无缝独立浴缸恒温冲浪按摩薄边1.3m-1.7米 冲浪按摩浴缸+方形恒温 1.27m"
+            },
+            {
+              "product_id": 305,
+              "title": "LAISSION【德国】浴缸亚克力家用恒温加热冲浪按摩长方形成人泡澡浴池单人 空缸 1.5m"
+            },
+            {
+              "product_id": 445,
+              "title": "特级正宗越南石山油蚬砧板家用抗菌防霉砍骨切菜板广西龙州铁木 39*5CM(误差+-0.5-1CM)推荐U手提 蚬木"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "category_id": 187,
+      "leaf_name": "被子",
+      "level": 3,
+      "path": "生活 家纺 家装 > 家纺 > 被子",
+      "linked_product_count": 16,
+      "sample_titles": [
+        {
+          "product_id": 260,
+          "title": "海澜之家（HLA）被子夏凉被春秋被抗菌大豆纤维被棉被秋冬被学生宿舍单双人被芯 升级7A抗菌-承德灰【大豆纤维被】 180*220cm约6斤【冬被】"
+        },
+        {
+          "product_id": 8393,
+          "title": "纯棉被套单件100全棉被罩单人学生宿舍150x200x230单独1.5米被单"
+        },
+        {
+          "product_id": 8395,
+          "title": "四件套被套被罩床单床上用品学生宿舍单人非纯棉全棉三件套2026夏"
+        },
+        {
+          "product_id": 8399,
+          "title": "被套单件100纯棉150x200x230全棉加厚1.5米宿舍床单被子罩180x220"
+        },
+        {
+          "product_id": 8401,
+          "title": "四件套被套被罩床单纯色学生宿舍亲肤棉3三件套床笠简约床上用品4"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 188,
+      "leaf_name": "吸顶灯",
+      "level": 3,
+      "path": "生活 家纺 家装 > 灯具 > 吸顶灯",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 189,
+      "leaf_name": "落地灯",
+      "level": 3,
+      "path": "生活 家纺 家装 > 灯具 > 落地灯",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 190,
+      "leaf_name": "雷士照明",
+      "level": 3,
+      "path": "生活 家纺 家装 > 热门品牌 > 雷士照明",
+      "linked_product_count": 150,
+      "sample_titles": [
+        {
+          "product_id": 650,
+          "title": "[品牌补贴15%]欧普照明OPPLE LED台灯学生宿舍led台灯护眼学习书桌寝室阅读床头护眼台灯 【蜂窝防眩光】-米格2代升级-AAA级/休息提醒-延时关机"
+        },
+        {
+          "product_id": 652,
+          "title": "雷士照明AAA级LED书桌护眼台灯中小学生学习阅读卧室儿童写字灯"
+        },
+        {
+          "product_id": 653,
+          "title": "雷士照明NVC护眼台灯LED智能调光调色温简约桌面学习灯高显指无频闪阅读灯 【云起】-12W-全光谱自然光"
+        },
+        {
+          "product_id": 654,
+          "title": "欧普充电台灯LED护眼灯考研灯便携夹子灯床头宿舍灯直播神器USB阅读学生游戏"
+        },
+        {
+          "product_id": 655,
+          "title": "[飞利浦1140]led智能护眼台灯国AA级学生护眼办公台灯学习灯读写台灯轩泰 雪晶白"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 192,
+      "leaf_name": "收纳箱",
+      "level": 3,
+      "path": "旅游 汽车 > 自驾装备 > 收纳箱",
+      "linked_product_count": 186,
+      "sample_titles": [
+        {
+          "product_id": 444,
+          "title": "欧仕嘉 O-SKYER筷子筒筷笼架 多功能餐厨具收纳筒沥水置物叉子筷子架家用餐具筒 奶油白【金属防霉筷笼架】底部沥水"
+        },
+        {
+          "product_id": 574,
+          "title": "咏幻挂衣架落地卧室晾衣架家用室内衣服架子双杆可移动房间加粗衣帽架 大 【特粗22管】100cm珠玉白-双杆8钩（收纳16"
+        },
+        {
+          "product_id": 577,
+          "title": "UOSU鱼缸水族箱客厅阳台家用中小型自循环懒人免换水生态塑料鱼缸摆件 30款 【活力橙】带灯过滤增氧顶配款"
+        },
+        {
+          "product_id": 6656,
+          "title": "回力（Warrior）行李包男笔记本大容量休闲旅行包初高中大学生校园户外出行旅游女"
+        },
+        {
+          "product_id": 8676,
+          "title": "衣服收纳箱大容量超大百纳箱家用衣柜装衣物筐布袋储物整理盒箱子"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 194,
+      "leaf_name": "收纳整理",
+      "level": 3,
+      "path": "生活 家纺 家装 > 生活用品 > 收纳整理",
+      "linked_product_count": 159,
+      "sample_titles": [
+        {
+          "product_id": 8676,
+          "title": "衣服收纳箱大容量超大百纳箱家用衣柜装衣物筐布袋储物整理盒箱子"
+        },
+        {
+          "product_id": 8677,
+          "title": "加厚特大号收纳箱家用塑料衣服被子整理盒零食玩具大容量储物箱子"
+        },
+        {
+          "product_id": 8678,
+          "title": "收纳箱超大容量家用玩具衣服杂物储物户外露营车载多功能整理箱子"
+        },
+        {
+          "product_id": 8679,
+          "title": "户外露营收纳箱野营木盖置物箱车载后备箱整理箱野餐折叠箱带提手"
+        },
+        {
+          "product_id": 8680,
+          "title": "衣服收纳箱家用衣柜装被子超大折叠带锁筐大容量衣物羽绒服整理袋"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 195,
+      "leaf_name": "保温箱",
+      "level": 3,
+      "path": "旅游 汽车 > 自驾装备 > 保温箱",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 196,
+      "leaf_name": "茅台",
+      "level": 3,
+      "path": "生鲜 酒水 粮油 > 热门品牌 > 茅台",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 198,
+      "leaf_name": "衣柜",
+      "level": 3,
+      "path": "生活 家纺 家装 > 家具 > 衣柜",
+      "linked_product_count": 1,
+      "sample_titles": [
+        {
+          "product_id": 556,
+          "title": "米柔 新中式山水壁纸客厅电视背景墙纸沙发影视墙壁布意境水墨画墙布 3D【无缝】无纺宣绒布/平方"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 200,
+      "leaf_name": "保鲜盒",
+      "level": 3,
+      "path": "生活 家纺 家装 > 收纳保鲜 > 保鲜盒",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 202,
+      "leaf_name": "口罩",
+      "level": 3,
+      "path": "服饰 鞋包 运动 > 服饰配件 > 口罩",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 204,
+      "leaf_name": "全屋定制",
+      "level": 3,
+      "path": "生活 家纺 家装 > 定制家装 > 全屋定制",
+      "linked_product_count": 18,
+      "sample_titles": [
+        {
+          "product_id": 8852,
+          "title": "一站式全屋窗帘定制 一价全包上门测量安装"
+        },
+        {
+          "product_id": 8892,
+          "title": "金蝉高端全屋定制窗帘电动绍兴柯桥2026新款抗菌卧室遮光客厅纱帘"
+        },
+        {
+          "product_id": 8896,
+          "title": "全屋定制窗帘定做2026年新款包安装卧室客厅流行绍兴柯桥全遮光布"
+        },
+        {
+          "product_id": 8906,
+          "title": "绍兴柯桥窗帘2026遮光新款轻奢高端雪尼尔客厅卧室高级感全屋定制"
+        },
+        {
+          "product_id": 8910,
+          "title": "三千金高端定制窗帘家用全遮光 绍兴柯桥雪尼尔窗帘轨道全套一体包安装Q 咨询客服领取(布+纱+轨)小样礼包 收藏加购后丨拍单免费寄样测量 米"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 205,
+      "leaf_name": "屏风",
+      "level": 3,
+      "path": "生活 家纺 家装 > 家具 > 屏风",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 207,
+      "leaf_name": "机油滤",
+      "level": 3,
+      "path": "旅游 汽车 > 汽车零部件 > 机油滤",
+      "linked_product_count": 130,
+      "sample_titles": [
+        {
+          "product_id": 9532,
+          "title": "爱国者行车记录仪360前后双摄4K超高清夜视全景停车监控2026新款"
+        },
+        {
+          "product_id": 9533,
+          "title": "免走线安装行车记录仪2026新款免插电租车专用内置电池超高清夜视"
+        },
+        {
+          "product_id": 9534,
+          "title": "领克Z20 03 0601行车记录仪专用高清原厂USB供电080502免安装26款"
+        },
+        {
+          "product_id": 9536,
+          "title": "Acer宏碁流媒体行车记录仪2026新款全屏倒车影像360度全景免走线"
+        },
+        {
+          "product_id": 9537,
+          "title": "现代品牌usb行车记录仪2026新款免走线倒车影像前后双摄货车高清"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 208,
+      "leaf_name": "电磁炉",
+      "level": 3,
+      "path": "大家电 生活电器 > 厨卫小电 > 电磁炉",
+      "linked_product_count": 191,
+      "sample_titles": [
+        {
+          "product_id": 453,
+          "title": "双立人（ZWILLING）Silver系列铁铝铁钛炒锅家用不粘锅炒菜锅32cm厨具烹饪锅具"
+        },
+        {
+          "product_id": 571,
+          "title": "苏泊尔（SUPOR）75mm深烤盘电饼铛家用煎烤机烤肉锅 上下盘可拆洗双面加热 2200W大火力煎烤涮一体电火锅多功能锅 煎烤涮一体 触控款"
+        },
+        {
+          "product_id": 5491,
+          "title": "喜莱盛 商用电压力锅多功能特大号电饭煲商用煲汤煮饭锅大容量电高压锅饭店食堂酒楼用途电炖锅 8L电饭锅"
+        },
+        {
+          "product_id": 5524,
+          "title": "苏泊尔电压力锅平替家用6L双胆大容量高压锅全自动智能预约SPUCR电饭锅开盖收汁煮饭煲汤多功能 6L 双胆（不粘锅内胆＋搪瓷胆）"
+        },
+        {
+          "product_id": 5538,
+          "title": "半球商用大容量电压力锅 商用电高压锅8-40升商用电饭锅特大号电饭煲食堂饭店酒店企业用高压电饭锅 8L (8-12人适用)"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 210,
+      "leaf_name": "炒锅",
+      "level": 3,
+      "path": "生活 家纺 家装 > 烹饪锅具 > 炒锅",
+      "linked_product_count": 313,
+      "sample_titles": [
+        {
+          "product_id": 31,
+          "title": "苏泊尔(SUPOR)电饭煲 0涂层电饭锅4L不锈钢内胆2-6人 家用智能多功能无涂层电饭煲新款SF40FC9001"
+        },
+        {
+          "product_id": 32,
+          "title": "苏泊尔(SUPOR)电饭煲3L/升家用小容量1-6人 智能预约不粘内胆 全自动多功能迷你电饭锅新品SF30FC0187"
+        },
+        {
+          "product_id": 34,
+          "title": "苏泊尔(SUPOR)电饭煲3升大容量 家用2-3人智能多功能 电饭锅煮饭锅蓝钻厚釜内胆 炫彩触控屏 SF30FC0187"
+        },
+        {
+          "product_id": 36,
+          "title": "苏泊尔(SUPOR)电饭煲4L大容量家用电饭锅蓝钻厚釜内胆24H智能预约可拆洗上盖快煮香弹饭1-8人 SF40FC871"
+        },
+        {
+          "product_id": 37,
+          "title": "苏泊尔(SUPOR)电饭煲家用5L大容量3-8人多功能一键香弹煮电饭锅球釜不粘内胆24小时智能预约定时SF50FC733"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 211,
+      "leaf_name": "锅具套装",
+      "level": 3,
+      "path": "生活 家纺 家装 > 烹饪锅具 > 锅具套装",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 212,
+      "leaf_name": "煎锅",
+      "level": 3,
+      "path": "生活 家纺 家装 > 烹饪锅具 > 煎锅",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 213,
+      "leaf_name": "林氏家居",
+      "level": 3,
+      "path": "生活 家纺 家装 > 热门品牌 > 林氏家居",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 215,
+      "leaf_name": "茶具",
+      "level": 3,
+      "path": "生活 家纺 家装 > 水具酒具 > 茶具",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 216,
+      "leaf_name": "清风",
+      "level": 3,
+      "path": "生活 家纺 家装 > 热门品牌 > 清风",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 217,
+      "leaf_name": "酒柜",
+      "level": 3,
+      "path": "大家电 生活电器 > 大家电 > 酒柜",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 218,
+      "leaf_name": "学生文具",
+      "level": 3,
+      "path": "手机 电脑 办公 > 文具 > 学生文具",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 219,
+      "leaf_name": "齐心",
+      "level": 3,
+      "path": "手机 电脑 办公 > 热门品牌 > 齐心",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 221,
+      "leaf_name": "龙头",
+      "level": 3,
+      "path": "生活 家纺 家装 > 厨房卫浴 > 龙头",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 223,
+      "leaf_name": "剪刀",
+      "level": 3,
+      "path": "生活 家纺 家装 > 刀剪砧板 > 剪刀",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 224,
+      "leaf_name": "行车记录仪",
+      "level": 3,
+      "path": "旅游 汽车 > 车载电器 > 行车记录仪",
+      "linked_product_count": 277,
+      "sample_titles": [
+        {
+          "product_id": 548,
+          "title": "喜德盛（xds）自行车X-LAB智能无线GPS码表功率计里程计时码表支架骑行装备配件 X-LAB-2码表黑色"
+        },
+        {
+          "product_id": 578,
+          "title": "玛吉斯【包安装】玛吉斯正新汽车轮胎 Waltz MS1 195/60R16 89H 轩逸启辰D60"
+        },
+        {
+          "product_id": 3532,
+          "title": "爱国者 T28 蓝牙音响 智能时钟双闹钟镜面全屏三档夜灯 便携低音炮插卡音箱收款播报"
+        },
+        {
+          "product_id": 3855,
+          "title": "漫步者原子豆Plus6.0版焕新上市"
+        },
+        {
+          "product_id": 3866,
+          "title": "【柏林之声丨降噪金榜第1名】"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 225,
+      "leaf_name": "车载充电器",
+      "level": 3,
+      "path": "旅游 汽车 > 车载电器 > 车载充电器",
+      "linked_product_count": 356,
+      "sample_titles": [
+        {
+          "product_id": 423,
+          "title": "VIVOAIR2026新品1TB大内存9800mAh快充大电池高清拍照骁龙888电竞老人AI智能手机 晨曦金 20GB运行+512内存 官方标配"
+        },
+        {
+          "product_id": 530,
+          "title": "OPPO原配适用于OPPOR9SK手PR9S闪快充数据线充电器头R9P R11快充20瓦 R9系列闪充线1.5米+闪充头一套"
+        },
+        {
+          "product_id": 591,
+          "title": "联想笔记本电脑电竞游戏 2026补贴20% 满血5060独显拯救者Y7000P可选 高性能悦小新轻薄本学生建模设计 i7-13620H 32G内存 1TB固态升级悦Pro 可选拯救者Y7000P丨10w+买手力荐丨全能游戏办公本"
+        },
+        {
+          "product_id": 597,
+          "title": "联想笔记本电脑电竞游戏 2026补贴20% 满血5060独显拯救者Y7000P可选 高性能悦小新轻薄本学生建模设计 i7-13620H 16G内存 1TB固态升级悦Pro 可选拯救者Y7000P丨10w+买手力荐丨全能游戏办公本"
+        },
+        {
+          "product_id": 600,
+          "title": "ThinkPad【国家补贴15%】联想ThinkBook X 英特尔酷睿Ulltra处理器 13.5英寸高端商务轻薄笔记本电脑 Ultra9-285H 32G 1T 03CD"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 226,
+      "leaf_name": "电动车",
+      "level": 3,
+      "path": "旅游 汽车 > 整车装备 > 电动车",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 227,
+      "leaf_name": "椅子",
+      "level": 3,
+      "path": "生活 家纺 家装 > 家具 > 椅子",
+      "linked_product_count": 274,
+      "sample_titles": [
+        {
+          "product_id": 245,
+          "title": "TOVOO免安装家用浴缸亚克力浴缸一体独立式四裙边酒店民宿网红成人浴缸 一体浴缸 空缸 1.65m"
+        },
+        {
+          "product_id": 254,
+          "title": "IVORPO【德国】台上盆加高面盆水龙头洗手洗脸盆冷热水二合一卫生间龙头"
+        },
+        {
+          "product_id": 257,
+          "title": "TOVOO亚克力薄边浴缸保温浴缸家用独立式欧式浴缸贵妃浴缸椭圆形 空缸带下水 1.7m"
+        },
+        {
+          "product_id": 259,
+          "title": "IVORPO【德国】双孔面盆水龙头洗脸盆冷热二合一卫生间洗手盆旋转水龙头"
+        },
+        {
+          "product_id": 261,
+          "title": "网易严选小蛮腰S9Pro人体工学电脑椅电竞椅办公久坐座椅4D扶手曲面腰靠"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 229,
+      "leaf_name": "好奇",
+      "level": 3,
+      "path": "母婴 奶粉 尿裤 > 热门品牌 > 好奇",
+      "linked_product_count": 8,
+      "sample_titles": [
+        {
+          "product_id": 10467,
+          "title": "奥迪双钻机灵宠物车阿宝小刚妙妙霏霏喷喷趣味儿童玩具惯性小汽车反斗车 趣味反斗车-阿宝"
+        },
+        {
+          "product_id": 10468,
+          "title": "奥迪双钻机灵宠物车阿宝小刚妙妙霏霏喷喷趣味儿童玩具惯性小汽车反斗车 趣味反斗车-卡卡"
+        },
+        {
+          "product_id": 10469,
+          "title": "奥迪双钻机灵宠物车阿宝小刚妙妙霏霏喷喷趣味儿童玩具惯性小汽车反斗车 趣味反斗车5款"
+        },
+        {
+          "product_id": 10479,
+          "title": "奥迪双钻机灵宠物车阿宝小刚妙妙霏霏喷喷趣味儿童玩具惯性小汽车反斗车 趣味反斗车-蹦蹦"
+        },
+        {
+          "product_id": 10480,
+          "title": "奥迪双钻机灵宠物车阿宝小刚妙妙霏霏喷喷趣味儿童玩具惯性小汽车反斗车 趣味反斗车-妙妙"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 230,
+      "leaf_name": "凳子",
+      "level": 3,
+      "path": "生活 家纺 家装 > 家具 > 凳子",
+      "linked_product_count": 1,
+      "sample_titles": [
+        {
+          "product_id": 8773,
+          "title": "茅台盒酒外包装箱生肖白酒定制6瓶专用配套纸箱飞天精品外箱现货 飞天6瓶装-空白无印刷"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 231,
+      "leaf_name": "沙发",
+      "level": 3,
+      "path": "生活 家纺 家装 > 家具 > 沙发",
+      "linked_product_count": 316,
+      "sample_titles": [
+        {
+          "product_id": 262,
+          "title": "美家生活毛巾布拖把 杆长125cm一拖净 珊瑚绒超吸水传统老式扁头拖布墩布"
+        },
+        {
+          "product_id": 447,
+          "title": "安纳福简易折叠椅子会议椅靠背椅电脑椅办公椅便携宿舍椅ZY31黑架黑皮"
+        },
+        {
+          "product_id": 531,
+          "title": "LAISSION【德国】恒温家用冲浪按摩浴缸亚克力单人小户型加热独立式泡泡浴 五件套浴缸 1.4m"
+        },
+        {
+          "product_id": 534,
+          "title": "Vector儿童拼接加绒滑雪服套装男女童防风防水保暖户外单双板滑雪装备 冰川粉彩套装 150cm"
+        },
+        {
+          "product_id": 1215,
+          "title": "史努比 枕头枕芯A类大豆枕护颈椎不塌陷成人枕芯学生宿舍一对枕头"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 233,
+      "leaf_name": "地板",
+      "level": 3,
+      "path": "生活 家纺 家装 > 墙地面材料 > 地板",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 234,
+      "leaf_name": "床垫",
+      "level": 3,
+      "path": "生活 家纺 家装 > 家具 > 床垫",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 235,
+      "leaf_name": "猫粮",
+      "level": 3,
+      "path": "绿植农宠 > 宠物生活 > 猫粮",
+      "linked_product_count": 306,
+      "sample_titles": [
+        {
+          "product_id": 1893,
+          "title": "比比赞低脂鸡肉肠开袋即食鸡肉肠高蛋白健身代餐24根追剧解馋零食"
+        },
+        {
+          "product_id": 1950,
+          "title": "比比赞鸡肉肠20g单根高蛋白低脂开袋即食学生代餐鸡肉零食批发"
+        },
+        {
+          "product_id": 2015,
+          "title": "肉敢当 精选国产午餐肉 26克*12袋装黑猪午餐肉(经典黑椒) 黑椒味 26克*12袋"
+        },
+        {
+          "product_id": 7673,
+          "title": "豆皮肉卷鸡胸肉减0低期代餐健身饱腹轻早餐即食主零食品鸡肉抗饿"
+        },
+        {
+          "product_id": 7674,
+          "title": "鸡肉肠即食鸡胸肉肠火减0低脂肥腿卡期代餐早餐解馋小零食主食品"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 236,
+      "leaf_name": "鲜肉",
+      "level": 3,
+      "path": "生鲜 酒水 粮油 > 禽蛋肉类 > 鲜肉",
+      "linked_product_count": 257,
+      "sample_titles": [
+        {
+          "product_id": 1885,
+          "title": "双汇王中王火腿肠玉米肠鸡肉肠泡面搭档香肠零食多种口味混装整箱"
+        },
+        {
+          "product_id": 1886,
+          "title": "新货双汇鸡肉火腿肠70g即食58g鸡肉肠整箱批发香肠零食烧烤淀粉肠"
+        },
+        {
+          "product_id": 1888,
+          "title": "双汇王中王火腿肠玉米肠鸡肉肠泡面搭档香肠零食多种口味混装整箱"
+        },
+        {
+          "product_id": 1889,
+          "title": "双汇鸡肉肠30g即食鸡肉香肠熏煮香肠整箱火腿肠批发零食"
+        },
+        {
+          "product_id": 1892,
+          "title": "双汇王中王火腿肠鸡肉肠玉米肠泡面拍档润口香甜王整箱混装小零食"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 237,
+      "leaf_name": "宠物营养保健",
+      "level": 3,
+      "path": "绿植农宠 > 宠物生活 > 宠物营养保健",
+      "linked_product_count": 197,
+      "sample_titles": [
+        {
+          "product_id": 265,
+          "title": "亚甲基蓝观赏鱼专用鱼病专用药烂身烂尾白点白毛水霉寄生虫杀菌 【买一送二】鱼病克星3瓶装 (日本配方)500ml大容量装"
+        },
+        {
+          "product_id": 5640,
+          "title": "猫王收音机猫王音响小王子无线便携式蓝牙音响桌面原木质复古迷你小音箱 胡桃木 节日礼物送男生女生"
+        },
+        {
+          "product_id": 7858,
+          "title": "四只猫西梅益生菌黑咖啡速溶粉0蔗糖0脂肪燃减云南高山咖啡盒装"
+        },
+        {
+          "product_id": 7928,
+          "title": "野鼬咖啡猫屎咖啡风味冻干粉便携冷热 15粒装"
+        },
+        {
+          "product_id": 7944,
+          "title": "四只猫高山咖啡蓝山袋装25条"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 238,
+      "leaf_name": "柠檬",
+      "level": 3,
+      "path": "生鲜 酒水 粮油 > 水果 > 柠檬",
+      "linked_product_count": 165,
+      "sample_titles": [
+        {
+          "product_id": 10253,
+          "title": "比亿奇猫砂膨润土无尘除臭猫砂多香味快速结团猫沙10kg猫咪用品 【真-无尘】原味20斤装"
+        },
+        {
+          "product_id": 10254,
+          "title": "雨花洛猫砂膨润土除臭低粉尘吸水结团柠檬猫沙猫咪用品猫砂 原味20斤"
+        },
+        {
+          "product_id": 10255,
+          "title": "狮子医生猫砂樱花味豆腐猫砂低尘快速团结可冲厕所猫咪用品 2.4kg*4袋 京东自营"
+        },
+        {
+          "product_id": 10256,
+          "title": "力狼木薯混合猫砂20斤送货上门次日达"
+        },
+        {
+          "product_id": 10257,
+          "title": "雅礼颂膨润土柠檬味猫砂吸水猫砂幼猫专用矿砂猫砂10斤装除结团尿臭 柠檬味膨润土猫砂10KG"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 239,
+      "leaf_name": "绿茶",
+      "level": 3,
+      "path": "生鲜 酒水 粮油 > 茗茶 > 绿茶",
+      "linked_product_count": 157,
+      "sample_titles": [
+        {
+          "product_id": 10253,
+          "title": "比亿奇猫砂膨润土无尘除臭猫砂多香味快速结团猫沙10kg猫咪用品 【真-无尘】原味20斤装"
+        },
+        {
+          "product_id": 10254,
+          "title": "雨花洛猫砂膨润土除臭低粉尘吸水结团柠檬猫沙猫咪用品猫砂 原味20斤"
+        },
+        {
+          "product_id": 10255,
+          "title": "狮子医生猫砂樱花味豆腐猫砂低尘快速团结可冲厕所猫咪用品 2.4kg*4袋 京东自营"
+        },
+        {
+          "product_id": 10256,
+          "title": "力狼木薯混合猫砂20斤送货上门次日达"
+        },
+        {
+          "product_id": 10257,
+          "title": "雅礼颂膨润土柠檬味猫砂吸水猫砂幼猫专用矿砂猫砂10斤装除结团尿臭 柠檬味膨润土猫砂10KG"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 240,
+      "leaf_name": "白茶",
+      "level": 3,
+      "path": "生鲜 酒水 粮油 > 茗茶 > 白茶",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 241,
+      "leaf_name": "橙子",
+      "level": 3,
+      "path": "生鲜 酒水 粮油 > 水果 > 橙子",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 242,
+      "leaf_name": "宠物玩具",
+      "level": 3,
+      "path": "绿植农宠 > 宠物生活 > 宠物玩具",
+      "linked_product_count": 16,
+      "sample_titles": [
+        {
+          "product_id": 10442,
+          "title": "雕牌84消毒液650g家用杀菌婴儿衣物玩具厨房宠物清洁剂杀菌抑菌液"
+        },
+        {
+          "product_id": 10443,
+          "title": "衣物除菌液家居消毒液衣服家用内衣除螨多用途宠物玩具消毒水8斤装"
+        },
+        {
+          "product_id": 10444,
+          "title": "雕牌84消毒液650g*2瓶漂白去黄家用杀菌婴儿衣物玩具厨房宠物清洁剂杀菌抑菌液"
+        },
+        {
+          "product_id": 10445,
+          "title": "衣物除菌液9斤装家居消毒液家用地板多用途适用宠物玩具内衣 柠檬香"
+        },
+        {
+          "product_id": 10447,
+          "title": "威露士消毒液170ml便携装 衣物消毒水家居宠物玩具杀菌除螨 非84酒精"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 243,
+      "leaf_name": "babycare",
+      "level": 3,
+      "path": "母婴 奶粉 尿裤 > 热门品牌 > babycare",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 244,
+      "leaf_name": "蒸锅",
+      "level": 3,
+      "path": "生活 家纺 家装 > 烹饪锅具 > 蒸锅",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 245,
+      "leaf_name": "狗粮",
+      "level": 3,
+      "path": "绿植农宠 > 宠物生活 > 狗粮",
+      "linked_product_count": 170,
+      "sample_titles": [
+        {
+          "product_id": 1958,
+          "title": "哈蒂牛俄罗斯风味牛筋肠批发网红即食零食肉筋火腿肠俄式下酒菜"
+        },
+        {
+          "product_id": 3120,
+          "title": "朱志远风干牛肉条味辣条香辣休闲素辣条解馋办公室零食 50包"
+        },
+        {
+          "product_id": 3127,
+          "title": "朱志远风干牛肉条味辣条香辣休闲素辣条解馋办公室零食 100包"
+        },
+        {
+          "product_id": 3140,
+          "title": "卫龙辣条亲嘴烧30片 香辣好吃 多口味混合发货 红烧牛肉味麦辣鸡汁味川香风味"
+        },
+        {
+          "product_id": 3147,
+          "title": "卫龙亲嘴烧辣条 100片实惠 多口味混合发货 红烧牛肉味麦辣鸡汁味川香风味XYX"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 246,
+      "leaf_name": "鸭肉",
+      "level": 3,
+      "path": "生鲜 酒水 粮油 > 禽蛋肉类 > 鸭肉",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 247,
+      "leaf_name": "羊肉",
+      "level": 3,
+      "path": "生鲜 酒水 粮油 > 禽蛋肉类 > 羊肉",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 249,
+      "leaf_name": "手表",
+      "level": 3,
+      "path": "服饰 鞋包 运动 > 钟表眼镜 > 手表",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 250,
+      "leaf_name": "眼膜",
+      "level": 3,
+      "path": "美妆个护 > 面部护理 > 眼膜",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 251,
+      "leaf_name": "心理学",
+      "level": 3,
+      "path": "图书 游戏 文娱 > 图书 > 心理学",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    },
+    {
+      "category_id": 252,
+      "leaf_name": "洗衣机",
+      "level": 3,
+      "path": "大家电 生活电器 > 大家电 > 洗衣机",
+      "linked_product_count": 120,
+      "sample_titles": [
+        {
+          "product_id": 246,
+          "title": "除尘神器室内除尘器超强吸附灰尘全自动除尘挂件捕捉粉尘清洁空气 一盒【范围小不推荐】"
+        },
+        {
+          "product_id": 252,
+          "title": "博洋（BEYOND）博洋家纺可水洗被子春秋被芯被褥棉被加厚单人新疆棉花全棉冬被 【全棉针织面料+A类+升级棉花+可水洗】鸢尾 150cm*210cm 冬被"
+        },
+        {
+          "product_id": 263,
+          "title": "埃美柯AMICO洗衣机拖把池水龙头单冷快开全铜洗手池四分通用防溅龙头 XL102A洗衣机龙头"
+        },
+        {
+          "product_id": 452,
+          "title": "宝家洁 静电除尘纸105片一次性拖布吸尘纸白色3包"
+        },
+        {
+          "product_id": 533,
+          "title": "海澜之家（HLA）被子春秋被纯棉被子被芯加厚保暖单人学生被子宿舍冬季新疆棉花被 【100%新疆棉填充】钴色蓝-格子 180*220cm约8斤加厚冬被"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "category_id": 253,
+      "leaf_name": "洗烘套装",
+      "level": 3,
+      "path": "大家电 生活电器 > 大家电 > 洗烘套装",
+      "linked_product_count": 0,
+      "sample_titles": [],
+      "checks": {}
+    }
+  ],
+  "next_session_actions": [
+    {
+      "action_id": "review_fruit_apple_relink",
+      "category_id": 12,
+      "path": "生鲜 酒水 粮油 > 水果 > 苹果",
+      "title_digital_clash_count": 36,
+      "domain_policy_hide_count": 36,
+      "approved_run_command": "待下次会话：删除本类错链的 product_categories 后，执行 venv\\\\Scripts\\\\python.exe scripts\\\\reclassify_all_products.py",
+      "note": "可先根据本报告 JSON 中 sample 复核，再批量删链"
+    },
+    {
+      "action_id": "apply_brand_leaf_guard_delete_links",
+      "category_id": 185,
+      "leaf_name": "公牛",
+      "path": "生活 家纺 家装 > 热门品牌 > 公牛",
+      "implausible_link_count": 1197,
+      "approved_run_command": "venv\\\\Scripts\\\\python.exe scripts\\\\audit_and_fix_brand_categories.py --apply --yes",
+      "note": "仅删除「已配置 BRAND_LEAF_PROFILES」叶子的错链；见 brand_leaf_guard.py"
+    }
+  ],
+  "change_recommendations": [
+    {
+      "area": "product_categories 错链",
+      "detail": "热门品牌叶子（已配置画像如公牛）用 audit_and_fix_brand_categories.py；水果苹果叶子下强数码标题建议删链后重分类。"
+    },
+    {
+      "area": "categories 树结构",
+      "detail": "本次不强制改 parent_id；「手机办公下设得力」属导航设计取舍。"
+    },
+    {
+      "area": "运行时",
+      "detail": "brand_leaf_guard / category_domain_policy / search_precision 已减轻错展示；清库链接更彻底。"
+    }
+  ]
+}

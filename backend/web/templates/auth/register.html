@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}注册 · 智比购{% endblock %}
+{% block body_class %}page-auth{% endblock %}
+{% block content %}
+<div class="auth-shell">
+    <div class="auth-card auth-card-reverse">
+        <div class="auth-form-side">
+            <h1>创建账号</h1>
+            {% if error %}
+            <div class="auth-error">{{ error }}</div>
+            {% endif %}
+            <form method="post" class="auth-form">
+                <label>用户名</label>
+                <input name="username" autocomplete="username" required>
+                <label>密码</label>
+                <input name="password" type="password" autocomplete="new-password" required>
+                <button type="submit" class="auth-submit">注册并登录</button>
+            </form>
+            <p class="auth-alt">已有账号？ <a href="{{ url_for('auth.login') }}">登录</a></p>
+        </div>
+        <div class="auth-visual auth-visual-alt">
+            <h2>加入智比购</h2>
+            <p>保存关注的商品；每次登录我们会对照库里最新报价，告诉你涨了还是跌了。</p>
+        </div>
+    </div>
+</div>
+{% endblock %}

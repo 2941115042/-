@@ -1,0 +1,95 @@
+{
+  "task_id": 122,
+  "status": "success",
+  "elapsed_sec": 46.42,
+  "result_summary": {
+    "counts": {
+      "taobao": 2
+    },
+    "discarded_count": 92,
+    "discarded_reasons": {
+      "信息不完整": 92
+    },
+    "discarded_sample": [
+      {
+        "price": 101.0,
+        "reason": "信息不完整",
+        "title": "狼蛛F2088Air机械键盘鼠标套装无线有线蓝牙108键电竞游戏办公"
+      },
+      {
+        "price": 113.0,
+        "reason": "信息不完整",
+        "title": "狼蛛F2088机械键盘有线鼠标套装108键电竞游戏专用电脑青红茶黑轴"
+      },
+      {
+        "price": 132.0,
+        "reason": "信息不完整",
+        "title": "ikbc机械键盘无线Z108键男女生办公红轴有线游戏键盘台式电脑通用"
+      },
+      {
+        "price": 93.0,
+        "reason": "信息不完整",
+        "title": "联想GK10机械键盘98键电竞游戏办公键鼠套装打字瓦三角洲电脑专用"
+      },
+      {
+        "price": 91.0,
+        "reason": "信息不完整",
+        "title": "狼蛛F87键机械键盘侧刻有线F3587插拔轴游戏电竞台式电脑专用外设"
+      }
+    ],
+    "ingested_by_platform": {
+      "taobao": [
+        {
+          "id": 13519,
+          "main_image": "https://img.alicdn.com/imgextra/i3/2212927775455/O1CN01An89Vj1qARcKIaSUK_!!2212927775455.jpg_200x200.jpg",
+          "platform": "taobao",
+          "price": 101.0,
+          "product_url": "https://item.taobao.com/item.htm?id=740167975248",
+          "title": "狼蛛F2088Air机械键盘鼠标套装无线有线蓝牙108键电竞游戏办公"
+        },
+        {
+          "id": 13520,
+          "main_image": "https://img.alicdn.com/imgextra/i3/2212927775455/O1CN01An89Vj1qARcKIaSUK_!!2212927775455.jpg_200x200.jpg",
+          "platform": "taobao",
+          "price": 91.0,
+          "product_url": "https://item.taobao.com/item.htm?id=898001709868",
+          "title": "狼蛛F87键机械键盘侧刻有线F3587插拔轴游戏电竞台式电脑专用外设"
+        }
+      ]
+    },
+    "product_comparisons": {
+      "13519": {
+        "beaten_by": [],
+        "kept_reason": ""
+      },
+      "13520": {
+        "beaten_by": [],
+        "kept_reason": ""
+      }
+    },
+    "product_ids": [
+      13519,
+      13520
+    ],
+    "raw_counts": {
+      "taobao": 94
+    },
+    "samples": {
+      "taobao": [
+        {
+          "platform": "taobao",
+          "price": 101.0,
+          "title": "狼蛛F2088Air机械键盘鼠标套装无线有线蓝牙108键电竞游戏办公",
+          "url": "https://item.taobao.com/item.htm?id=740167975248"
+        },
+        {
+          "platform": "taobao",
+          "price": 91.0,
+          "title": "狼蛛F87键机械键盘侧刻有线F3587插拔轴游戏电竞台式电脑专用外设",
+          "url": "https://item.taobao.com/item.htm?id=898001709868"
+        }
+      ]
+    }
+  },
+  "products_total": 2
+}

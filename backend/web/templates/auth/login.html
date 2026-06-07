@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block title %}登录 · 智比购{% endblock %}
+{% block body_class %}page-auth{% endblock %}
+{% block content %}
+<div class="auth-shell">
+    <div class="auth-card">
+        <div class="auth-visual">
+            <h2>欢迎回来</h2>
+            <p>登录后自动刷新订阅涨跌状态；可一键调度采集任务更新行情。</p>
+            <ul class="auth-bullets">
+                <li>订阅商品价格跟踪</li>
+                <li>登录触发 DB 最新价比对</li>
+                <li>爬虫中心实时进度</li>
+            </ul>
+        </div>
+        <div class="auth-form-side">
+            <h1>登录</h1>
+            {% if error %}
+            <div class="auth-error">{{ error }}</div>
+            {% endif %}
+            <form method="post" class="auth-form">
+                <label>用户名</label>
+                <input name="username" autocomplete="username" required placeholder="至少 3 位">
+                <label>密码</label>
+                <input name="password" type="password" autocomplete="current-password" required placeholder="至少 6 位">
+                <button type="submit" class="auth-submit">进入</button>
+            </form>
+            <p class="auth-alt">还没有账号？ <a href="{{ url_for('auth.register') }}">注册</a></p>
+        </div>
+    </div>
+</div>
+{% endblock %}

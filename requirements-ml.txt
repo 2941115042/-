@@ -1,0 +1,9 @@
+# BERT 商品分类（训练 / 推理），按需安装：
+#   pip install -r requirements-ml.txt
+# CPU 版 PyTorch 请按 https://pytorch.org 选择对应平台命令。
+
+torch>=2.1.0
+transformers>=4.36.0
+datasets>=2.16.0
+accelerate>=0.26.0
+tqdm>=4.66.0

@@ -1,0 +1,132 @@
+:root,
+[data-theme='dark'],
+body[data-theme='dark'],
+body:not(.light-mode) {
+  --bg-primary: #0f172a;
+  --bg-secondary: #1e293b;
+  --bg-tertiary: #334155;
+  --bg-hover: #334155;
+  --card-bg: #1e293b;
+  --card-shadow: 0 8px 24px rgba(2, 6, 23, 0.45);
+
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --text-tertiary: #7c8da5;
+  --text-muted: #64748b;
+  --text-on-primary: #ffffff;
+
+  --border-color: #334155;
+  --border-light: #475569;
+
+  --primary-color: #38bdf8;
+  --primary-light: rgba(56, 189, 248, 0.2);
+  --success-color: #22c55e;
+  --warning-color: #f59e0b;
+  --danger-color: #f87171;
+  --price-color: #f87171;
+  --price-bg: rgba(248, 113, 113, 0.14);
+
+  --accent-primary: var(--primary-color);
+  --accent-danger: var(--danger-color);
+  --platform-taobao: #ea580c;
+  --platform-jingdong: #2563eb;
+  --platform-pinduoduo: #dc2626;
+  --platform-suning: #16a34a;
+}
+
+[data-theme='light'],
+body[data-theme='light'],
+body.light-mode {
+  --bg-primary: #ffffff;
+  --bg-secondary: #ffffff;
+  --bg-tertiary: #f5f6f8;
+  --bg-hover: #eef1f5;
+  --card-bg: #ffffff;
+  --card-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+
+  --text-primary: #222222;
+  --text-secondary: #333333;
+  --text-tertiary: #4a4a4a;
+  --text-muted: #666666;
+  --text-on-primary: #ffffff;
+
+  --border-color: #e0e3e8;
+  --border-light: #f0f2f5;
+
+  --primary-color: #409eff;
+  --primary-light: #ecf5ff;
+  --success-color: #67c23a;
+  --warning-color: #e6a23c;
+  --danger-color: #f56c6c;
+  --price-color: #f56c6c;
+  --price-bg: #fef0f0;
+
+  --accent-primary: var(--primary-color);
+  --accent-danger: var(--danger-color);
+  --platform-taobao: #ff6a00;
+  --platform-jingdong: #e4393c;
+  --platform-pinduoduo: #00c853;
+  --platform-suning: #0066cc;
+}
+
+/* Light mode emergency hard override */
+html[data-theme='light'],
+body[data-theme='light'],
+body.light-mode {
+  background-color: #ffffff !important;
+  color: #222222 !important;
+}
+
+html[data-theme='light'] body,
+body[data-theme='light'],
+body.light-mode {
+  background-color: #ffffff !important;
+}
+
+html[data-theme='light'] #app,
+body[data-theme='light'] #app,
+body.light-mode #app {
+  background-color: #ffffff !important;
+  color: #222222 !important;
+}
+
+html[data-theme='light'] a,
+body[data-theme='light'] a,
+body.light-mode a {
+  color: #409eff !important;
+}
+
+html[data-theme='light'] .price,
+body[data-theme='light'] .price,
+body.light-mode .price,
+html[data-theme='light'] .price-strong,
+body[data-theme='light'] .price-strong,
+body.light-mode .price-strong,
+html[data-theme='light'] .product-price,
+body[data-theme='light'] .product-price,
+body.light-mode .product-price {
+  color: #f56c6c !important;
+}
+
+html[data-theme='light'] input,
+html[data-theme='light'] textarea,
+html[data-theme='light'] select,
+body[data-theme='light'] input,
+body[data-theme='light'] textarea,
+body[data-theme='light'] select,
+body.light-mode input,
+body.light-mode textarea,
+body.light-mode select {
+  color: #222222 !important;
+  background-color: #ffffff !important;
+  border-color: #dcdfe6 !important;
+}
+
+html[data-theme='light'] .el-button--primary,
+body[data-theme='light'] .el-button--primary,
+body.light-mode .el-button--primary,
+html[data-theme='light'] .btn-primary,
+body[data-theme='light'] .btn-primary,
+body.light-mode .btn-primary {
+  color: #ffffff !important;
+}
