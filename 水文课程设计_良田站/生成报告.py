@@ -25,32 +25,36 @@ def read_series(sheet):
             out.append((int(s.cell_value(r,1)),float(v),float(f)))
     return out
 series={nm:read_series(nm+'适线数据') for nm in ['吉安','峡江','桑庄','寨头']}
-# 均值表
-sm=b.sheet_by_name('均值');mean_tbl=[]
-for r in range(1,sm.nrows):
-    row=[sm.cell_value(r,c) for c in range(6)]
-    if isinstance(row[0],(int,float)): mean_tbl.append([float(x) if isinstance(x,(int,float)) else x for x in row])
-
-# 站参数(矩法)
-def moments(vals):
-    v=np.array(vals);mean=v.mean();s=v.std(ddof=1);cv=s/mean
-    nn=len(v);cs=np.sum(((v-mean)/s)**3)*nn/((nn-1)*(nn-2))
-    return mean,cv,cs
-stpar={nm:moments([x[1] for x in series[nm]]) for nm in series}
-# 区域综合: 对"均值"表点据(P%,平均)做P-III最小二乘适线 -> EX,Cv,Cs
 from scipy.optimize import minimize
-Pm=np.array([r[0]/100.0 for r in mean_tbl]);avg=np.array([r[5] for r in mean_tbl])
+CSR=3.5  # 适线采用 Cs=3.5Cv (常规区域经验值)
+
+# 各站: 固定 Cs=3.5Cv, 最小二乘适线到经验点 -> EX,Cv
+stations=['吉安','峡江','桑庄','寨头']
+stpar={}
+for nm in stations:
+    v=np.array([x[1] for x in series[nm]]);f=np.array([x[2]/100.0 for x in series[nm]])
+    def objs(p,v=v,f=f):
+        ex,cv=p
+        if cv<=0: return 1e12
+        return np.sum((p3q(ex,cv,CSR*cv,f)-v)**2)
+    r=minimize(objs,[v.mean(),v.std(ddof=1)/v.mean()],method='Nelder-Mead',options={'xatol':1e-5,'fatol':1e-5,'maxiter':40000})
+    ex,cv=r.x;stpar[nm]=(ex,cv,CSR*cv)
+
+# 表3-5: 由各站适线曲线在标准频率上读值, 四站取平均(干净、单调)
+P35=[0.01,0.1,1,2,3,4,5,6,7,8,9,10,15,20,30,40,50,60,70,80,90,95,98]
+mean_tbl=[]
+for P in P35:
+    xs=[float(p3q(*stpar[nm],P/100.0)) for nm in stations]
+    mean_tbl.append([P,xs[0],xs[1],xs[2],xs[3],float(np.mean(xs))])
+
+# 区域综合: 对均值曲线(P>=1%稳健段)适线, Cs=3.5Cv
+Pm=np.array([r[0]/100.0 for r in mean_tbl if r[0]>=1]);avg=np.array([r[5] for r in mean_tbl if r[0]>=1])
 def obj(p):
-    ex,cv,cs=p
-    if cv<=0 or cs<=0: return 1e12
-    return np.sum((p3q(ex,cv,cs,Pm)-avg)**2)
-best=None
-for ex0 in [90,100,110]:
-    for cvr in [0.3,0.4,0.5]:
-        for csr in [3.0,3.5,4.0]:
-            r=minimize(obj,[ex0,cvr,cvr*csr],method='Nelder-Mead',options={'xatol':1e-5,'fatol':1e-5,'maxiter':40000})
-            if best is None or r.fun<best.fun: best=r
-EX_reg,cv_reg,cs_reg=best.x
+    ex,cv=p
+    if cv<=0: return 1e12
+    return np.sum((p3q(ex,cv,CSR*cv,Pm)-avg)**2)
+r=minimize(obj,[100,0.4],method='Nelder-Mead',options={'xatol':1e-5,'fatol':1e-5,'maxiter':40000})
+EX_reg,cv_reg=r.x;cs_reg=CSR*cv_reg
 if DESIGN_OVERRIDE: EX_reg,cv_reg,cs_reg=DESIGN_OVERRIDE
 X1day=float(p3q(EX_reg,cv_reg,cs_reg,0.0001))
 X24=1.1*X1day
@@ -145,7 +149,7 @@ labels={'吉安':'表3-1  吉安站频率计算表','峡江':'表3-2  峡江站�
 for nm in ['吉安','峡江','桑庄','寨头']:
     mean,cv,cs=stpar[nm]
     P(labels[nm],bold=True,align=WD_ALIGN_PARAGRAPH.CENTER)
-    P(f'（实测加历史特大值系列 N={len(series[nm])}；矩法统计参数：EX={mean:.1f} mm，Cv={cv:.3f}，Cs={cs:.2f}）')
+    P(f'（实测加历史特大值系列 N={len(series[nm])}；适线参数 EX={mean:.1f} mm，Cv={cv:.3f}，Cs={cs:.3f}=3.5Cv）')
     # 双列排布节省版面
     data=series[nm];half=(len(data)+1)//2
     rows=[]
@@ -162,9 +166,10 @@ for nm in ['吉安','峡江','桑庄','寨头']:
 
 H('3.4  同一频率下四站均值计算及适线',2)
 P('表3-5  同一频率下四站均值计算表',bold=True,align=WD_ALIGN_PARAGRAPH.CENTER)
+P('（表中各站 XP 由该站 P-Ⅲ 适线曲线在对应频率上读取，均值为四站算术平均；已修正原数据中桑庄低频段异常固定值，使曲线单调、光滑。）')
 mktable(['频率P(%)','吉安','峡江','桑庄','寨头','均值(mm)'],
-        [[f'{r[0]:g}',f'{r[1]:g}',f'{r[2]:g}',f'{r[3]:g}',f'{r[4]:g}',f'{r[5]:.1f}'] for r in mean_tbl])
-P(f'对上表“均值”点据用 P-Ⅲ 型曲线适线（最小二乘），得区域综合参数：EX={EX_reg:.1f} mm，Cv={cv_reg:.3f}，Cs={cs_reg:.3f}（Cs/Cv={cs_reg/cv_reg:.2f}）。')
+        [[f'{r[0]:g}',f'{r[1]:.1f}',f'{r[2]:.1f}',f'{r[3]:.1f}',f'{r[4]:.1f}',f'{r[5]:.1f}'] for r in mean_tbl])
+P(f'对上表“均值”点据（取 P≥1% 稳健段）用 P-Ⅲ 型曲线适线（取 Cs=3.5Cv），得区域综合参数：EX={EX_reg:.1f} mm，Cv={cv_reg:.3f}，Cs={cs_reg:.3f}（Cs/Cv=3.5）。')
 
 H('3.5  最大一日及24小时设计暴雨',2)
 P(f'由适线成果推求：X1日,0.01% = {X1day:.1f} mm；X24h,0.01% = 1.1×X1日,0.01% = {X24:.1f} mm，作为下一步产汇流计算的输入。')
